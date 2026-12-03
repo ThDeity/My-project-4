@@ -1,0 +1,1796 @@
+fileFormatVersion: 2
+guid: c16f603324800094baac668396ef5a37
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 5259482301859902640
+    second: stunned_daze_yellow_sheet2_8x8_256x256px_0
+  - first:
+      213: 285217536272406255
+    second: stunned_daze_yellow_sheet2_8x8_256x256px_1
+  - first:
+      213: 7079567978679033097
+    second: stunned_daze_yellow_sheet2_8x8_256x256px_2
+  - first:
+      213: 2989230219291453398
+    second: stunned_daze_yellow_sheet2_8x8_256x256px_3
+  - first:
+      213: -1618991588194504265
+    second: stunned_daze_yellow_sheet2_8x8_256x256px_4
+  - first:
+      213: -9136865918646374437
+    second: stunned_daze_yellow_sheet2_8x8_256x256px_5
+  - first:
+      213: 7753101414896267444
+    second: stunned_daze_yellow_sheet2_8x8_256x256px_6
+  - first:
+      213: -6904114828944627540
+    second: stunned_daze_yellow_sheet2_8x8_256x256px_7
+  - first:
+      213: -4734141892761138819
+    second: stunned_daze_yellow_sheet2_8x8_256x256px_8
+  - first:
+      213: -1110353064469473259
+    second: stunned_daze_yellow_sheet2_8x8_256x256px_9
+  - first:
+      213: -879167302192359359
+    second: stunned_daze_yellow_sheet2_8x8_256x256px_10
+  - first:
+      213: 8409625740027155710
+    second: stunned_daze_yellow_sheet2_8x8_256x256px_11
+  - first:
+      213: -609568796264791538
+    second: stunned_daze_yellow_sheet2_8x8_256x256px_12
+  - first:
+      213: 6366481692641853607
+    second: stunned_daze_yellow_sheet2_8x8_256x256px_13
+  - first:
+      213: 6585008055571490368
+    second: stunned_daze_yellow_sheet2_8x8_256x256px_14
+  - first:
+      213: 7538581275674225942
+    second: stunned_daze_yellow_sheet2_8x8_256x256px_15
+  - first:
+      213: 5647964609340840968
+    second: stunned_daze_yellow_sheet2_8x8_256x256px_16
+  - first:
+      213: 611520141547875463
+    second: stunned_daze_yellow_sheet2_8x8_256x256px_17
+  - first:
+      213: 8886514116873767346
+    second: stunned_daze_yellow_sheet2_8x8_256x256px_18
+  - first:
+      213: 1319034259532622072
+    second: stunned_daze_yellow_sheet2_8x8_256x256px_19
+  - first:
+      213: 1250516751054432543
+    second: stunned_daze_yellow_sheet2_8x8_256x256px_20
+  - first:
+      213: 8915796908219493263
+    second: stunned_daze_yellow_sheet2_8x8_256x256px_21
+  - first:
+      213: 9032791919815235234
+    second: stunned_daze_yellow_sheet2_8x8_256x256px_22
+  - first:
+      213: 3606440757506987149
+    second: stunned_daze_yellow_sheet2_8x8_256x256px_23
+  - first:
+      213: -8694305920858892746
+    second: stunned_daze_yellow_sheet2_8x8_256x256px_24
+  - first:
+      213: -8534389556801885850
+    second: stunned_daze_yellow_sheet2_8x8_256x256px_25
+  - first:
+      213: -930830873012315465
+    second: stunned_daze_yellow_sheet2_8x8_256x256px_26
+  - first:
+      213: -2784794572971049122
+    second: stunned_daze_yellow_sheet2_8x8_256x256px_27
+  - first:
+      213: 7563768125941456970
+    second: stunned_daze_yellow_sheet2_8x8_256x256px_28
+  - first:
+      213: -8894309004765937196
+    second: stunned_daze_yellow_sheet2_8x8_256x256px_29
+  - first:
+      213: -7573285161240217581
+    second: stunned_daze_yellow_sheet2_8x8_256x256px_30
+  - first:
+      213: -6271113086679186356
+    second: stunned_daze_yellow_sheet2_8x8_256x256px_31
+  - first:
+      213: -8618386957170091784
+    second: stunned_daze_yellow_sheet2_8x8_256x256px_32
+  - first:
+      213: 6879707439601169796
+    second: stunned_daze_yellow_sheet2_8x8_256x256px_33
+  - first:
+      213: 1569992160342685849
+    second: stunned_daze_yellow_sheet2_8x8_256x256px_34
+  - first:
+      213: -911922920674907181
+    second: stunned_daze_yellow_sheet2_8x8_256x256px_35
+  - first:
+      213: 6178359565161009473
+    second: stunned_daze_yellow_sheet2_8x8_256x256px_36
+  - first:
+      213: 4980004163819268666
+    second: stunned_daze_yellow_sheet2_8x8_256x256px_37
+  - first:
+      213: 3855957850751680445
+    second: stunned_daze_yellow_sheet2_8x8_256x256px_38
+  - first:
+      213: 1873422000741761312
+    second: stunned_daze_yellow_sheet2_8x8_256x256px_39
+  - first:
+      213: 4707947867954881764
+    second: stunned_daze_yellow_sheet2_8x8_256x256px_40
+  - first:
+      213: 4979056866171734409
+    second: stunned_daze_yellow_sheet2_8x8_256x256px_41
+  - first:
+      213: 6989795815688587848
+    second: stunned_daze_yellow_sheet2_8x8_256x256px_42
+  - first:
+      213: -6900672578903617915
+    second: stunned_daze_yellow_sheet2_8x8_256x256px_43
+  - first:
+      213: -3587970485205583951
+    second: stunned_daze_yellow_sheet2_8x8_256x256px_44
+  - first:
+      213: -3344184012177395593
+    second: stunned_daze_yellow_sheet2_8x8_256x256px_45
+  - first:
+      213: 431614819642852096
+    second: stunned_daze_yellow_sheet2_8x8_256x256px_46
+  - first:
+      213: -961617985792009836
+    second: stunned_daze_yellow_sheet2_8x8_256x256px_47
+  - first:
+      213: -4488735764699532437
+    second: stunned_daze_yellow_sheet2_8x8_256x256px_48
+  - first:
+      213: 6862346441597087260
+    second: stunned_daze_yellow_sheet2_8x8_256x256px_49
+  - first:
+      213: 6632302701529664820
+    second: stunned_daze_yellow_sheet2_8x8_256x256px_50
+  - first:
+      213: -533130104939318074
+    second: stunned_daze_yellow_sheet2_8x8_256x256px_51
+  - first:
+      213: 2888046342358146527
+    second: stunned_daze_yellow_sheet2_8x8_256x256px_52
+  - first:
+      213: -1618747937827418470
+    second: stunned_daze_yellow_sheet2_8x8_256x256px_53
+  - first:
+      213: -2888679269772731712
+    second: stunned_daze_yellow_sheet2_8x8_256x256px_54
+  - first:
+      213: 1898359879508543661
+    second: stunned_daze_yellow_sheet2_8x8_256x256px_55
+  - first:
+      213: 2871364966080194658
+    second: stunned_daze_yellow_sheet2_8x8_256x256px_56
+  - first:
+      213: 5687474936371694772
+    second: stunned_daze_yellow_sheet2_8x8_256x256px_57
+  - first:
+      213: -191309983180886875
+    second: stunned_daze_yellow_sheet2_8x8_256x256px_58
+  - first:
+      213: 2709095150817608051
+    second: stunned_daze_yellow_sheet2_8x8_256x256px_59
+  - first:
+      213: 7134895021072100254
+    second: stunned_daze_yellow_sheet2_8x8_256x256px_60
+  - first:
+      213: -5636407619906607465
+    second: stunned_daze_yellow_sheet2_8x8_256x256px_61
+  - first:
+      213: -3833902327136406021
+    second: stunned_daze_yellow_sheet2_8x8_256x256px_62
+  - first:
+      213: -7690894638982976146
+    second: stunned_daze_yellow_sheet2_8x8_256x256px_63
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: stunned_daze_yellow_sheet2_8x8_256x256px_0
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 1837
+        width: 237
+        height: 136
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b430d0a94f6df840800000000000000
+      internalID: 5259482301859902640
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stunned_daze_yellow_sheet2_8x8_256x256px_1
+      rect:
+        serializedVersion: 2
+        x: 266
+        y: 1838
+        width: 237
+        height: 136
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe69a3d86db45f300800000000000000
+      internalID: 285217536272406255
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stunned_daze_yellow_sheet2_8x8_256x256px_2
+      rect:
+        serializedVersion: 2
+        x: 524
+        y: 1839
+        width: 235
+        height: 136
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 90dd464419daf3260800000000000000
+      internalID: 7079567978679033097
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stunned_daze_yellow_sheet2_8x8_256x256px_3
+      rect:
+        serializedVersion: 2
+        x: 784
+        y: 1840
+        width: 231
+        height: 135
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d7eabcfb01eb7920800000000000000
+      internalID: 2989230219291453398
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stunned_daze_yellow_sheet2_8x8_256x256px_4
+      rect:
+        serializedVersion: 2
+        x: 1044
+        y: 1842
+        width: 226
+        height: 133
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b132537abf2889e0800000000000000
+      internalID: -1618991588194504265
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stunned_daze_yellow_sheet2_8x8_256x256px_5
+      rect:
+        serializedVersion: 2
+        x: 1302
+        y: 1844
+        width: 222
+        height: 131
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bdfa5be2bd4533180800000000000000
+      internalID: -9136865918646374437
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stunned_daze_yellow_sheet2_8x8_256x256px_6
+      rect:
+        serializedVersion: 2
+        x: 1554
+        y: 1846
+        width: 223
+        height: 129
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b0787eb8ac889b60800000000000000
+      internalID: 7753101414896267444
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stunned_daze_yellow_sheet2_8x8_256x256px_7
+      rect:
+        serializedVersion: 2
+        x: 1807
+        y: 1849
+        width: 223
+        height: 125
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca8af348428af20a0800000000000000
+      internalID: -6904114828944627540
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stunned_daze_yellow_sheet2_8x8_256x256px_8
+      rect:
+        serializedVersion: 2
+        x: 13
+        y: 1594
+        width: 222
+        height: 124
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d794da5f703fc4eb0800000000000000
+      internalID: -4734141892761138819
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stunned_daze_yellow_sheet2_8x8_256x256px_9
+      rect:
+        serializedVersion: 2
+        x: 267
+        y: 1592
+        width: 229
+        height: 125
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 518d70155cb3790f0800000000000000
+      internalID: -1110353064469473259
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stunned_daze_yellow_sheet2_8x8_256x256px_10
+      rect:
+        serializedVersion: 2
+        x: 522
+        y: 1591
+        width: 233
+        height: 125
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1489fa62ff19cc3f0800000000000000
+      internalID: -879167302192359359
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stunned_daze_yellow_sheet2_8x8_256x256px_11
+      rect:
+        serializedVersion: 2
+        x: 778
+        y: 1590
+        width: 236
+        height: 125
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef4dc40fd0ef4b470800000000000000
+      internalID: 8409625740027155710
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stunned_daze_yellow_sheet2_8x8_256x256px_12
+      rect:
+        serializedVersion: 2
+        x: 1034
+        y: 1589
+        width: 238
+        height: 125
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e028970d8606a87f0800000000000000
+      internalID: -609568796264791538
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stunned_daze_yellow_sheet2_8x8_256x256px_13
+      rect:
+        serializedVersion: 2
+        x: 1292
+        y: 1588
+        width: 237
+        height: 124
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a002fe4e594a5850800000000000000
+      internalID: 6366481692641853607
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stunned_daze_yellow_sheet2_8x8_256x256px_14
+      rect:
+        serializedVersion: 2
+        x: 1550
+        y: 1588
+        width: 235
+        height: 123
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 046ac6b00f5a26b50800000000000000
+      internalID: 6585008055571490368
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stunned_daze_yellow_sheet2_8x8_256x256px_15
+      rect:
+        serializedVersion: 2
+        x: 1809
+        y: 1588
+        width: 232
+        height: 121
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 61d29f6aabb6e9860800000000000000
+      internalID: 7538581275674225942
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stunned_daze_yellow_sheet2_8x8_256x256px_16
+      rect:
+        serializedVersion: 2
+        x: 20
+        y: 1333
+        width: 229
+        height: 121
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80c1db353e9916e40800000000000000
+      internalID: 5647964609340840968
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stunned_daze_yellow_sheet2_8x8_256x256px_17
+      rect:
+        serializedVersion: 2
+        x: 276
+        y: 1333
+        width: 228
+        height: 122
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78c25f9245e8c7800800000000000000
+      internalID: 611520141547875463
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stunned_daze_yellow_sheet2_8x8_256x256px_18
+      rect:
+        serializedVersion: 2
+        x: 528
+        y: 1334
+        width: 231
+        height: 122
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b941cba18d335b70800000000000000
+      internalID: 8886514116873767346
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stunned_daze_yellow_sheet2_8x8_256x256px_19
+      rect:
+        serializedVersion: 2
+        x: 780
+        y: 1335
+        width: 232
+        height: 122
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f82306aba62e4210800000000000000
+      internalID: 1319034259532622072
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stunned_daze_yellow_sheet2_8x8_256x256px_20
+      rect:
+        serializedVersion: 2
+        x: 1033
+        y: 1337
+        width: 232
+        height: 120
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f19664c0c5aba5110800000000000000
+      internalID: 1250516751054432543
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stunned_daze_yellow_sheet2_8x8_256x256px_21
+      rect:
+        serializedVersion: 2
+        x: 1288
+        y: 1336
+        width: 228
+        height: 122
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f8be2f3dc064bbb70800000000000000
+      internalID: 8915796908219493263
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stunned_daze_yellow_sheet2_8x8_256x256px_22
+      rect:
+        serializedVersion: 2
+        x: 1543
+        y: 1336
+        width: 231
+        height: 122
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a61b9ea46cea5d70800000000000000
+      internalID: 9032791919815235234
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stunned_daze_yellow_sheet2_8x8_256x256px_23
+      rect:
+        serializedVersion: 2
+        x: 1798
+        y: 1335
+        width: 236
+        height: 123
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d84d1bed2c6ac0230800000000000000
+      internalID: 3606440757506987149
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stunned_daze_yellow_sheet2_8x8_256x256px_24
+      rect:
+        serializedVersion: 2
+        x: 6
+        y: 1079
+        width: 239
+        height: 123
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63651a254de975780800000000000000
+      internalID: -8694305920858892746
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stunned_daze_yellow_sheet2_8x8_256x256px_25
+      rect:
+        serializedVersion: 2
+        x: 263
+        y: 1080
+        width: 240
+        height: 122
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 669250c4ae1cf8980800000000000000
+      internalID: -8534389556801885850
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stunned_daze_yellow_sheet2_8x8_256x256px_26
+      rect:
+        serializedVersion: 2
+        x: 519
+        y: 1080
+        width: 241
+        height: 122
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ba5224b0460513f0800000000000000
+      internalID: -930830873012315465
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stunned_daze_yellow_sheet2_8x8_256x256px_27
+      rect:
+        serializedVersion: 2
+        x: 776
+        y: 1082
+        width: 240
+        height: 121
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5fff91271c6a59d0800000000000000
+      internalID: -2784794572971049122
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stunned_daze_yellow_sheet2_8x8_256x256px_28
+      rect:
+        serializedVersion: 2
+        x: 1034
+        y: 1083
+        width: 238
+        height: 120
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a40a9263907e7f860800000000000000
+      internalID: 7563768125941456970
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stunned_daze_yellow_sheet2_8x8_256x256px_29
+      rect:
+        serializedVersion: 2
+        x: 1293
+        y: 1084
+        width: 235
+        height: 119
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d14e509511119480800000000000000
+      internalID: -8894309004765937196
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stunned_daze_yellow_sheet2_8x8_256x256px_30
+      rect:
+        serializedVersion: 2
+        x: 1554
+        y: 1082
+        width: 229
+        height: 121
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3183a85554946e690800000000000000
+      internalID: -7573285161240217581
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stunned_daze_yellow_sheet2_8x8_256x256px_31
+      rect:
+        serializedVersion: 2
+        x: 1811
+        y: 1080
+        width: 226
+        height: 123
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c440f2a9fd788f8a0800000000000000
+      internalID: -6271113086679186356
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stunned_daze_yellow_sheet2_8x8_256x256px_32
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 822
+        width: 226
+        height: 124
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f8540189b6556880800000000000000
+      internalID: -8618386957170091784
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stunned_daze_yellow_sheet2_8x8_256x256px_33
+      rect:
+        serializedVersion: 2
+        x: 269
+        y: 821
+        width: 225
+        height: 125
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4853a005771a97f50800000000000000
+      internalID: 6879707439601169796
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stunned_daze_yellow_sheet2_8x8_256x256px_34
+      rect:
+        serializedVersion: 2
+        x: 523
+        y: 819
+        width: 223
+        height: 126
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 998bf593d8bb9c510800000000000000
+      internalID: 1569992160342685849
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stunned_daze_yellow_sheet2_8x8_256x256px_35
+      rect:
+        serializedVersion: 2
+        x: 778
+        y: 818
+        width: 225
+        height: 127
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3dba2aa6fe23853f0800000000000000
+      internalID: -911922920674907181
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stunned_daze_yellow_sheet2_8x8_256x256px_36
+      rect:
+        serializedVersion: 2
+        x: 1033
+        y: 818
+        width: 229
+        height: 126
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1411f084a41fdb550800000000000000
+      internalID: 6178359565161009473
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stunned_daze_yellow_sheet2_8x8_256x256px_37
+      rect:
+        serializedVersion: 2
+        x: 1289
+        y: 817
+        width: 233
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3ae96cd6678c1540800000000000000
+      internalID: 4980004163819268666
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stunned_daze_yellow_sheet2_8x8_256x256px_38
+      rect:
+        serializedVersion: 2
+        x: 1546
+        y: 817
+        width: 234
+        height: 130
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dbfbeea4c3d138530800000000000000
+      internalID: 3855957850751680445
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stunned_daze_yellow_sheet2_8x8_256x256px_39
+      rect:
+        serializedVersion: 2
+        x: 1803
+        y: 817
+        width: 234
+        height: 131
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0214d94426bbff910800000000000000
+      internalID: 1873422000741761312
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stunned_daze_yellow_sheet2_8x8_256x256px_40
+      rect:
+        serializedVersion: 2
+        x: 13
+        y: 562
+        width: 233
+        height: 130
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e4228264adf55140800000000000000
+      internalID: 4707947867954881764
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stunned_daze_yellow_sheet2_8x8_256x256px_41
+      rect:
+        serializedVersion: 2
+        x: 273
+        y: 563
+        width: 229
+        height: 130
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 989c2a0f6d9291540800000000000000
+      internalID: 4979056866171734409
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stunned_daze_yellow_sheet2_8x8_256x256px_42
+      rect:
+        serializedVersion: 2
+        x: 533
+        y: 564
+        width: 224
+        height: 129
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 84a41a6c24eb00160800000000000000
+      internalID: 6989795815688587848
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stunned_daze_yellow_sheet2_8x8_256x256px_43
+      rect:
+        serializedVersion: 2
+        x: 788
+        y: 565
+        width: 224
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58ecb2fc9d2eb30a0800000000000000
+      internalID: -6900672578903617915
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stunned_daze_yellow_sheet2_8x8_256x256px_44
+      rect:
+        serializedVersion: 2
+        x: 1039
+        y: 567
+        width: 226
+        height: 126
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b73cb48ad7f43ec0800000000000000
+      internalID: -3587970485205583951
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stunned_daze_yellow_sheet2_8x8_256x256px_45
+      rect:
+        serializedVersion: 2
+        x: 1292
+        y: 569
+        width: 227
+        height: 124
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77030a2fb521791d0800000000000000
+      internalID: -3344184012177395593
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stunned_daze_yellow_sheet2_8x8_256x256px_46
+      rect:
+        serializedVersion: 2
+        x: 1545
+        y: 567
+        width: 227
+        height: 125
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0034b9444676df500800000000000000
+      internalID: 431614819642852096
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stunned_daze_yellow_sheet2_8x8_256x256px_47
+      rect:
+        serializedVersion: 2
+        x: 1800
+        y: 566
+        width: 231
+        height: 125
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4999d3b6985a7a2f0800000000000000
+      internalID: -961617985792009836
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stunned_daze_yellow_sheet2_8x8_256x256px_48
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 309
+        width: 236
+        height: 125
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b633e76ba9ec4b1c0800000000000000
+      internalID: -4488735764699532437
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stunned_daze_yellow_sheet2_8x8_256x256px_49
+      rect:
+        serializedVersion: 2
+        x: 263
+        y: 308
+        width: 239
+        height: 125
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c1e6f09fab3fb3f50800000000000000
+      internalID: 6862346441597087260
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stunned_daze_yellow_sheet2_8x8_256x256px_50
+      rect:
+        serializedVersion: 2
+        x: 519
+        y: 308
+        width: 241
+        height: 123
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 43d0a87ea2caa0c50800000000000000
+      internalID: 6632302701529664820
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stunned_daze_yellow_sheet2_8x8_256x256px_51
+      rect:
+        serializedVersion: 2
+        x: 775
+        y: 308
+        width: 242
+        height: 122
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c476048ef0f998f0800000000000000
+      internalID: -533130104939318074
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stunned_daze_yellow_sheet2_8x8_256x256px_52
+      rect:
+        serializedVersion: 2
+        x: 1032
+        y: 309
+        width: 241
+        height: 123
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fdd9f1bc8d6641820800000000000000
+      internalID: 2888046342358146527
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stunned_daze_yellow_sheet2_8x8_256x256px_53
+      rect:
+        serializedVersion: 2
+        x: 1290
+        y: 310
+        width: 240
+        height: 123
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9e86e8b35d0989e0800000000000000
+      internalID: -1618747937827418470
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stunned_daze_yellow_sheet2_8x8_256x256px_54
+      rect:
+        serializedVersion: 2
+        x: 1548
+        y: 312
+        width: 238
+        height: 122
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ca592f428959e7d0800000000000000
+      internalID: -2888679269772731712
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stunned_daze_yellow_sheet2_8x8_256x256px_55
+      rect:
+        serializedVersion: 2
+        x: 1809
+        y: 313
+        width: 232
+        height: 122
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da8c5f1a044585a10800000000000000
+      internalID: 1898359879508543661
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stunned_daze_yellow_sheet2_8x8_256x256px_56
+      rect:
+        serializedVersion: 2
+        x: 19
+        y: 60
+        width: 229
+        height: 120
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26826b7393329d720800000000000000
+      internalID: 2871364966080194658
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stunned_daze_yellow_sheet2_8x8_256x256px_57
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 60
+        width: 230
+        height: 120
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4bc4f533258fdee40800000000000000
+      internalID: 5687474936371694772
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stunned_daze_yellow_sheet2_8x8_256x256px_58
+      rect:
+        serializedVersion: 2
+        x: 525
+        y: 58
+        width: 231
+        height: 122
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ac648a7594585df0800000000000000
+      internalID: -191309983180886875
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stunned_daze_yellow_sheet2_8x8_256x256px_59
+      rect:
+        serializedVersion: 2
+        x: 778
+        y: 56
+        width: 229
+        height: 124
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 371873fafa3a89520800000000000000
+      internalID: 2709095150817608051
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stunned_daze_yellow_sheet2_8x8_256x256px_60
+      rect:
+        serializedVersion: 2
+        x: 1033
+        y: 54
+        width: 227
+        height: 125
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9ba4b8283d340360800000000000000
+      internalID: 7134895021072100254
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stunned_daze_yellow_sheet2_8x8_256x256px_61
+      rect:
+        serializedVersion: 2
+        x: 1288
+        y: 53
+        width: 230
+        height: 125
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7966926f12577c1b0800000000000000
+      internalID: -5636407619906607465
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stunned_daze_yellow_sheet2_8x8_256x256px_62
+      rect:
+        serializedVersion: 2
+        x: 1544
+        y: 52
+        width: 233
+        height: 124
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf5bd77752e3bcac0800000000000000
+      internalID: -3833902327136406021
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stunned_daze_yellow_sheet2_8x8_256x256px_63
+      rect:
+        serializedVersion: 2
+        x: 1800
+        y: 51
+        width: 236
+        height: 124
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6da67ee214744590800000000000000
+      internalID: -7690894638982976146
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      stunned_daze_yellow_sheet2_8x8_256x256px_0: 5259482301859902640
+      stunned_daze_yellow_sheet2_8x8_256x256px_1: 285217536272406255
+      stunned_daze_yellow_sheet2_8x8_256x256px_10: -879167302192359359
+      stunned_daze_yellow_sheet2_8x8_256x256px_11: 8409625740027155710
+      stunned_daze_yellow_sheet2_8x8_256x256px_12: -609568796264791538
+      stunned_daze_yellow_sheet2_8x8_256x256px_13: 6366481692641853607
+      stunned_daze_yellow_sheet2_8x8_256x256px_14: 6585008055571490368
+      stunned_daze_yellow_sheet2_8x8_256x256px_15: 7538581275674225942
+      stunned_daze_yellow_sheet2_8x8_256x256px_16: 5647964609340840968
+      stunned_daze_yellow_sheet2_8x8_256x256px_17: 611520141547875463
+      stunned_daze_yellow_sheet2_8x8_256x256px_18: 8886514116873767346
+      stunned_daze_yellow_sheet2_8x8_256x256px_19: 1319034259532622072
+      stunned_daze_yellow_sheet2_8x8_256x256px_2: 7079567978679033097
+      stunned_daze_yellow_sheet2_8x8_256x256px_20: 1250516751054432543
+      stunned_daze_yellow_sheet2_8x8_256x256px_21: 8915796908219493263
+      stunned_daze_yellow_sheet2_8x8_256x256px_22: 9032791919815235234
+      stunned_daze_yellow_sheet2_8x8_256x256px_23: 3606440757506987149
+      stunned_daze_yellow_sheet2_8x8_256x256px_24: -8694305920858892746
+      stunned_daze_yellow_sheet2_8x8_256x256px_25: -8534389556801885850
+      stunned_daze_yellow_sheet2_8x8_256x256px_26: -930830873012315465
+      stunned_daze_yellow_sheet2_8x8_256x256px_27: -2784794572971049122
+      stunned_daze_yellow_sheet2_8x8_256x256px_28: 7563768125941456970
+      stunned_daze_yellow_sheet2_8x8_256x256px_29: -8894309004765937196
+      stunned_daze_yellow_sheet2_8x8_256x256px_3: 2989230219291453398
+      stunned_daze_yellow_sheet2_8x8_256x256px_30: -7573285161240217581
+      stunned_daze_yellow_sheet2_8x8_256x256px_31: -6271113086679186356
+      stunned_daze_yellow_sheet2_8x8_256x256px_32: -8618386957170091784
+      stunned_daze_yellow_sheet2_8x8_256x256px_33: 6879707439601169796
+      stunned_daze_yellow_sheet2_8x8_256x256px_34: 1569992160342685849
+      stunned_daze_yellow_sheet2_8x8_256x256px_35: -911922920674907181
+      stunned_daze_yellow_sheet2_8x8_256x256px_36: 6178359565161009473
+      stunned_daze_yellow_sheet2_8x8_256x256px_37: 4980004163819268666
+      stunned_daze_yellow_sheet2_8x8_256x256px_38: 3855957850751680445
+      stunned_daze_yellow_sheet2_8x8_256x256px_39: 1873422000741761312
+      stunned_daze_yellow_sheet2_8x8_256x256px_4: -1618991588194504265
+      stunned_daze_yellow_sheet2_8x8_256x256px_40: 4707947867954881764
+      stunned_daze_yellow_sheet2_8x8_256x256px_41: 4979056866171734409
+      stunned_daze_yellow_sheet2_8x8_256x256px_42: 6989795815688587848
+      stunned_daze_yellow_sheet2_8x8_256x256px_43: -6900672578903617915
+      stunned_daze_yellow_sheet2_8x8_256x256px_44: -3587970485205583951
+      stunned_daze_yellow_sheet2_8x8_256x256px_45: -3344184012177395593
+      stunned_daze_yellow_sheet2_8x8_256x256px_46: 431614819642852096
+      stunned_daze_yellow_sheet2_8x8_256x256px_47: -961617985792009836
+      stunned_daze_yellow_sheet2_8x8_256x256px_48: -4488735764699532437
+      stunned_daze_yellow_sheet2_8x8_256x256px_49: 6862346441597087260
+      stunned_daze_yellow_sheet2_8x8_256x256px_5: -9136865918646374437
+      stunned_daze_yellow_sheet2_8x8_256x256px_50: 6632302701529664820
+      stunned_daze_yellow_sheet2_8x8_256x256px_51: -533130104939318074
+      stunned_daze_yellow_sheet2_8x8_256x256px_52: 2888046342358146527
+      stunned_daze_yellow_sheet2_8x8_256x256px_53: -1618747937827418470
+      stunned_daze_yellow_sheet2_8x8_256x256px_54: -2888679269772731712
+      stunned_daze_yellow_sheet2_8x8_256x256px_55: 1898359879508543661
+      stunned_daze_yellow_sheet2_8x8_256x256px_56: 2871364966080194658
+      stunned_daze_yellow_sheet2_8x8_256x256px_57: 5687474936371694772
+      stunned_daze_yellow_sheet2_8x8_256x256px_58: -191309983180886875
+      stunned_daze_yellow_sheet2_8x8_256x256px_59: 2709095150817608051
+      stunned_daze_yellow_sheet2_8x8_256x256px_6: 7753101414896267444
+      stunned_daze_yellow_sheet2_8x8_256x256px_60: 7134895021072100254
+      stunned_daze_yellow_sheet2_8x8_256x256px_61: -5636407619906607465
+      stunned_daze_yellow_sheet2_8x8_256x256px_62: -3833902327136406021
+      stunned_daze_yellow_sheet2_8x8_256x256px_63: -7690894638982976146
+      stunned_daze_yellow_sheet2_8x8_256x256px_7: -6904114828944627540
+      stunned_daze_yellow_sheet2_8x8_256x256px_8: -4734141892761138819
+      stunned_daze_yellow_sheet2_8x8_256x256px_9: -1110353064469473259
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

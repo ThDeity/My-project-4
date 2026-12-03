@@ -1,0 +1,964 @@
+fileFormatVersion: 2
+guid: 44bebba387c496642965d1ad0c88cbee
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -2601812087235486672
+    second: flame_aura_ember_red_sheet1_8x4_256x512px_0
+  - first:
+      213: 3603050564163253654
+    second: flame_aura_ember_red_sheet1_8x4_256x512px_1
+  - first:
+      213: 5794528648361970129
+    second: flame_aura_ember_red_sheet1_8x4_256x512px_2
+  - first:
+      213: 6690567985390960065
+    second: flame_aura_ember_red_sheet1_8x4_256x512px_3
+  - first:
+      213: -2063498678521634996
+    second: flame_aura_ember_red_sheet1_8x4_256x512px_4
+  - first:
+      213: 1621187164262875484
+    second: flame_aura_ember_red_sheet1_8x4_256x512px_5
+  - first:
+      213: -3231975022865811011
+    second: flame_aura_ember_red_sheet1_8x4_256x512px_6
+  - first:
+      213: 7659810417607326967
+    second: flame_aura_ember_red_sheet1_8x4_256x512px_7
+  - first:
+      213: -5399493309173118673
+    second: flame_aura_ember_red_sheet1_8x4_256x512px_8
+  - first:
+      213: -8791541316773118545
+    second: flame_aura_ember_red_sheet1_8x4_256x512px_9
+  - first:
+      213: -1065133897531939711
+    second: flame_aura_ember_red_sheet1_8x4_256x512px_10
+  - first:
+      213: -7336649541542399942
+    second: flame_aura_ember_red_sheet1_8x4_256x512px_11
+  - first:
+      213: 6094815470058512770
+    second: flame_aura_ember_red_sheet1_8x4_256x512px_12
+  - first:
+      213: -2618068433139719088
+    second: flame_aura_ember_red_sheet1_8x4_256x512px_13
+  - first:
+      213: 3271007737511562529
+    second: flame_aura_ember_red_sheet1_8x4_256x512px_14
+  - first:
+      213: -4505204843730511144
+    second: flame_aura_ember_red_sheet1_8x4_256x512px_15
+  - first:
+      213: 1455611538783934629
+    second: flame_aura_ember_red_sheet1_8x4_256x512px_16
+  - first:
+      213: 4263336624202301408
+    second: flame_aura_ember_red_sheet1_8x4_256x512px_17
+  - first:
+      213: 716340155482979975
+    second: flame_aura_ember_red_sheet1_8x4_256x512px_18
+  - first:
+      213: -6246153162469566750
+    second: flame_aura_ember_red_sheet1_8x4_256x512px_19
+  - first:
+      213: 6002445815966059641
+    second: flame_aura_ember_red_sheet1_8x4_256x512px_20
+  - first:
+      213: -204332218449574089
+    second: flame_aura_ember_red_sheet1_8x4_256x512px_21
+  - first:
+      213: -4765375483132340431
+    second: flame_aura_ember_red_sheet1_8x4_256x512px_22
+  - first:
+      213: 3695293411371567754
+    second: flame_aura_ember_red_sheet1_8x4_256x512px_23
+  - first:
+      213: 54679967684380491
+    second: flame_aura_ember_red_sheet1_8x4_256x512px_24
+  - first:
+      213: -7234650979132098953
+    second: flame_aura_ember_red_sheet1_8x4_256x512px_25
+  - first:
+      213: -2525245271705583215
+    second: flame_aura_ember_red_sheet1_8x4_256x512px_26
+  - first:
+      213: -2207810641941317609
+    second: flame_aura_ember_red_sheet1_8x4_256x512px_27
+  - first:
+      213: 2315399556414452617
+    second: flame_aura_ember_red_sheet1_8x4_256x512px_28
+  - first:
+      213: 1209669314720822311
+    second: flame_aura_ember_red_sheet1_8x4_256x512px_29
+  - first:
+      213: 1685821044010415674
+    second: flame_aura_ember_red_sheet1_8x4_256x512px_30
+  - first:
+      213: 2983204436609393039
+    second: flame_aura_ember_red_sheet1_8x4_256x512px_31
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: flame_aura_ember_red_sheet1_8x4_256x512px_0
+      rect:
+        serializedVersion: 2
+        x: 6
+        y: 1536
+        width: 246
+        height: 501
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 03cd20011b184ebd0800000000000000
+      internalID: -2601812087235486672
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame_aura_ember_red_sheet1_8x4_256x512px_1
+      rect:
+        serializedVersion: 2
+        x: 262
+        y: 1537
+        width: 245
+        height: 504
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 695b8b8f56b900230800000000000000
+      internalID: 3603050564163253654
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame_aura_ember_red_sheet1_8x4_256x512px_2
+      rect:
+        serializedVersion: 2
+        x: 518
+        y: 1537
+        width: 245
+        height: 505
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d9807eda1d4a6050800000000000000
+      internalID: 5794528648361970129
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame_aura_ember_red_sheet1_8x4_256x512px_3
+      rect:
+        serializedVersion: 2
+        x: 774
+        y: 1537
+        width: 244
+        height: 505
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1cd34d2722ca9dc50800000000000000
+      internalID: 6690567985390960065
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame_aura_ember_red_sheet1_8x4_256x512px_4
+      rect:
+        serializedVersion: 2
+        x: 1030
+        y: 1537
+        width: 244
+        height: 506
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4fda3082eafc53e0800000000000000
+      internalID: -2063498678521634996
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame_aura_ember_red_sheet1_8x4_256x512px_5
+      rect:
+        serializedVersion: 2
+        x: 1286
+        y: 1537
+        width: 245
+        height: 507
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c51cf40f22d9f7610800000000000000
+      internalID: 1621187164262875484
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame_aura_ember_red_sheet1_8x4_256x512px_6
+      rect:
+        serializedVersion: 2
+        x: 1542
+        y: 1537
+        width: 244
+        height: 508
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db9f52727d7b523d0800000000000000
+      internalID: -3231975022865811011
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame_aura_ember_red_sheet1_8x4_256x512px_7
+      rect:
+        serializedVersion: 2
+        x: 1798
+        y: 1537
+        width: 244
+        height: 508
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7fc325ccdfc1d4a60800000000000000
+      internalID: 7659810417607326967
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame_aura_ember_red_sheet1_8x4_256x512px_8
+      rect:
+        serializedVersion: 2
+        x: 6
+        y: 1025
+        width: 244
+        height: 508
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2943ab61752115b0800000000000000
+      internalID: -5399493309173118673
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame_aura_ember_red_sheet1_8x4_256x512px_9
+      rect:
+        serializedVersion: 2
+        x: 262
+        y: 1025
+        width: 244
+        height: 506
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fad719180cb2ef580800000000000000
+      internalID: -8791541316773118545
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame_aura_ember_red_sheet1_8x4_256x512px_10
+      rect:
+        serializedVersion: 2
+        x: 518
+        y: 1025
+        width: 244
+        height: 506
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 184a16f0d52e731f0800000000000000
+      internalID: -1065133897531939711
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame_aura_ember_red_sheet1_8x4_256x512px_11
+      rect:
+        serializedVersion: 2
+        x: 774
+        y: 1024
+        width: 244
+        height: 507
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3035dafc1cfe2a90800000000000000
+      internalID: -7336649541542399942
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame_aura_ember_red_sheet1_8x4_256x512px_12
+      rect:
+        serializedVersion: 2
+        x: 1030
+        y: 1025
+        width: 244
+        height: 506
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 281a468d062259450800000000000000
+      internalID: 6094815470058512770
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame_aura_ember_red_sheet1_8x4_256x512px_13
+      rect:
+        serializedVersion: 2
+        x: 1286
+        y: 1025
+        width: 244
+        height: 506
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0542b0591a0caabd0800000000000000
+      internalID: -2618068433139719088
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame_aura_ember_red_sheet1_8x4_256x512px_14
+      rect:
+        serializedVersion: 2
+        x: 1542
+        y: 1024
+        width: 244
+        height: 505
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12d4eebe434f46d20800000000000000
+      internalID: 3271007737511562529
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame_aura_ember_red_sheet1_8x4_256x512px_15
+      rect:
+        serializedVersion: 2
+        x: 1798
+        y: 1025
+        width: 244
+        height: 502
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8dad211701c4a71c0800000000000000
+      internalID: -4505204843730511144
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame_aura_ember_red_sheet1_8x4_256x512px_16
+      rect:
+        serializedVersion: 2
+        x: 6
+        y: 513
+        width: 245
+        height: 503
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a81d2c7bfe533410800000000000000
+      internalID: 1455611538783934629
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame_aura_ember_red_sheet1_8x4_256x512px_17
+      rect:
+        serializedVersion: 2
+        x: 262
+        y: 513
+        width: 246
+        height: 505
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0efbd73521a6a2b30800000000000000
+      internalID: 4263336624202301408
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame_aura_ember_red_sheet1_8x4_256x512px_18
+      rect:
+        serializedVersion: 2
+        x: 518
+        y: 513
+        width: 247
+        height: 506
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78e39e97393f0f900800000000000000
+      internalID: 716340155482979975
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame_aura_ember_red_sheet1_8x4_256x512px_19
+      rect:
+        serializedVersion: 2
+        x: 773
+        y: 513
+        width: 248
+        height: 507
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e69152dac43159a0800000000000000
+      internalID: -6246153162469566750
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame_aura_ember_red_sheet1_8x4_256x512px_20
+      rect:
+        serializedVersion: 2
+        x: 1028
+        y: 513
+        width: 250
+        height: 507
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97ccf24daa8fc4350800000000000000
+      internalID: 6002445815966059641
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame_aura_ember_red_sheet1_8x4_256x512px_21
+      rect:
+        serializedVersion: 2
+        x: 1282
+        y: 513
+        width: 252
+        height: 508
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 737452f0ee01a2df0800000000000000
+      internalID: -204332218449574089
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame_aura_ember_red_sheet1_8x4_256x512px_22
+      rect:
+        serializedVersion: 2
+        x: 1537
+        y: 513
+        width: 253
+        height: 507
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1379a820f3cfdddb0800000000000000
+      internalID: -4765375483132340431
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame_aura_ember_red_sheet1_8x4_256x512px_23
+      rect:
+        serializedVersion: 2
+        x: 1793
+        y: 513
+        width: 249
+        height: 507
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8ac4a577c1584330800000000000000
+      internalID: 3695293411371567754
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame_aura_ember_red_sheet1_8x4_256x512px_24
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 1
+        width: 248
+        height: 506
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b474822142342c000800000000000000
+      internalID: 54679967684380491
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame_aura_ember_red_sheet1_8x4_256x512px_25
+      rect:
+        serializedVersion: 2
+        x: 260
+        y: 1
+        width: 246
+        height: 506
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77636eae34b599b90800000000000000
+      internalID: -7234650979132098953
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame_aura_ember_red_sheet1_8x4_256x512px_26
+      rect:
+        serializedVersion: 2
+        x: 517
+        y: 1
+        width: 245
+        height: 507
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19101410ec684fcd0800000000000000
+      internalID: -2525245271705583215
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame_aura_ember_red_sheet1_8x4_256x512px_27
+      rect:
+        serializedVersion: 2
+        x: 774
+        y: 1
+        width: 246
+        height: 507
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 718b2cb2be74c51e0800000000000000
+      internalID: -2207810641941317609
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame_aura_ember_red_sheet1_8x4_256x512px_28
+      rect:
+        serializedVersion: 2
+        x: 1030
+        y: 0
+        width: 247
+        height: 509
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9833e2901a3f12020800000000000000
+      internalID: 2315399556414452617
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame_aura_ember_red_sheet1_8x4_256x512px_29
+      rect:
+        serializedVersion: 2
+        x: 1286
+        y: 0
+        width: 247
+        height: 509
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 724ff9725db99c010800000000000000
+      internalID: 1209669314720822311
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame_aura_ember_red_sheet1_8x4_256x512px_30
+      rect:
+        serializedVersion: 2
+        x: 1539
+        y: 0
+        width: 251
+        height: 509
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a367e13ce4d356710800000000000000
+      internalID: 1685821044010415674
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame_aura_ember_red_sheet1_8x4_256x512px_31
+      rect:
+        serializedVersion: 2
+        x: 1794
+        y: 0
+        width: 252
+        height: 508
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f81e87021a8766920800000000000000
+      internalID: 2983204436609393039
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      flame_aura_ember_red_sheet1_8x4_256x512px_0: -2601812087235486672
+      flame_aura_ember_red_sheet1_8x4_256x512px_1: 3603050564163253654
+      flame_aura_ember_red_sheet1_8x4_256x512px_10: -1065133897531939711
+      flame_aura_ember_red_sheet1_8x4_256x512px_11: -7336649541542399942
+      flame_aura_ember_red_sheet1_8x4_256x512px_12: 6094815470058512770
+      flame_aura_ember_red_sheet1_8x4_256x512px_13: -2618068433139719088
+      flame_aura_ember_red_sheet1_8x4_256x512px_14: 3271007737511562529
+      flame_aura_ember_red_sheet1_8x4_256x512px_15: -4505204843730511144
+      flame_aura_ember_red_sheet1_8x4_256x512px_16: 1455611538783934629
+      flame_aura_ember_red_sheet1_8x4_256x512px_17: 4263336624202301408
+      flame_aura_ember_red_sheet1_8x4_256x512px_18: 716340155482979975
+      flame_aura_ember_red_sheet1_8x4_256x512px_19: -6246153162469566750
+      flame_aura_ember_red_sheet1_8x4_256x512px_2: 5794528648361970129
+      flame_aura_ember_red_sheet1_8x4_256x512px_20: 6002445815966059641
+      flame_aura_ember_red_sheet1_8x4_256x512px_21: -204332218449574089
+      flame_aura_ember_red_sheet1_8x4_256x512px_22: -4765375483132340431
+      flame_aura_ember_red_sheet1_8x4_256x512px_23: 3695293411371567754
+      flame_aura_ember_red_sheet1_8x4_256x512px_24: 54679967684380491
+      flame_aura_ember_red_sheet1_8x4_256x512px_25: -7234650979132098953
+      flame_aura_ember_red_sheet1_8x4_256x512px_26: -2525245271705583215
+      flame_aura_ember_red_sheet1_8x4_256x512px_27: -2207810641941317609
+      flame_aura_ember_red_sheet1_8x4_256x512px_28: 2315399556414452617
+      flame_aura_ember_red_sheet1_8x4_256x512px_29: 1209669314720822311
+      flame_aura_ember_red_sheet1_8x4_256x512px_3: 6690567985390960065
+      flame_aura_ember_red_sheet1_8x4_256x512px_30: 1685821044010415674
+      flame_aura_ember_red_sheet1_8x4_256x512px_31: 2983204436609393039
+      flame_aura_ember_red_sheet1_8x4_256x512px_4: -2063498678521634996
+      flame_aura_ember_red_sheet1_8x4_256x512px_5: 1621187164262875484
+      flame_aura_ember_red_sheet1_8x4_256x512px_6: -3231975022865811011
+      flame_aura_ember_red_sheet1_8x4_256x512px_7: 7659810417607326967
+      flame_aura_ember_red_sheet1_8x4_256x512px_8: -5399493309173118673
+      flame_aura_ember_red_sheet1_8x4_256x512px_9: -8791541316773118545
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

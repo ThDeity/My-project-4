@@ -1,0 +1,2784 @@
+fileFormatVersion: 2
+guid: 7b817c04ad163e74a89e5573c676fc66
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 5598371008831330444
+    second: landing_dust_sandstone_sheet1_8x8_256x256px_0
+  - first:
+      213: 3590745185303829207
+    second: landing_dust_sandstone_sheet1_8x8_256x256px_1
+  - first:
+      213: -4599334535997959772
+    second: landing_dust_sandstone_sheet1_8x8_256x256px_2
+  - first:
+      213: -3944007396259665753
+    second: landing_dust_sandstone_sheet1_8x8_256x256px_3
+  - first:
+      213: 2582663968903517468
+    second: landing_dust_sandstone_sheet1_8x8_256x256px_4
+  - first:
+      213: 1472489970715550737
+    second: landing_dust_sandstone_sheet1_8x8_256x256px_5
+  - first:
+      213: -8131707089300703855
+    second: landing_dust_sandstone_sheet1_8x8_256x256px_6
+  - first:
+      213: -3101875079399486594
+    second: landing_dust_sandstone_sheet1_8x8_256x256px_7
+  - first:
+      213: 5977633106226924839
+    second: landing_dust_sandstone_sheet1_8x8_256x256px_8
+  - first:
+      213: -310153675999277888
+    second: landing_dust_sandstone_sheet1_8x8_256x256px_9
+  - first:
+      213: 7066018135708935296
+    second: landing_dust_sandstone_sheet1_8x8_256x256px_10
+  - first:
+      213: 2992522396053997325
+    second: landing_dust_sandstone_sheet1_8x8_256x256px_11
+  - first:
+      213: -137167474677707491
+    second: landing_dust_sandstone_sheet1_8x8_256x256px_12
+  - first:
+      213: 3213329999940136798
+    second: landing_dust_sandstone_sheet1_8x8_256x256px_13
+  - first:
+      213: 8827056990245175667
+    second: landing_dust_sandstone_sheet1_8x8_256x256px_14
+  - first:
+      213: 3194960141285126677
+    second: landing_dust_sandstone_sheet1_8x8_256x256px_15
+  - first:
+      213: -8562031221778085864
+    second: landing_dust_sandstone_sheet1_8x8_256x256px_16
+  - first:
+      213: -7398672608445099672
+    second: landing_dust_sandstone_sheet1_8x8_256x256px_17
+  - first:
+      213: -8341090842152096059
+    second: landing_dust_sandstone_sheet1_8x8_256x256px_18
+  - first:
+      213: -3914252591469435646
+    second: landing_dust_sandstone_sheet1_8x8_256x256px_19
+  - first:
+      213: 6349336532650321971
+    second: landing_dust_sandstone_sheet1_8x8_256x256px_20
+  - first:
+      213: -5620862729149014195
+    second: landing_dust_sandstone_sheet1_8x8_256x256px_21
+  - first:
+      213: 7203862109953071962
+    second: landing_dust_sandstone_sheet1_8x8_256x256px_22
+  - first:
+      213: 5096079766858344564
+    second: landing_dust_sandstone_sheet1_8x8_256x256px_23
+  - first:
+      213: -4907412603159824322
+    second: landing_dust_sandstone_sheet1_8x8_256x256px_24
+  - first:
+      213: 5973474145447417478
+    second: landing_dust_sandstone_sheet1_8x8_256x256px_25
+  - first:
+      213: 5222670708462032286
+    second: landing_dust_sandstone_sheet1_8x8_256x256px_26
+  - first:
+      213: 8473103375499925434
+    second: landing_dust_sandstone_sheet1_8x8_256x256px_27
+  - first:
+      213: 4134391032469519606
+    second: landing_dust_sandstone_sheet1_8x8_256x256px_28
+  - first:
+      213: -7463530900143921661
+    second: landing_dust_sandstone_sheet1_8x8_256x256px_29
+  - first:
+      213: 3515771291240757573
+    second: landing_dust_sandstone_sheet1_8x8_256x256px_30
+  - first:
+      213: -4380267422194066770
+    second: landing_dust_sandstone_sheet1_8x8_256x256px_31
+  - first:
+      213: -5956661702327304325
+    second: landing_dust_sandstone_sheet1_8x8_256x256px_32
+  - first:
+      213: 2477440271952883420
+    second: landing_dust_sandstone_sheet1_8x8_256x256px_33
+  - first:
+      213: 6544438563807795029
+    second: landing_dust_sandstone_sheet1_8x8_256x256px_34
+  - first:
+      213: 4605992995061424083
+    second: landing_dust_sandstone_sheet1_8x8_256x256px_35
+  - first:
+      213: -1442672985892869139
+    second: landing_dust_sandstone_sheet1_8x8_256x256px_36
+  - first:
+      213: 7429303315191755935
+    second: landing_dust_sandstone_sheet1_8x8_256x256px_37
+  - first:
+      213: -1938325976688518874
+    second: landing_dust_sandstone_sheet1_8x8_256x256px_38
+  - first:
+      213: 5413316467454099485
+    second: landing_dust_sandstone_sheet1_8x8_256x256px_39
+  - first:
+      213: -9054689388280877898
+    second: landing_dust_sandstone_sheet1_8x8_256x256px_40
+  - first:
+      213: -2751157276235893723
+    second: landing_dust_sandstone_sheet1_8x8_256x256px_41
+  - first:
+      213: 3388116707858442539
+    second: landing_dust_sandstone_sheet1_8x8_256x256px_42
+  - first:
+      213: -2954096340135820014
+    second: landing_dust_sandstone_sheet1_8x8_256x256px_43
+  - first:
+      213: -2283767612796537645
+    second: landing_dust_sandstone_sheet1_8x8_256x256px_44
+  - first:
+      213: -7047481804143826230
+    second: landing_dust_sandstone_sheet1_8x8_256x256px_45
+  - first:
+      213: 8637698645874927848
+    second: landing_dust_sandstone_sheet1_8x8_256x256px_46
+  - first:
+      213: 4846426614169289292
+    second: landing_dust_sandstone_sheet1_8x8_256x256px_47
+  - first:
+      213: 3137405475198929866
+    second: landing_dust_sandstone_sheet1_8x8_256x256px_48
+  - first:
+      213: -7715785545446695001
+    second: landing_dust_sandstone_sheet1_8x8_256x256px_49
+  - first:
+      213: 6808770710995056002
+    second: landing_dust_sandstone_sheet1_8x8_256x256px_50
+  - first:
+      213: -4366249418140005112
+    second: landing_dust_sandstone_sheet1_8x8_256x256px_51
+  - first:
+      213: -7455646039160703335
+    second: landing_dust_sandstone_sheet1_8x8_256x256px_52
+  - first:
+      213: 6830564858502253943
+    second: landing_dust_sandstone_sheet1_8x8_256x256px_53
+  - first:
+      213: 2807341943726886578
+    second: landing_dust_sandstone_sheet1_8x8_256x256px_54
+  - first:
+      213: 6853756445023426251
+    second: landing_dust_sandstone_sheet1_8x8_256x256px_55
+  - first:
+      213: -5808037515655264749
+    second: landing_dust_sandstone_sheet1_8x8_256x256px_56
+  - first:
+      213: 333281290452807428
+    second: landing_dust_sandstone_sheet1_8x8_256x256px_57
+  - first:
+      213: 7590066784544638011
+    second: landing_dust_sandstone_sheet1_8x8_256x256px_58
+  - first:
+      213: 5882698892959446221
+    second: landing_dust_sandstone_sheet1_8x8_256x256px_59
+  - first:
+      213: 2014238265813595408
+    second: landing_dust_sandstone_sheet1_8x8_256x256px_60
+  - first:
+      213: 2605222427674185174
+    second: landing_dust_sandstone_sheet1_8x8_256x256px_61
+  - first:
+      213: 6888087367289119303
+    second: landing_dust_sandstone_sheet1_8x8_256x256px_62
+  - first:
+      213: -2873110241091245029
+    second: landing_dust_sandstone_sheet1_8x8_256x256px_63
+  - first:
+      213: -187553243694917816
+    second: landing_dust_sandstone_sheet1_8x8_256x256px_64
+  - first:
+      213: -2849049762998219631
+    second: landing_dust_sandstone_sheet1_8x8_256x256px_65
+  - first:
+      213: -7797390059541419774
+    second: landing_dust_sandstone_sheet1_8x8_256x256px_66
+  - first:
+      213: -5309710104777557164
+    second: landing_dust_sandstone_sheet1_8x8_256x256px_67
+  - first:
+      213: 9079544905610220192
+    second: landing_dust_sandstone_sheet1_8x8_256x256px_68
+  - first:
+      213: 8595069589722474621
+    second: landing_dust_sandstone_sheet1_8x8_256x256px_69
+  - first:
+      213: -652169605993627078
+    second: landing_dust_sandstone_sheet1_8x8_256x256px_70
+  - first:
+      213: 9116341068133637926
+    second: landing_dust_sandstone_sheet1_8x8_256x256px_71
+  - first:
+      213: -5112076603728474901
+    second: landing_dust_sandstone_sheet1_8x8_256x256px_72
+  - first:
+      213: 1218350193096814973
+    second: landing_dust_sandstone_sheet1_8x8_256x256px_73
+  - first:
+      213: 1249508820747905648
+    second: landing_dust_sandstone_sheet1_8x8_256x256px_74
+  - first:
+      213: -8922446715315328591
+    second: landing_dust_sandstone_sheet1_8x8_256x256px_75
+  - first:
+      213: -5527697029836347438
+    second: landing_dust_sandstone_sheet1_8x8_256x256px_76
+  - first:
+      213: 7695803767708924621
+    second: landing_dust_sandstone_sheet1_8x8_256x256px_77
+  - first:
+      213: -7129741203459265534
+    second: landing_dust_sandstone_sheet1_8x8_256x256px_78
+  - first:
+      213: 4744986730108110222
+    second: landing_dust_sandstone_sheet1_8x8_256x256px_79
+  - first:
+      213: -988416555921127723
+    second: landing_dust_sandstone_sheet1_8x8_256x256px_80
+  - first:
+      213: 915590564271402952
+    second: landing_dust_sandstone_sheet1_8x8_256x256px_81
+  - first:
+      213: 2774124268864643166
+    second: landing_dust_sandstone_sheet1_8x8_256x256px_82
+  - first:
+      213: -2354885227049375230
+    second: landing_dust_sandstone_sheet1_8x8_256x256px_83
+  - first:
+      213: -5477419924082201698
+    second: landing_dust_sandstone_sheet1_8x8_256x256px_84
+  - first:
+      213: -8983635240799565041
+    second: landing_dust_sandstone_sheet1_8x8_256x256px_85
+  - first:
+      213: -7755655696235779144
+    second: landing_dust_sandstone_sheet1_8x8_256x256px_86
+  - first:
+      213: 6118009343056995793
+    second: landing_dust_sandstone_sheet1_8x8_256x256px_87
+  - first:
+      213: 319844199615869803
+    second: landing_dust_sandstone_sheet1_8x8_256x256px_88
+  - first:
+      213: 8970925279215959174
+    second: landing_dust_sandstone_sheet1_8x8_256x256px_89
+  - first:
+      213: 1062543175930716303
+    second: landing_dust_sandstone_sheet1_8x8_256x256px_90
+  - first:
+      213: -3918066222402837240
+    second: landing_dust_sandstone_sheet1_8x8_256x256px_91
+  - first:
+      213: -6669921363961671771
+    second: landing_dust_sandstone_sheet1_8x8_256x256px_92
+  - first:
+      213: -4092623869856942530
+    second: landing_dust_sandstone_sheet1_8x8_256x256px_93
+  - first:
+      213: 4763135724061829158
+    second: landing_dust_sandstone_sheet1_8x8_256x256px_94
+  - first:
+      213: 8645336806350117452
+    second: landing_dust_sandstone_sheet1_8x8_256x256px_95
+  - first:
+      213: 241698071833485388
+    second: landing_dust_sandstone_sheet1_8x8_256x256px_96
+  - first:
+      213: 784394623162102037
+    second: landing_dust_sandstone_sheet1_8x8_256x256px_97
+  - first:
+      213: 1871542977448104175
+    second: landing_dust_sandstone_sheet1_8x8_256x256px_98
+  - first:
+      213: -1325174327544908107
+    second: landing_dust_sandstone_sheet1_8x8_256x256px_99
+  - first:
+      213: -2176446761639149290
+    second: landing_dust_sandstone_sheet1_8x8_256x256px_100
+  - first:
+      213: 4127851385578114538
+    second: landing_dust_sandstone_sheet1_8x8_256x256px_101
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: landing_dust_sandstone_sheet1_8x8_256x256px_0
+      rect:
+        serializedVersion: 2
+        x: 107
+        y: 1863
+        width: 42
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c889c3665c861bd40800000000000000
+      internalID: 5598371008831330444
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: landing_dust_sandstone_sheet1_8x8_256x256px_1
+      rect:
+        serializedVersion: 2
+        x: 347
+        y: 1863
+        width: 71
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7da9af0b8b3e4d130800000000000000
+      internalID: 3590745185303829207
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: landing_dust_sandstone_sheet1_8x8_256x256px_2
+      rect:
+        serializedVersion: 2
+        x: 598
+        y: 1863
+        width: 81
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a1d7aa9b91eb20c0800000000000000
+      internalID: -4599334535997959772
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: landing_dust_sandstone_sheet1_8x8_256x256px_3
+      rect:
+        serializedVersion: 2
+        x: 848
+        y: 1863
+        width: 94
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a8ed6a5b221449c0800000000000000
+      internalID: -3944007396259665753
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: landing_dust_sandstone_sheet1_8x8_256x256px_4
+      rect:
+        serializedVersion: 2
+        x: 1098
+        y: 1863
+        width: 106
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c15d1b8323777d320800000000000000
+      internalID: 2582663968903517468
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: landing_dust_sandstone_sheet1_8x8_256x256px_5
+      rect:
+        serializedVersion: 2
+        x: 1349
+        y: 1863
+        width: 116
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11463d7a3d55f6410800000000000000
+      internalID: 1472489970715550737
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: landing_dust_sandstone_sheet1_8x8_256x256px_6
+      rect:
+        serializedVersion: 2
+        x: 1600
+        y: 1863
+        width: 126
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 195b4b46c7f562f80800000000000000
+      internalID: -8131707089300703855
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: landing_dust_sandstone_sheet1_8x8_256x256px_7
+      rect:
+        serializedVersion: 2
+        x: 1852
+        y: 1863
+        width: 135
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7bc1cabc0de3f4d0800000000000000
+      internalID: -3101875079399486594
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: landing_dust_sandstone_sheet1_8x8_256x256px_8
+      rect:
+        serializedVersion: 2
+        x: 56
+        y: 1607
+        width: 143
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72d4546a3a1d4f250800000000000000
+      internalID: 5977633106226924839
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: landing_dust_sandstone_sheet1_8x8_256x256px_9
+      rect:
+        serializedVersion: 2
+        x: 309
+        y: 1606
+        width: 150
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0cc084cffdc12bbf0800000000000000
+      internalID: -310153675999277888
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: landing_dust_sandstone_sheet1_8x8_256x256px_10
+      rect:
+        serializedVersion: 2
+        x: 562
+        y: 1606
+        width: 157
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 084266b9e0a8f0260800000000000000
+      internalID: 7066018135708935296
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: landing_dust_sandstone_sheet1_8x8_256x256px_11
+      rect:
+        serializedVersion: 2
+        x: 815
+        y: 1606
+        width: 162
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d07033f9343978920800000000000000
+      internalID: 2992522396053997325
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: landing_dust_sandstone_sheet1_8x8_256x256px_12
+      rect:
+        serializedVersion: 2
+        x: 1068
+        y: 1606
+        width: 168
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d1d091598eea81ef0800000000000000
+      internalID: -137167474677707491
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: landing_dust_sandstone_sheet1_8x8_256x256px_13
+      rect:
+        serializedVersion: 2
+        x: 1321
+        y: 1607
+        width: 173
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5fa9882c9a089c20800000000000000
+      internalID: 3213329999940136798
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: landing_dust_sandstone_sheet1_8x8_256x256px_14
+      rect:
+        serializedVersion: 2
+        x: 1575
+        y: 1606
+        width: 178
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37141bb9091008a70800000000000000
+      internalID: 8827056990245175667
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: landing_dust_sandstone_sheet1_8x8_256x256px_15
+      rect:
+        serializedVersion: 2
+        x: 1828
+        y: 1606
+        width: 182
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 512f4d42257c65c20800000000000000
+      internalID: 3194960141285126677
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: landing_dust_sandstone_sheet1_8x8_256x256px_16
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 1349
+        width: 186
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8180d16a7fd8d2980800000000000000
+      internalID: -8562031221778085864
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: landing_dust_sandstone_sheet1_8x8_256x256px_17
+      rect:
+        serializedVersion: 2
+        x: 289
+        y: 1350
+        width: 189
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86197346672a25990800000000000000
+      internalID: -7398672608445099672
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: landing_dust_sandstone_sheet1_8x8_256x256px_18
+      rect:
+        serializedVersion: 2
+        x: 543
+        y: 1349
+        width: 192
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5cea242721e7e3c80800000000000000
+      internalID: -8341090842152096059
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: landing_dust_sandstone_sheet1_8x8_256x256px_19
+      rect:
+        serializedVersion: 2
+        x: 798
+        y: 1349
+        width: 194
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 205ef44b108cda9c0800000000000000
+      internalID: -3914252591469435646
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: landing_dust_sandstone_sheet1_8x8_256x256px_20
+      rect:
+        serializedVersion: 2
+        x: 1052
+        y: 1350
+        width: 198
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 338680cafef5d1850800000000000000
+      internalID: 6349336532650321971
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: landing_dust_sandstone_sheet1_8x8_256x256px_21
+      rect:
+        serializedVersion: 2
+        x: 1307
+        y: 1351
+        width: 203
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4f17d1e02faef1b0800000000000000
+      internalID: -5620862729149014195
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: landing_dust_sandstone_sheet1_8x8_256x256px_22
+      rect:
+        serializedVersion: 2
+        x: 1563
+        y: 1350
+        width: 205
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5b16aadb6249f360800000000000000
+      internalID: 7203862109953071962
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: landing_dust_sandstone_sheet1_8x8_256x256px_23
+      rect:
+        serializedVersion: 2
+        x: 1819
+        y: 1350
+        width: 206
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 478a5aa3c89e8b640800000000000000
+      internalID: 5096079766858344564
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: landing_dust_sandstone_sheet1_8x8_256x256px_24
+      rect:
+        serializedVersion: 2
+        x: 27
+        y: 1095
+        width: 207
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e38326eec3e55ebb0800000000000000
+      internalID: -4907412603159824322
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: landing_dust_sandstone_sheet1_8x8_256x256px_25
+      rect:
+        serializedVersion: 2
+        x: 282
+        y: 1095
+        width: 209
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6869f52261b06e250800000000000000
+      internalID: 5973474145447417478
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: landing_dust_sandstone_sheet1_8x8_256x256px_26
+      rect:
+        serializedVersion: 2
+        x: 537
+        y: 1095
+        width: 211
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9597b4a657aa7840800000000000000
+      internalID: 5222670708462032286
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: landing_dust_sandstone_sheet1_8x8_256x256px_27
+      rect:
+        serializedVersion: 2
+        x: 789
+        y: 1095
+        width: 216
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab716d9a0a2869570800000000000000
+      internalID: 8473103375499925434
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: landing_dust_sandstone_sheet1_8x8_256x256px_28
+      rect:
+        serializedVersion: 2
+        x: 1049
+        y: 1096
+        width: 213
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6fcf7e43dbe406930800000000000000
+      internalID: 4134391032469519606
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: landing_dust_sandstone_sheet1_8x8_256x256px_29
+      rect:
+        serializedVersion: 2
+        x: 1306
+        y: 1096
+        width: 213
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 30625c690363c6890800000000000000
+      internalID: -7463530900143921661
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: landing_dust_sandstone_sheet1_8x8_256x256px_30
+      rect:
+        serializedVersion: 2
+        x: 1562
+        y: 1095
+        width: 213
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 549fbedac578ac030800000000000000
+      internalID: 3515771291240757573
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: landing_dust_sandstone_sheet1_8x8_256x256px_31
+      rect:
+        serializedVersion: 2
+        x: 1817
+        y: 1096
+        width: 105
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eaa18e6bcf92633c0800000000000000
+      internalID: -4380267422194066770
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: landing_dust_sandstone_sheet1_8x8_256x256px_32
+      rect:
+        serializedVersion: 2
+        x: 1918
+        y: 1131
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7f7b91ddbfa55da0800000000000000
+      internalID: -5956661702327304325
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: landing_dust_sandstone_sheet1_8x8_256x256px_33
+      rect:
+        serializedVersion: 2
+        x: 1922
+        y: 1097
+        width: 111
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cdeaff12dc2a16220800000000000000
+      internalID: 2477440271952883420
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: landing_dust_sandstone_sheet1_8x8_256x256px_34
+      rect:
+        serializedVersion: 2
+        x: 23
+        y: 842
+        width: 103
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 557912a233482da50800000000000000
+      internalID: 6544438563807795029
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: landing_dust_sandstone_sheet1_8x8_256x256px_35
+      rect:
+        serializedVersion: 2
+        x: 134
+        y: 842
+        width: 106
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3dfd294b936cbef30800000000000000
+      internalID: 4605992995061424083
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: landing_dust_sandstone_sheet1_8x8_256x256px_36
+      rect:
+        serializedVersion: 2
+        x: 278
+        y: 840
+        width: 104
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: debadcc10989afbe0800000000000000
+      internalID: -1442672985892869139
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: landing_dust_sandstone_sheet1_8x8_256x256px_37
+      rect:
+        serializedVersion: 2
+        x: 386
+        y: 842
+        width: 111
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f94f2a6c0003a1760800000000000000
+      internalID: 7429303315191755935
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: landing_dust_sandstone_sheet1_8x8_256x256px_38
+      rect:
+        serializedVersion: 2
+        x: 531
+        y: 842
+        width: 107
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 629919c3bcea915e0800000000000000
+      internalID: -1938325976688518874
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: landing_dust_sandstone_sheet1_8x8_256x256px_39
+      rect:
+        serializedVersion: 2
+        x: 642
+        y: 843
+        width: 113
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d10cf5b65a6ff1b40800000000000000
+      internalID: 5413316467454099485
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: landing_dust_sandstone_sheet1_8x8_256x256px_40
+      rect:
+        serializedVersion: 2
+        x: 784
+        y: 842
+        width: 110
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6bce404a9f7475280800000000000000
+      internalID: -9054689388280877898
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: landing_dust_sandstone_sheet1_8x8_256x256px_41
+      rect:
+        serializedVersion: 2
+        x: 789
+        y: 869
+        width: 11
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5247ab4980de1d9d0800000000000000
+      internalID: -2751157276235893723
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: landing_dust_sandstone_sheet1_8x8_256x256px_42
+      rect:
+        serializedVersion: 2
+        x: 899
+        y: 842
+        width: 116
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b29e77dd132050f20800000000000000
+      internalID: 3388116707858442539
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: landing_dust_sandstone_sheet1_8x8_256x256px_43
+      rect:
+        serializedVersion: 2
+        x: 1042
+        y: 868
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2154ce5b701f007d0800000000000000
+      internalID: -2954096340135820014
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: landing_dust_sandstone_sheet1_8x8_256x256px_44
+      rect:
+        serializedVersion: 2
+        x: 1055
+        y: 843
+        width: 94
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d478b1c47d6e40e0800000000000000
+      internalID: -2283767612796537645
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: landing_dust_sandstone_sheet1_8x8_256x256px_45
+      rect:
+        serializedVersion: 2
+        x: 1160
+        y: 845
+        width: 105
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aca6af663a0523e90800000000000000
+      internalID: -7047481804143826230
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: landing_dust_sandstone_sheet1_8x8_256x256px_46
+      rect:
+        serializedVersion: 2
+        x: 1289
+        y: 844
+        width: 33
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e86f3867254fd770800000000000000
+      internalID: 8637698645874927848
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: landing_dust_sandstone_sheet1_8x8_256x256px_47
+      rect:
+        serializedVersion: 2
+        x: 1312
+        y: 844
+        width: 80
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c424f8ff357f14340800000000000000
+      internalID: 4846426614169289292
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: landing_dust_sandstone_sheet1_8x8_256x256px_48
+      rect:
+        serializedVersion: 2
+        x: 1417
+        y: 846
+        width: 116
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: acb099138ad4a8b20800000000000000
+      internalID: 3137405475198929866
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: landing_dust_sandstone_sheet1_8x8_256x256px_49
+      rect:
+        serializedVersion: 2
+        x: 1569
+        y: 865
+        width: 25
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7af5e882de50ce490800000000000000
+      internalID: -7715785545446695001
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: landing_dust_sandstone_sheet1_8x8_256x256px_50
+      rect:
+        serializedVersion: 2
+        x: 1585
+        y: 844
+        width: 60
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 285b1f123ec9d7e50800000000000000
+      internalID: 6808770710995056002
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: landing_dust_sandstone_sheet1_8x8_256x256px_51
+      rect:
+        serializedVersion: 2
+        x: 1685
+        y: 847
+        width: 80
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80d420f9947f763c0800000000000000
+      internalID: -4366249418140005112
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: landing_dust_sandstone_sheet1_8x8_256x256px_52
+      rect:
+        serializedVersion: 2
+        x: 1757
+        y: 871
+        width: 17
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99637c8dd69388890800000000000000
+      internalID: -7455646039160703335
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: landing_dust_sandstone_sheet1_8x8_256x256px_53
+      rect:
+        serializedVersion: 2
+        x: 1826
+        y: 877
+        width: 15
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77d0b468c8a0bce50800000000000000
+      internalID: 6830564858502253943
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: landing_dust_sandstone_sheet1_8x8_256x256px_54
+      rect:
+        serializedVersion: 2
+        x: 1835
+        y: 868
+        width: 14
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2be45e6bf9ea5f620800000000000000
+      internalID: 2807341943726886578
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: landing_dust_sandstone_sheet1_8x8_256x256px_55
+      rect:
+        serializedVersion: 2
+        x: 1843
+        y: 878
+        width: 29
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc65aaa8c2f6d1f50800000000000000
+      internalID: 6853756445023426251
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: landing_dust_sandstone_sheet1_8x8_256x256px_56
+      rect:
+        serializedVersion: 2
+        x: 1854
+        y: 861
+        width: 34
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 316c93dd6a4b56fa0800000000000000
+      internalID: -5808037515655264749
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: landing_dust_sandstone_sheet1_8x8_256x256px_57
+      rect:
+        serializedVersion: 2
+        x: 1946
+        y: 860
+        width: 57
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40f29bf519d00a400800000000000000
+      internalID: 333281290452807428
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: landing_dust_sandstone_sheet1_8x8_256x256px_58
+      rect:
+        serializedVersion: 2
+        x: 1975
+        y: 884
+        width: 16
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b344642d685555960800000000000000
+      internalID: 7590066784544638011
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: landing_dust_sandstone_sheet1_8x8_256x256px_59
+      rect:
+        serializedVersion: 2
+        x: 1995
+        y: 875
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc47e6ba97b83a150800000000000000
+      internalID: 5882698892959446221
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: landing_dust_sandstone_sheet1_8x8_256x256px_60
+      rect:
+        serializedVersion: 2
+        x: 2003
+        y: 873
+        width: 17
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 01571d6e70304fb10800000000000000
+      internalID: 2014238265813595408
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: landing_dust_sandstone_sheet1_8x8_256x256px_61
+      rect:
+        serializedVersion: 2
+        x: 130
+        y: 856
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6dd8662befb972420800000000000000
+      internalID: 2605222427674185174
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: landing_dust_sandstone_sheet1_8x8_256x256px_62
+      rect:
+        serializedVersion: 2
+        x: 749
+        y: 853
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 742af1547f6679f50800000000000000
+      internalID: 6888087367289119303
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: landing_dust_sandstone_sheet1_8x8_256x256px_63
+      rect:
+        serializedVersion: 2
+        x: 1037
+        y: 846
+        width: 31
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1c28374579a028d0800000000000000
+      internalID: -2873110241091245029
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: landing_dust_sandstone_sheet1_8x8_256x256px_64
+      rect:
+        serializedVersion: 2
+        x: 1389
+        y: 853
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 847971d815da56df0800000000000000
+      internalID: -187553243694917816
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: landing_dust_sandstone_sheet1_8x8_256x256px_65
+      rect:
+        serializedVersion: 2
+        x: 1392
+        y: 847
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19c8411e5542678d0800000000000000
+      internalID: -2849049762998219631
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: landing_dust_sandstone_sheet1_8x8_256x256px_66
+      rect:
+        serializedVersion: 2
+        x: 1542
+        y: 842
+        width: 35
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2092fdd9d0b1ac390800000000000000
+      internalID: -7797390059541419774
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: landing_dust_sandstone_sheet1_8x8_256x256px_67
+      rect:
+        serializedVersion: 2
+        x: 1647
+        y: 843
+        width: 14
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45b7e60bace1056b0800000000000000
+      internalID: -5309710104777557164
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: landing_dust_sandstone_sheet1_8x8_256x256px_68
+      rect:
+        serializedVersion: 2
+        x: 1674
+        y: 853
+        width: 13
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a2da157cf5010e70800000000000000
+      internalID: 9079544905610220192
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: landing_dust_sandstone_sheet1_8x8_256x256px_69
+      rect:
+        serializedVersion: 2
+        x: 1787
+        y: 840
+        width: 44
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d78ab23d042d74770800000000000000
+      internalID: 8595069589722474621
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: landing_dust_sandstone_sheet1_8x8_256x256px_70
+      rect:
+        serializedVersion: 2
+        x: 1875
+        y: 845
+        width: 11
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a32817dd23703f6f0800000000000000
+      internalID: -652169605993627078
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: landing_dust_sandstone_sheet1_8x8_256x256px_71
+      rect:
+        serializedVersion: 2
+        x: 1885
+        y: 849
+        width: 15
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62f1969a6efb38e70800000000000000
+      internalID: 9116341068133637926
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: landing_dust_sandstone_sheet1_8x8_256x256px_72
+      rect:
+        serializedVersion: 2
+        x: 1889
+        y: 858
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: beccd22f9614e09b0800000000000000
+      internalID: -5112076603728474901
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: landing_dust_sandstone_sheet1_8x8_256x256px_73
+      rect:
+        serializedVersion: 2
+        x: 1905
+        y: 849
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d717097ab0378e010800000000000000
+      internalID: 1218350193096814973
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: landing_dust_sandstone_sheet1_8x8_256x256px_74
+      rect:
+        serializedVersion: 2
+        x: 1931
+        y: 855
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07a656cf6a5275110800000000000000
+      internalID: 1249508820747905648
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: landing_dust_sandstone_sheet1_8x8_256x256px_75
+      rect:
+        serializedVersion: 2
+        x: 1943
+        y: 847
+        width: 31
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b9674e4cf91d2480800000000000000
+      internalID: -8922446715315328591
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: landing_dust_sandstone_sheet1_8x8_256x256px_76
+      rect:
+        serializedVersion: 2
+        x: 530
+        y: 838
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d76f9e96dca943b0800000000000000
+      internalID: -5527697029836347438
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: landing_dust_sandstone_sheet1_8x8_256x256px_77
+      rect:
+        serializedVersion: 2
+        x: 1130
+        y: 842
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dca376ba0ccfcca60800000000000000
+      internalID: 7695803767708924621
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: landing_dust_sandstone_sheet1_8x8_256x256px_78
+      rect:
+        serializedVersion: 2
+        x: 1268
+        y: 841
+        width: 6
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20c285386221e0d90800000000000000
+      internalID: -7129741203459265534
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: landing_dust_sandstone_sheet1_8x8_256x256px_79
+      rect:
+        serializedVersion: 2
+        x: 1386
+        y: 842
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e8549008a4499d140800000000000000
+      internalID: 4744986730108110222
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: landing_dust_sandstone_sheet1_8x8_256x256px_80
+      rect:
+        serializedVersion: 2
+        x: 1738
+        y: 846
+        width: 13
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d6c43611607842f0800000000000000
+      internalID: -988416555921127723
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: landing_dust_sandstone_sheet1_8x8_256x256px_81
+      rect:
+        serializedVersion: 2
+        x: 1995
+        y: 847
+        width: 11
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8cfa81764c4d4bc00800000000000000
+      internalID: 915590564271402952
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: landing_dust_sandstone_sheet1_8x8_256x256px_82
+      rect:
+        serializedVersion: 2
+        x: 36
+        y: 625
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e50a778135baf7620800000000000000
+      internalID: 2774124268864643166
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: landing_dust_sandstone_sheet1_8x8_256x256px_83
+      rect:
+        serializedVersion: 2
+        x: 55
+        y: 627
+        width: 12
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20a28eadc54c15fd0800000000000000
+      internalID: -2354885227049375230
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: landing_dust_sandstone_sheet1_8x8_256x256px_84
+      rect:
+        serializedVersion: 2
+        x: 167
+        y: 616
+        width: 16
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9bee63899b4cf3b0800000000000000
+      internalID: -5477419924082201698
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: landing_dust_sandstone_sheet1_8x8_256x256px_85
+      rect:
+        serializedVersion: 2
+        x: 185
+        y: 629
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0b06788857b35380800000000000000
+      internalID: -8983635240799565041
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: landing_dust_sandstone_sheet1_8x8_256x256px_86
+      rect:
+        serializedVersion: 2
+        x: 216
+        y: 630
+        width: 12
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8bba1a94c306e5490800000000000000
+      internalID: -7755655696235779144
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: landing_dust_sandstone_sheet1_8x8_256x256px_87
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 593
+        width: 289
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d5ee69351987e450800000000000000
+      internalID: 6118009343056995793
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: landing_dust_sandstone_sheet1_8x8_256x256px_88
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 602
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b63b29dda90507400800000000000000
+      internalID: 319844199615869803
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: landing_dust_sandstone_sheet1_8x8_256x256px_89
+      rect:
+        serializedVersion: 2
+        x: 44
+        y: 614
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68c3d3ee2012f7c70800000000000000
+      internalID: 8970925279215959174
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: landing_dust_sandstone_sheet1_8x8_256x256px_90
+      rect:
+        serializedVersion: 2
+        x: 62
+        y: 608
+        width: 31
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f80addf8369eebe00800000000000000
+      internalID: 1062543175930716303
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: landing_dust_sandstone_sheet1_8x8_256x256px_91
+      rect:
+        serializedVersion: 2
+        x: 83
+        y: 615
+        width: 11
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 805e83f878b30a9c0800000000000000
+      internalID: -3918066222402837240
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: landing_dust_sandstone_sheet1_8x8_256x256px_92
+      rect:
+        serializedVersion: 2
+        x: 84
+        y: 591
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5af8645bbddaf63a0800000000000000
+      internalID: -6669921363961671771
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: landing_dust_sandstone_sheet1_8x8_256x256px_93
+      rect:
+        serializedVersion: 2
+        x: 95
+        y: 594
+        width: 25
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3674e526441437c0800000000000000
+      internalID: -4092623869856942530
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: landing_dust_sandstone_sheet1_8x8_256x256px_94
+      rect:
+        serializedVersion: 2
+        x: 99
+        y: 602
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 628ada174be0a1240800000000000000
+      internalID: 4763135724061829158
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: landing_dust_sandstone_sheet1_8x8_256x256px_95
+      rect:
+        serializedVersion: 2
+        x: 140
+        y: 596
+        width: 31
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4adb1a35086af770800000000000000
+      internalID: 8645336806350117452
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: landing_dust_sandstone_sheet1_8x8_256x256px_96
+      rect:
+        serializedVersion: 2
+        x: 168
+        y: 605
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c402882ad1faa5300800000000000000
+      internalID: 241698071833485388
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: landing_dust_sandstone_sheet1_8x8_256x256px_97
+      rect:
+        serializedVersion: 2
+        x: 180
+        y: 608
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 511bd4df0cab2ea00800000000000000
+      internalID: 784394623162102037
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: landing_dust_sandstone_sheet1_8x8_256x256px_98
+      rect:
+        serializedVersion: 2
+        x: 195
+        y: 609
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe0dba01c6e09f910800000000000000
+      internalID: 1871542977448104175
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: landing_dust_sandstone_sheet1_8x8_256x256px_99
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 612
+        width: 18
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b6f73d58f80c9de0800000000000000
+      internalID: -1325174327544908107
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: landing_dust_sandstone_sheet1_8x8_256x256px_100
+      rect:
+        serializedVersion: 2
+        x: 340
+        y: 597
+        width: 36
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 61103fb9335bbc1e0800000000000000
+      internalID: -2176446761639149290
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: landing_dust_sandstone_sheet1_8x8_256x256px_101
+      rect:
+        serializedVersion: 2
+        x: 341
+        y: 592
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aedccf207f2194930800000000000000
+      internalID: 4127851385578114538
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      landing_dust_sandstone_sheet1_8x8_256x256px_0: 5598371008831330444
+      landing_dust_sandstone_sheet1_8x8_256x256px_1: 3590745185303829207
+      landing_dust_sandstone_sheet1_8x8_256x256px_10: 7066018135708935296
+      landing_dust_sandstone_sheet1_8x8_256x256px_100: -2176446761639149290
+      landing_dust_sandstone_sheet1_8x8_256x256px_101: 4127851385578114538
+      landing_dust_sandstone_sheet1_8x8_256x256px_11: 2992522396053997325
+      landing_dust_sandstone_sheet1_8x8_256x256px_12: -137167474677707491
+      landing_dust_sandstone_sheet1_8x8_256x256px_13: 3213329999940136798
+      landing_dust_sandstone_sheet1_8x8_256x256px_14: 8827056990245175667
+      landing_dust_sandstone_sheet1_8x8_256x256px_15: 3194960141285126677
+      landing_dust_sandstone_sheet1_8x8_256x256px_16: -8562031221778085864
+      landing_dust_sandstone_sheet1_8x8_256x256px_17: -7398672608445099672
+      landing_dust_sandstone_sheet1_8x8_256x256px_18: -8341090842152096059
+      landing_dust_sandstone_sheet1_8x8_256x256px_19: -3914252591469435646
+      landing_dust_sandstone_sheet1_8x8_256x256px_2: -4599334535997959772
+      landing_dust_sandstone_sheet1_8x8_256x256px_20: 6349336532650321971
+      landing_dust_sandstone_sheet1_8x8_256x256px_21: -5620862729149014195
+      landing_dust_sandstone_sheet1_8x8_256x256px_22: 7203862109953071962
+      landing_dust_sandstone_sheet1_8x8_256x256px_23: 5096079766858344564
+      landing_dust_sandstone_sheet1_8x8_256x256px_24: -4907412603159824322
+      landing_dust_sandstone_sheet1_8x8_256x256px_25: 5973474145447417478
+      landing_dust_sandstone_sheet1_8x8_256x256px_26: 5222670708462032286
+      landing_dust_sandstone_sheet1_8x8_256x256px_27: 8473103375499925434
+      landing_dust_sandstone_sheet1_8x8_256x256px_28: 4134391032469519606
+      landing_dust_sandstone_sheet1_8x8_256x256px_29: -7463530900143921661
+      landing_dust_sandstone_sheet1_8x8_256x256px_3: -3944007396259665753
+      landing_dust_sandstone_sheet1_8x8_256x256px_30: 3515771291240757573
+      landing_dust_sandstone_sheet1_8x8_256x256px_31: -4380267422194066770
+      landing_dust_sandstone_sheet1_8x8_256x256px_32: -5956661702327304325
+      landing_dust_sandstone_sheet1_8x8_256x256px_33: 2477440271952883420
+      landing_dust_sandstone_sheet1_8x8_256x256px_34: 6544438563807795029
+      landing_dust_sandstone_sheet1_8x8_256x256px_35: 4605992995061424083
+      landing_dust_sandstone_sheet1_8x8_256x256px_36: -1442672985892869139
+      landing_dust_sandstone_sheet1_8x8_256x256px_37: 7429303315191755935
+      landing_dust_sandstone_sheet1_8x8_256x256px_38: -1938325976688518874
+      landing_dust_sandstone_sheet1_8x8_256x256px_39: 5413316467454099485
+      landing_dust_sandstone_sheet1_8x8_256x256px_4: 2582663968903517468
+      landing_dust_sandstone_sheet1_8x8_256x256px_40: -9054689388280877898
+      landing_dust_sandstone_sheet1_8x8_256x256px_41: -2751157276235893723
+      landing_dust_sandstone_sheet1_8x8_256x256px_42: 3388116707858442539
+      landing_dust_sandstone_sheet1_8x8_256x256px_43: -2954096340135820014
+      landing_dust_sandstone_sheet1_8x8_256x256px_44: -2283767612796537645
+      landing_dust_sandstone_sheet1_8x8_256x256px_45: -7047481804143826230
+      landing_dust_sandstone_sheet1_8x8_256x256px_46: 8637698645874927848
+      landing_dust_sandstone_sheet1_8x8_256x256px_47: 4846426614169289292
+      landing_dust_sandstone_sheet1_8x8_256x256px_48: 3137405475198929866
+      landing_dust_sandstone_sheet1_8x8_256x256px_49: -7715785545446695001
+      landing_dust_sandstone_sheet1_8x8_256x256px_5: 1472489970715550737
+      landing_dust_sandstone_sheet1_8x8_256x256px_50: 6808770710995056002
+      landing_dust_sandstone_sheet1_8x8_256x256px_51: -4366249418140005112
+      landing_dust_sandstone_sheet1_8x8_256x256px_52: -7455646039160703335
+      landing_dust_sandstone_sheet1_8x8_256x256px_53: 6830564858502253943
+      landing_dust_sandstone_sheet1_8x8_256x256px_54: 2807341943726886578
+      landing_dust_sandstone_sheet1_8x8_256x256px_55: 6853756445023426251
+      landing_dust_sandstone_sheet1_8x8_256x256px_56: -5808037515655264749
+      landing_dust_sandstone_sheet1_8x8_256x256px_57: 333281290452807428
+      landing_dust_sandstone_sheet1_8x8_256x256px_58: 7590066784544638011
+      landing_dust_sandstone_sheet1_8x8_256x256px_59: 5882698892959446221
+      landing_dust_sandstone_sheet1_8x8_256x256px_6: -8131707089300703855
+      landing_dust_sandstone_sheet1_8x8_256x256px_60: 2014238265813595408
+      landing_dust_sandstone_sheet1_8x8_256x256px_61: 2605222427674185174
+      landing_dust_sandstone_sheet1_8x8_256x256px_62: 6888087367289119303
+      landing_dust_sandstone_sheet1_8x8_256x256px_63: -2873110241091245029
+      landing_dust_sandstone_sheet1_8x8_256x256px_64: -187553243694917816
+      landing_dust_sandstone_sheet1_8x8_256x256px_65: -2849049762998219631
+      landing_dust_sandstone_sheet1_8x8_256x256px_66: -7797390059541419774
+      landing_dust_sandstone_sheet1_8x8_256x256px_67: -5309710104777557164
+      landing_dust_sandstone_sheet1_8x8_256x256px_68: 9079544905610220192
+      landing_dust_sandstone_sheet1_8x8_256x256px_69: 8595069589722474621
+      landing_dust_sandstone_sheet1_8x8_256x256px_7: -3101875079399486594
+      landing_dust_sandstone_sheet1_8x8_256x256px_70: -652169605993627078
+      landing_dust_sandstone_sheet1_8x8_256x256px_71: 9116341068133637926
+      landing_dust_sandstone_sheet1_8x8_256x256px_72: -5112076603728474901
+      landing_dust_sandstone_sheet1_8x8_256x256px_73: 1218350193096814973
+      landing_dust_sandstone_sheet1_8x8_256x256px_74: 1249508820747905648
+      landing_dust_sandstone_sheet1_8x8_256x256px_75: -8922446715315328591
+      landing_dust_sandstone_sheet1_8x8_256x256px_76: -5527697029836347438
+      landing_dust_sandstone_sheet1_8x8_256x256px_77: 7695803767708924621
+      landing_dust_sandstone_sheet1_8x8_256x256px_78: -7129741203459265534
+      landing_dust_sandstone_sheet1_8x8_256x256px_79: 4744986730108110222
+      landing_dust_sandstone_sheet1_8x8_256x256px_8: 5977633106226924839
+      landing_dust_sandstone_sheet1_8x8_256x256px_80: -988416555921127723
+      landing_dust_sandstone_sheet1_8x8_256x256px_81: 915590564271402952
+      landing_dust_sandstone_sheet1_8x8_256x256px_82: 2774124268864643166
+      landing_dust_sandstone_sheet1_8x8_256x256px_83: -2354885227049375230
+      landing_dust_sandstone_sheet1_8x8_256x256px_84: -5477419924082201698
+      landing_dust_sandstone_sheet1_8x8_256x256px_85: -8983635240799565041
+      landing_dust_sandstone_sheet1_8x8_256x256px_86: -7755655696235779144
+      landing_dust_sandstone_sheet1_8x8_256x256px_87: 6118009343056995793
+      landing_dust_sandstone_sheet1_8x8_256x256px_88: 319844199615869803
+      landing_dust_sandstone_sheet1_8x8_256x256px_89: 8970925279215959174
+      landing_dust_sandstone_sheet1_8x8_256x256px_9: -310153675999277888
+      landing_dust_sandstone_sheet1_8x8_256x256px_90: 1062543175930716303
+      landing_dust_sandstone_sheet1_8x8_256x256px_91: -3918066222402837240
+      landing_dust_sandstone_sheet1_8x8_256x256px_92: -6669921363961671771
+      landing_dust_sandstone_sheet1_8x8_256x256px_93: -4092623869856942530
+      landing_dust_sandstone_sheet1_8x8_256x256px_94: 4763135724061829158
+      landing_dust_sandstone_sheet1_8x8_256x256px_95: 8645336806350117452
+      landing_dust_sandstone_sheet1_8x8_256x256px_96: 241698071833485388
+      landing_dust_sandstone_sheet1_8x8_256x256px_97: 784394623162102037
+      landing_dust_sandstone_sheet1_8x8_256x256px_98: 1871542977448104175
+      landing_dust_sandstone_sheet1_8x8_256x256px_99: -1325174327544908107
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

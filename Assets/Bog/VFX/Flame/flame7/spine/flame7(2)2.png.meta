@@ -1,0 +1,2550 @@
+fileFormatVersion: 2
+guid: 93af6a09dc8fa5245af0544c8f244cb1
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -7402966444756704964
+    second: flame7(2)2_0
+  - first:
+      213: 8697042621849912452
+    second: flame7(2)2_1
+  - first:
+      213: 1675946586461667625
+    second: flame7(2)2_2
+  - first:
+      213: 414771916543459351
+    second: flame7(2)2_3
+  - first:
+      213: 6166166138991741581
+    second: flame7(2)2_4
+  - first:
+      213: 8410216235047787554
+    second: flame7(2)2_5
+  - first:
+      213: 5644073511832004100
+    second: flame7(2)2_6
+  - first:
+      213: -2141137099815162708
+    second: flame7(2)2_7
+  - first:
+      213: -1761025134590080020
+    second: flame7(2)2_8
+  - first:
+      213: 992219968403833547
+    second: flame7(2)2_9
+  - first:
+      213: 1097252493743056709
+    second: flame7(2)2_10
+  - first:
+      213: -4372141330101046589
+    second: flame7(2)2_11
+  - first:
+      213: 362601973754684982
+    second: flame7(2)2_12
+  - first:
+      213: 6857243453375744486
+    second: flame7(2)2_13
+  - first:
+      213: -5607334403652923374
+    second: flame7(2)2_14
+  - first:
+      213: -7734914453259414626
+    second: flame7(2)2_15
+  - first:
+      213: -2882372600412129265
+    second: flame7(2)2_16
+  - first:
+      213: 4946675555988769451
+    second: flame7(2)2_17
+  - first:
+      213: 3696320040557458575
+    second: flame7(2)2_18
+  - first:
+      213: 8258005903445127697
+    second: flame7(2)2_19
+  - first:
+      213: 6529141097197490662
+    second: flame7(2)2_20
+  - first:
+      213: 8210098337197966029
+    second: flame7(2)2_21
+  - first:
+      213: -1249838899246060949
+    second: flame7(2)2_22
+  - first:
+      213: 927152762473828914
+    second: flame7(2)2_23
+  - first:
+      213: -3827226506188430517
+    second: flame7(2)2_24
+  - first:
+      213: 8944227696179188395
+    second: flame7(2)2_25
+  - first:
+      213: 747721414022256406
+    second: flame7(2)2_26
+  - first:
+      213: 6153372020206345904
+    second: flame7(2)2_27
+  - first:
+      213: 3726917994146645922
+    second: flame7(2)2_28
+  - first:
+      213: 267706471969133342
+    second: flame7(2)2_29
+  - first:
+      213: 4644242213722024415
+    second: flame7(2)2_30
+  - first:
+      213: -2167677642611873036
+    second: flame7(2)2_31
+  - first:
+      213: 907421490184494398
+    second: flame7(2)2_32
+  - first:
+      213: 5629359606959326989
+    second: flame7(2)2_33
+  - first:
+      213: -8728916599277176139
+    second: flame7(2)2_34
+  - first:
+      213: -3888840794905191338
+    second: flame7(2)2_35
+  - first:
+      213: -8933161840732106000
+    second: flame7(2)2_36
+  - first:
+      213: 7756322417632775250
+    second: flame7(2)2_37
+  - first:
+      213: -1918832788686187121
+    second: flame7(2)2_38
+  - first:
+      213: 7686535415767053003
+    second: flame7(2)2_39
+  - first:
+      213: -8463814162049980210
+    second: flame7(2)2_40
+  - first:
+      213: -2401900659770388976
+    second: flame7(2)2_41
+  - first:
+      213: 7716743339763375658
+    second: flame7(2)2_42
+  - first:
+      213: -8171754823633714829
+    second: flame7(2)2_43
+  - first:
+      213: -8786580421425162578
+    second: flame7(2)2_44
+  - first:
+      213: -8260461237374777415
+    second: flame7(2)2_45
+  - first:
+      213: -2656573363725429203
+    second: flame7(2)2_46
+  - first:
+      213: 5325014415396213738
+    second: flame7(2)2_47
+  - first:
+      213: 6587187485168329387
+    second: flame7(2)2_48
+  - first:
+      213: -3170357543969756297
+    second: flame7(2)2_49
+  - first:
+      213: 8829090053966669051
+    second: flame7(2)2_50
+  - first:
+      213: 2985042771383285550
+    second: flame7(2)2_51
+  - first:
+      213: -3514239198521049347
+    second: flame7(2)2_52
+  - first:
+      213: -3303657360985799148
+    second: flame7(2)2_53
+  - first:
+      213: 8365583371652045589
+    second: flame7(2)2_54
+  - first:
+      213: -2925529426488034553
+    second: flame7(2)2_55
+  - first:
+      213: -6307668613011592514
+    second: flame7(2)2_56
+  - first:
+      213: 1498769025536524354
+    second: flame7(2)2_57
+  - first:
+      213: 979329286857520301
+    second: flame7(2)2_58
+  - first:
+      213: 4355806215035538090
+    second: flame7(2)2_59
+  - first:
+      213: 3759142046313543425
+    second: flame7(2)2_60
+  - first:
+      213: -7728522139230629613
+    second: flame7(2)2_61
+  - first:
+      213: -4904515265621960717
+    second: flame7(2)2_62
+  - first:
+      213: 5269647705240010184
+    second: flame7(2)2_63
+  - first:
+      213: 7130295308966614163
+    second: flame7(2)2_64
+  - first:
+      213: -6785382835782932229
+    second: flame7(2)2_65
+  - first:
+      213: -662314545455013701
+    second: flame7(2)2_66
+  - first:
+      213: -7661535964088004877
+    second: flame7(2)2_67
+  - first:
+      213: 1577021543488250632
+    second: flame7(2)2_68
+  - first:
+      213: -1489710774290412727
+    second: flame7(2)2_69
+  - first:
+      213: -6899038563946274953
+    second: flame7(2)2_70
+  - first:
+      213: 5425862965520748839
+    second: flame7(2)2_71
+  - first:
+      213: -5232993564859097298
+    second: flame7(2)2_72
+  - first:
+      213: -2552863986823388059
+    second: flame7(2)2_73
+  - first:
+      213: -8769186258996704261
+    second: flame7(2)2_74
+  - first:
+      213: 6021843458428933114
+    second: flame7(2)2_75
+  - first:
+      213: -8935052854401413452
+    second: flame7(2)2_76
+  - first:
+      213: -5883873184042260057
+    second: flame7(2)2_77
+  - first:
+      213: -9192742870820090387
+    second: flame7(2)2_78
+  - first:
+      213: -8896265856878613105
+    second: flame7(2)2_79
+  - first:
+      213: -4219766877967621904
+    second: flame7(2)2_80
+  - first:
+      213: -3496211588211570566
+    second: flame7(2)2_81
+  - first:
+      213: -2260654145470427106
+    second: flame7(2)2_82
+  - first:
+      213: 1393211038903361753
+    second: flame7(2)2_83
+  - first:
+      213: -5678136773038884988
+    second: flame7(2)2_84
+  - first:
+      213: 3531677437536503690
+    second: flame7(2)2_85
+  - first:
+      213: -7075566048346075390
+    second: flame7(2)2_86
+  - first:
+      213: -3823382526027491025
+    second: flame7(2)2_87
+  - first:
+      213: -6795836285645330471
+    second: flame7(2)2_88
+  - first:
+      213: 5629591319228520875
+    second: flame7(2)2_89
+  - first:
+      213: -205483416448994024
+    second: flame7(2)2_90
+  - first:
+      213: 6952701327731190821
+    second: flame7(2)2_91
+  - first:
+      213: -4518156808373661567
+    second: flame7(2)2_92
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: flame7(2)2_0
+      rect:
+        serializedVersion: 2
+        x: 44
+        y: 1868
+        width: 89
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c31e328bd31634990800000000000000
+      internalID: -7402966444756704964
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame7(2)2_1
+      rect:
+        serializedVersion: 2
+        x: 508
+        y: 1798
+        width: 422
+        height: 214
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 484cbc78f2a12b870800000000000000
+      internalID: 8697042621849912452
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame7(2)2_2
+      rect:
+        serializedVersion: 2
+        x: 932
+        y: 1910
+        width: 380
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92183947a88224710800000000000000
+      internalID: 1675946586461667625
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame7(2)2_3
+      rect:
+        serializedVersion: 2
+        x: 974
+        y: 1934
+        width: 113
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 710816c4cd091c500800000000000000
+      internalID: 414771916543459351
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame7(2)2_4
+      rect:
+        serializedVersion: 2
+        x: 1438
+        y: 1924
+        width: 176
+        height: 122
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8a05a40f6f929550800000000000000
+      internalID: 6166166138991741581
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame7(2)2_5
+      rect:
+        serializedVersion: 2
+        x: 972
+        y: 1702
+        width: 422
+        height: 214
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 22c1f364b1717b470800000000000000
+      internalID: 8410216235047787554
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame7(2)2_6
+      rect:
+        serializedVersion: 2
+        x: 1396
+        y: 1900
+        width: 440
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40620f694f6c35e40800000000000000
+      internalID: 5644073511832004100
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame7(2)2_7
+      rect:
+        serializedVersion: 2
+        x: 1436
+        y: 1703
+        width: 398
+        height: 203
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cac6b16e6272942e0800000000000000
+      internalID: -2141137099815162708
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame7(2)2_8
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 1844
+        width: 355
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ceb493c68f49f87e0800000000000000
+      internalID: -1761025134590080020
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame7(2)2_9
+      rect:
+        serializedVersion: 2
+        x: 42
+        y: 1636
+        width: 422
+        height: 214
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc282c3edc215cd00800000000000000
+      internalID: 992219968403833547
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame7(2)2_10
+      rect:
+        serializedVersion: 2
+        x: 466
+        y: 1774
+        width: 355
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 547677e54593a3f00800000000000000
+      internalID: 1097252493743056709
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame7(2)2_11
+      rect:
+        serializedVersion: 2
+        x: 506
+        y: 1696
+        width: 89
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c2f587ff980353c0800000000000000
+      internalID: -4372141330101046589
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame7(2)2_12
+      rect:
+        serializedVersion: 2
+        x: 44
+        y: 1509
+        width: 176
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 636e080f298380500800000000000000
+      internalID: 362601973754684982
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame7(2)2_13
+      rect:
+        serializedVersion: 2
+        x: 426
+        y: 1525
+        width: 175
+        height: 109
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e985d0f692d92f50800000000000000
+      internalID: 6857243453375744486
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame7(2)2_14
+      rect:
+        serializedVersion: 2
+        x: 948
+        y: 1610
+        width: 114
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 210d07d911fbe22b0800000000000000
+      internalID: -5607334403652923374
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame7(2)2_15
+      rect:
+        serializedVersion: 2
+        x: 1348
+        y: 1593
+        width: 355
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e93107d394018a490800000000000000
+      internalID: -7734914453259414626
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame7(2)2_16
+      rect:
+        serializedVersion: 2
+        x: 1390
+        y: 1617
+        width: 114
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f08bd123461cff7d0800000000000000
+      internalID: -2882372600412129265
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame7(2)2_17
+      rect:
+        serializedVersion: 2
+        x: 906
+        y: 1586
+        width: 440
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: baa81d5a53f16a440800000000000000
+      internalID: 4946675555988769451
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame7(2)2_18
+      rect:
+        serializedVersion: 2
+        x: 946
+        y: 1392
+        width: 388
+        height: 200
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f84b5913e77fb4330800000000000000
+      internalID: 3696320040557458575
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame7(2)2_19
+      rect:
+        serializedVersion: 2
+        x: 1388
+        y: 1399
+        width: 388
+        height: 200
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 112fcebcd945a9270800000000000000
+      internalID: 8258005903445127697
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame7(2)2_20
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 1485
+        width: 380
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e15cda2c3b2c9a50800000000000000
+      internalID: 6529141097197490662
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame7(2)2_21
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 1501
+        width: 520
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc2c5bf40f020f170800000000000000
+      internalID: 8210098337197966029
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame7(2)2_22
+      rect:
+        serializedVersion: 2
+        x: 424
+        y: 1342
+        width: 305
+        height: 165
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6a29ff942ea7aee0800000000000000
+      internalID: -1249838899246060949
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame7(2)2_23
+      rect:
+        serializedVersion: 2
+        x: 42
+        y: 1326
+        width: 306
+        height: 166
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 23256c37688eddc00800000000000000
+      internalID: 927152762473828914
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame7(2)2_24
+      rect:
+        serializedVersion: 2
+        x: 441
+        y: 1225
+        width: 161
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b43eda725c5f2eac0800000000000000
+      internalID: -3827226506188430517
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame7(2)2_25
+      rect:
+        serializedVersion: 2
+        x: 766
+        y: 1204
+        width: 215
+        height: 136
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba298fc73b7402c70800000000000000
+      internalID: 8944227696179188395
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame7(2)2_26
+      rect:
+        serializedVersion: 2
+        x: 1155
+        y: 1212
+        width: 336
+        height: 178
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 617dfb91aa0706a00800000000000000
+      internalID: 747721414022256406
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame7(2)2_27
+      rect:
+        serializedVersion: 2
+        x: 1535
+        y: 1254
+        width: 256
+        height: 143
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0be1a3b104b256550800000000000000
+      internalID: 6153372020206345904
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame7(2)2_28
+      rect:
+        serializedVersion: 2
+        x: 29
+        y: 1179
+        width: 261
+        height: 145
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a74f1c6b2ca8b330800000000000000
+      internalID: 3726917994146645922
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame7(2)2_29
+      rect:
+        serializedVersion: 2
+        x: 414
+        y: 1209
+        width: 323
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e131bcd2e9517b300800000000000000
+      internalID: 267706471969133342
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame7(2)2_30
+      rect:
+        serializedVersion: 2
+        x: 1493
+        y: 1230
+        width: 356
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd966c7efa9a37040800000000000000
+      internalID: 4644242213722024415
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame7(2)2_31
+      rect:
+        serializedVersion: 2
+        x: 1533
+        y: 1113
+        width: 206
+        height: 124
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4fa209c3bacdae1e0800000000000000
+      internalID: -2167677642611873036
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame7(2)2_32
+      rect:
+        serializedVersion: 2
+        x: 440
+        y: 1094
+        width: 208
+        height: 120
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3d9000a90fc79c00800000000000000
+      internalID: 907421490184494398
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame7(2)2_33
+      rect:
+        serializedVersion: 2
+        x: 739
+        y: 1188
+        width: 372
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d074eb5acb08f1e40800000000000000
+      internalID: 5629359606959326989
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame7(2)2_34
+      rect:
+        serializedVersion: 2
+        x: 765
+        y: 1096
+        width: 159
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5bab21ac998acd680800000000000000
+      internalID: -8728916599277176139
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame7(2)2_35
+      rect:
+        serializedVersion: 2
+        x: 1113
+        y: 1188
+        width: 356
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65cd0a7a6ef080ac0800000000000000
+      internalID: -3888840794905191338
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame7(2)2_36
+      rect:
+        serializedVersion: 2
+        x: 1153
+        y: 1107
+        width: 123
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f29612c2a8070480800000000000000
+      internalID: -8933161840732106000
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame7(2)2_37
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 1163
+        width: 410
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 25c8662e42ef3ab60800000000000000
+      internalID: 7756322417632775250
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame7(2)2_38
+      rect:
+        serializedVersion: 2
+        x: 28
+        y: 1094
+        width: 109
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f85dcfebebfee55e0800000000000000
+      internalID: -1918832788686187121
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame7(2)2_39
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 1013
+        width: 221
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc231425c3f0caa60800000000000000
+      internalID: 7686535415767053003
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame7(2)2_40
+      rect:
+        serializedVersion: 2
+        x: 29
+        y: 1029
+        width: 55
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec82712ecdd7a8a80800000000000000
+      internalID: -8463814162049980210
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame7(2)2_41
+      rect:
+        serializedVersion: 2
+        x: 318
+        y: 948
+        width: 261
+        height: 144
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 01e0c94631cbaaed0800000000000000
+      internalID: -2401900659770388976
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame7(2)2_42
+      rect:
+        serializedVersion: 2
+        x: 608
+        y: 948
+        width: 261
+        height: 144
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2e1575be21671b60800000000000000
+      internalID: 7716743339763375658
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame7(2)2_43
+      rect:
+        serializedVersion: 2
+        x: 871
+        y: 1018
+        width: 236
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3714ab1a848189e80800000000000000
+      internalID: -8171754823633714829
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame7(2)2_44
+      rect:
+        serializedVersion: 2
+        x: 898
+        y: 1034
+        width: 71
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea61d86f8abcf0680800000000000000
+      internalID: -8786580421425162578
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame7(2)2_45
+      rect:
+        serializedVersion: 2
+        x: 1187
+        y: 1022
+        width: 109
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b784693542fc5d80800000000000000
+      internalID: -8260461237374777415
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame7(2)2_46
+      rect:
+        serializedVersion: 2
+        x: 1599
+        y: 975
+        width: 215
+        height: 136
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d26916fc994f12bd0800000000000000
+      internalID: -2656573363725429203
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame7(2)2_47
+      rect:
+        serializedVersion: 2
+        x: 28
+        y: 874
+        width: 261
+        height: 144
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae3968dc56046e940800000000000000
+      internalID: 5325014415396213738
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame7(2)2_48
+      rect:
+        serializedVersion: 2
+        x: 897
+        y: 879
+        width: 261
+        height: 144
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba26b5a0e146a6b50800000000000000
+      internalID: 6587187485168329387
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame7(2)2_49
+      rect:
+        serializedVersion: 2
+        x: 1160
+        y: 1006
+        width: 410
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77be3bc6c90a004d0800000000000000
+      internalID: -3170357543969756297
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame7(2)2_50
+      rect:
+        serializedVersion: 2
+        x: 1186
+        y: 887
+        width: 189
+        height: 124
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf42e9420aa378a70800000000000000
+      internalID: 8829090053966669051
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame7(2)2_51
+      rect:
+        serializedVersion: 2
+        x: 1572
+        y: 959
+        width: 323
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e27f5abc5900d6920800000000000000
+      internalID: 2985042771383285550
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame7(2)2_52
+      rect:
+        serializedVersion: 2
+        x: 1598
+        y: 888
+        width: 77
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dfe3664711aea3fc0800000000000000
+      internalID: -3514239198521049347
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame7(2)2_53
+      rect:
+        serializedVersion: 2
+        x: 291
+        y: 931
+        width: 221
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41646da322d0722d0800000000000000
+      internalID: -3303657360985799148
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame7(2)2_54
+      rect:
+        serializedVersion: 2
+        x: 317
+        y: 879
+        width: 55
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51b1c36f0c5881470800000000000000
+      internalID: 8365583371652045589
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame7(2)2_55
+      rect:
+        serializedVersion: 2
+        x: 581
+        y: 931
+        width: 221
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 70b7a3a9c7e6667d0800000000000000
+      internalID: -2925529426488034553
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame7(2)2_56
+      rect:
+        serializedVersion: 2
+        x: 607
+        y: 879
+        width: 55
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eba2090e0d8a678a0800000000000000
+      internalID: -6307668613011592514
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame7(2)2_57
+      rect:
+        serializedVersion: 2
+        x: 29
+        y: 815
+        width: 71
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2408677ec72bcc410800000000000000
+      internalID: 1498769025536524354
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame7(2)2_58
+      rect:
+        serializedVersion: 2
+        x: 305
+        y: 815
+        width: 71
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da477453cc6479d00800000000000000
+      internalID: 979329286857520301
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame7(2)2_59
+      rect:
+        serializedVersion: 2
+        x: 573
+        y: 739
+        width: 246
+        height: 138
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aaac1adacaee27c30800000000000000
+      internalID: 4355806215035538090
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame7(2)2_60
+      rect:
+        serializedVersion: 2
+        x: 898
+        y: 739
+        width: 246
+        height: 138
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 107f0ca36c72b2430800000000000000
+      internalID: 3759142046313543425
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame7(2)2_61
+      rect:
+        serializedVersion: 2
+        x: 1245
+        y: 808
+        width: 372
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3119a64df06ceb490800000000000000
+      internalID: -7728522139230629613
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame7(2)2_62
+      rect:
+        serializedVersion: 2
+        x: 1272
+        y: 825
+        width: 71
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f75f15e959afebb0800000000000000
+      internalID: -4904515265621960717
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame7(2)2_63
+      rect:
+        serializedVersion: 2
+        x: 1619
+        y: 813
+        width: 323
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8cd784a0bac812940800000000000000
+      internalID: 5269647705240010184
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame7(2)2_64
+      rect:
+        serializedVersion: 2
+        x: 1646
+        y: 829
+        width: 56
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 394d69a3ec5e3f260800000000000000
+      internalID: 7130295308966614163
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame7(2)2_65
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 799
+        width: 274
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf82028e24a75d1a0800000000000000
+      internalID: -6785382835782932229
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame7(2)2_66
+      rect:
+        serializedVersion: 2
+        x: 28
+        y: 669
+        width: 241
+        height: 135
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb064941e6cfec6f0800000000000000
+      internalID: -662314545455013701
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame7(2)2_67
+      rect:
+        serializedVersion: 2
+        x: 278
+        y: 799
+        width: 221
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3fe87aa12a1cca590800000000000000
+      internalID: -7661535964088004877
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame7(2)2_68
+      rect:
+        serializedVersion: 2
+        x: 304
+        y: 669
+        width: 240
+        height: 135
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80361c60db4b2e510800000000000000
+      internalID: 1577021543488250632
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame7(2)2_69
+      rect:
+        serializedVersion: 2
+        x: 1271
+        y: 674
+        width: 241
+        height: 139
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94b095091fb735be0800000000000000
+      internalID: -1489710774290412727
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame7(2)2_70
+      rect:
+        serializedVersion: 2
+        x: 1645
+        y: 674
+        width: 262
+        height: 144
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77fd2409af0b140a0800000000000000
+      internalID: -6899038563946274953
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame7(2)2_71
+      rect:
+        serializedVersion: 2
+        x: 546
+        y: 723
+        width: 323
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 721dfc3ae998c4b40800000000000000
+      internalID: 5425862965520748839
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame7(2)2_72
+      rect:
+        serializedVersion: 2
+        x: 572
+        y: 670
+        width: 56
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2f1bae041ca067b0800000000000000
+      internalID: -5232993564859097298
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame7(2)2_73
+      rect:
+        serializedVersion: 2
+        x: 871
+        y: 723
+        width: 372
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5642189cab7629cd0800000000000000
+      internalID: -2552863986823388059
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame7(2)2_74
+      rect:
+        serializedVersion: 2
+        x: 897
+        y: 670
+        width: 56
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bfbc34ffe879d4680800000000000000
+      internalID: -8769186258996704261
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame7(2)2_75
+      rect:
+        serializedVersion: 2
+        x: 29
+        y: 546
+        width: 208
+        height: 121
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af39aa868b2e19350800000000000000
+      internalID: 6021843458428933114
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame7(2)2_76
+      rect:
+        serializedVersion: 2
+        x: 266
+        y: 547
+        width: 208
+        height: 120
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4be4014d4c0500480800000000000000
+      internalID: -8935052854401413452
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame7(2)2_77
+      rect:
+        serializedVersion: 2
+        x: 678
+        y: 570
+        width: 158
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a9e6b16388485ea0800000000000000
+      internalID: -5883873184042260057
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame7(2)2_78
+      rect:
+        serializedVersion: 2
+        x: 901
+        y: 570
+        width: 159
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ded83417011dc6080800000000000000
+      internalID: -9192742870820090387
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame7(2)2_79
+      rect:
+        serializedVersion: 2
+        x: 1302
+        y: 581
+        width: 236
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f8d605d665d1a8480800000000000000
+      internalID: -8896265856878613105
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame7(2)2_80
+      rect:
+        serializedVersion: 2
+        x: 1329
+        y: 597
+        width: 109
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f0e7cbb1606075c0800000000000000
+      internalID: -4219766877967621904
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame7(2)2_81
+      rect:
+        serializedVersion: 2
+        x: 1540
+        y: 581
+        width: 323
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a788b019516fa7fc0800000000000000
+      internalID: -3496211588211570566
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame7(2)2_82
+      rect:
+        serializedVersion: 2
+        x: 1567
+        y: 597
+        width: 109
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e10983b380b80a0e0800000000000000
+      internalID: -2260654145470427106
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame7(2)2_83
+      rect:
+        serializedVersion: 2
+        x: 651
+        y: 554
+        width: 221
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d0ecfeee0ea55310800000000000000
+      internalID: 1393211038903361753
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame7(2)2_84
+      rect:
+        serializedVersion: 2
+        x: 677
+        y: 475
+        width: 128
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4873fe060b43331b0800000000000000
+      internalID: -5678136773038884988
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame7(2)2_85
+      rect:
+        serializedVersion: 2
+        x: 874
+        y: 554
+        width: 426
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8700a5fae9030130800000000000000
+      internalID: 3531677437536503690
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame7(2)2_86
+      rect:
+        serializedVersion: 2
+        x: 900
+        y: 475
+        width: 128
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20f848fba2a8ecd90800000000000000
+      internalID: -7075566048346075390
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame7(2)2_87
+      rect:
+        serializedVersion: 2
+        x: 1328
+        y: 475
+        width: 189
+        height: 111
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2912b789dd90fac0800000000000000
+      internalID: -3823382526027491025
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame7(2)2_88
+      rect:
+        serializedVersion: 2
+        x: 1566
+        y: 475
+        width: 189
+        height: 111
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d7666277e650b1a0800000000000000
+      internalID: -6795836285645330471
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame7(2)2_89
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 530
+        width: 221
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba91d3d5a73502e40800000000000000
+      internalID: 5629591319228520875
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame7(2)2_90
+      rect:
+        serializedVersion: 2
+        x: 28
+        y: 475
+        width: 77
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 815f253ebe9f52df0800000000000000
+      internalID: -205483416448994024
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame7(2)2_91
+      rect:
+        serializedVersion: 2
+        x: 239
+        y: 530
+        width: 410
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52cedc44505fc7060800000000000000
+      internalID: 6952701327731190821
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame7(2)2_92
+      rect:
+        serializedVersion: 2
+        x: 265
+        y: 476
+        width: 77
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 180106d22584c41c0800000000000000
+      internalID: -4518156808373661567
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      flame7(2)2_0: -7402966444756704964
+      flame7(2)2_1: 8697042621849912452
+      flame7(2)2_10: 1097252493743056709
+      flame7(2)2_11: -4372141330101046589
+      flame7(2)2_12: 362601973754684982
+      flame7(2)2_13: 6857243453375744486
+      flame7(2)2_14: -5607334403652923374
+      flame7(2)2_15: -7734914453259414626
+      flame7(2)2_16: -2882372600412129265
+      flame7(2)2_17: 4946675555988769451
+      flame7(2)2_18: 3696320040557458575
+      flame7(2)2_19: 8258005903445127697
+      flame7(2)2_2: 1675946586461667625
+      flame7(2)2_20: 6529141097197490662
+      flame7(2)2_21: 8210098337197966029
+      flame7(2)2_22: -1249838899246060949
+      flame7(2)2_23: 927152762473828914
+      flame7(2)2_24: -3827226506188430517
+      flame7(2)2_25: 8944227696179188395
+      flame7(2)2_26: 747721414022256406
+      flame7(2)2_27: 6153372020206345904
+      flame7(2)2_28: 3726917994146645922
+      flame7(2)2_29: 267706471969133342
+      flame7(2)2_3: 414771916543459351
+      flame7(2)2_30: 4644242213722024415
+      flame7(2)2_31: -2167677642611873036
+      flame7(2)2_32: 907421490184494398
+      flame7(2)2_33: 5629359606959326989
+      flame7(2)2_34: -8728916599277176139
+      flame7(2)2_35: -3888840794905191338
+      flame7(2)2_36: -8933161840732106000
+      flame7(2)2_37: 7756322417632775250
+      flame7(2)2_38: -1918832788686187121
+      flame7(2)2_39: 7686535415767053003
+      flame7(2)2_4: 6166166138991741581
+      flame7(2)2_40: -8463814162049980210
+      flame7(2)2_41: -2401900659770388976
+      flame7(2)2_42: 7716743339763375658
+      flame7(2)2_43: -8171754823633714829
+      flame7(2)2_44: -8786580421425162578
+      flame7(2)2_45: -8260461237374777415
+      flame7(2)2_46: -2656573363725429203
+      flame7(2)2_47: 5325014415396213738
+      flame7(2)2_48: 6587187485168329387
+      flame7(2)2_49: -3170357543969756297
+      flame7(2)2_5: 8410216235047787554
+      flame7(2)2_50: 8829090053966669051
+      flame7(2)2_51: 2985042771383285550
+      flame7(2)2_52: -3514239198521049347
+      flame7(2)2_53: -3303657360985799148
+      flame7(2)2_54: 8365583371652045589
+      flame7(2)2_55: -2925529426488034553
+      flame7(2)2_56: -6307668613011592514
+      flame7(2)2_57: 1498769025536524354
+      flame7(2)2_58: 979329286857520301
+      flame7(2)2_59: 4355806215035538090
+      flame7(2)2_6: 5644073511832004100
+      flame7(2)2_60: 3759142046313543425
+      flame7(2)2_61: -7728522139230629613
+      flame7(2)2_62: -4904515265621960717
+      flame7(2)2_63: 5269647705240010184
+      flame7(2)2_64: 7130295308966614163
+      flame7(2)2_65: -6785382835782932229
+      flame7(2)2_66: -662314545455013701
+      flame7(2)2_67: -7661535964088004877
+      flame7(2)2_68: 1577021543488250632
+      flame7(2)2_69: -1489710774290412727
+      flame7(2)2_7: -2141137099815162708
+      flame7(2)2_70: -6899038563946274953
+      flame7(2)2_71: 5425862965520748839
+      flame7(2)2_72: -5232993564859097298
+      flame7(2)2_73: -2552863986823388059
+      flame7(2)2_74: -8769186258996704261
+      flame7(2)2_75: 6021843458428933114
+      flame7(2)2_76: -8935052854401413452
+      flame7(2)2_77: -5883873184042260057
+      flame7(2)2_78: -9192742870820090387
+      flame7(2)2_79: -8896265856878613105
+      flame7(2)2_8: -1761025134590080020
+      flame7(2)2_80: -4219766877967621904
+      flame7(2)2_81: -3496211588211570566
+      flame7(2)2_82: -2260654145470427106
+      flame7(2)2_83: 1393211038903361753
+      flame7(2)2_84: -5678136773038884988
+      flame7(2)2_85: 3531677437536503690
+      flame7(2)2_86: -7075566048346075390
+      flame7(2)2_87: -3823382526027491025
+      flame7(2)2_88: -6795836285645330471
+      flame7(2)2_89: 5629591319228520875
+      flame7(2)2_9: 992219968403833547
+      flame7(2)2_90: -205483416448994024
+      flame7(2)2_91: 6952701327731190821
+      flame7(2)2_92: -4518156808373661567
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,4370 @@
+fileFormatVersion: 2
+guid: 4d955ffed6f0b8f42b6ac4755a7bc2f9
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 3445707039498307055
+    second: fireball_pyro_orange_sheet1_8x8_256x256px_0
+  - first:
+      213: 6880389930385163861
+    second: fireball_pyro_orange_sheet1_8x8_256x256px_1
+  - first:
+      213: -1698328238879137016
+    second: fireball_pyro_orange_sheet1_8x8_256x256px_2
+  - first:
+      213: 4493139897777524471
+    second: fireball_pyro_orange_sheet1_8x8_256x256px_3
+  - first:
+      213: -8319769273388429139
+    second: fireball_pyro_orange_sheet1_8x8_256x256px_4
+  - first:
+      213: 5071561846708844386
+    second: fireball_pyro_orange_sheet1_8x8_256x256px_5
+  - first:
+      213: 7778351713717456456
+    second: fireball_pyro_orange_sheet1_8x8_256x256px_6
+  - first:
+      213: 1864038214166108734
+    second: fireball_pyro_orange_sheet1_8x8_256x256px_7
+  - first:
+      213: -5317548270728224672
+    second: fireball_pyro_orange_sheet1_8x8_256x256px_8
+  - first:
+      213: -3996286529910060138
+    second: fireball_pyro_orange_sheet1_8x8_256x256px_9
+  - first:
+      213: 7701399961667739564
+    second: fireball_pyro_orange_sheet1_8x8_256x256px_10
+  - first:
+      213: 3833792989959752410
+    second: fireball_pyro_orange_sheet1_8x8_256x256px_11
+  - first:
+      213: -4645189731987252567
+    second: fireball_pyro_orange_sheet1_8x8_256x256px_12
+  - first:
+      213: 9035579776720027510
+    second: fireball_pyro_orange_sheet1_8x8_256x256px_13
+  - first:
+      213: -3235300543917770435
+    second: fireball_pyro_orange_sheet1_8x8_256x256px_14
+  - first:
+      213: 8040914451377516279
+    second: fireball_pyro_orange_sheet1_8x8_256x256px_15
+  - first:
+      213: 3324195406601654788
+    second: fireball_pyro_orange_sheet1_8x8_256x256px_16
+  - first:
+      213: -8060720518971582441
+    second: fireball_pyro_orange_sheet1_8x8_256x256px_17
+  - first:
+      213: 5032226546701256990
+    second: fireball_pyro_orange_sheet1_8x8_256x256px_18
+  - first:
+      213: -6868382295581538514
+    second: fireball_pyro_orange_sheet1_8x8_256x256px_19
+  - first:
+      213: 3966333919229197561
+    second: fireball_pyro_orange_sheet1_8x8_256x256px_20
+  - first:
+      213: 5642831414105297136
+    second: fireball_pyro_orange_sheet1_8x8_256x256px_21
+  - first:
+      213: 1914818131765429659
+    second: fireball_pyro_orange_sheet1_8x8_256x256px_22
+  - first:
+      213: 4911555171750774951
+    second: fireball_pyro_orange_sheet1_8x8_256x256px_23
+  - first:
+      213: 252931547522129984
+    second: fireball_pyro_orange_sheet1_8x8_256x256px_24
+  - first:
+      213: 1451970394939353939
+    second: fireball_pyro_orange_sheet1_8x8_256x256px_25
+  - first:
+      213: 2139612811283236950
+    second: fireball_pyro_orange_sheet1_8x8_256x256px_26
+  - first:
+      213: 5012350704986423539
+    second: fireball_pyro_orange_sheet1_8x8_256x256px_27
+  - first:
+      213: 1077115876489738718
+    second: fireball_pyro_orange_sheet1_8x8_256x256px_28
+  - first:
+      213: -938878892962059553
+    second: fireball_pyro_orange_sheet1_8x8_256x256px_29
+  - first:
+      213: 6242687746856438728
+    second: fireball_pyro_orange_sheet1_8x8_256x256px_30
+  - first:
+      213: -6609032455340933668
+    second: fireball_pyro_orange_sheet1_8x8_256x256px_31
+  - first:
+      213: 7204371474201777799
+    second: fireball_pyro_orange_sheet1_8x8_256x256px_32
+  - first:
+      213: 2274499578893044329
+    second: fireball_pyro_orange_sheet1_8x8_256x256px_33
+  - first:
+      213: -6711786204700171491
+    second: fireball_pyro_orange_sheet1_8x8_256x256px_34
+  - first:
+      213: 4013556246328385138
+    second: fireball_pyro_orange_sheet1_8x8_256x256px_35
+  - first:
+      213: 8405812211663903981
+    second: fireball_pyro_orange_sheet1_8x8_256x256px_36
+  - first:
+      213: -381633333495034377
+    second: fireball_pyro_orange_sheet1_8x8_256x256px_37
+  - first:
+      213: -7024528724763085959
+    second: fireball_pyro_orange_sheet1_8x8_256x256px_38
+  - first:
+      213: 4976704822436885903
+    second: fireball_pyro_orange_sheet1_8x8_256x256px_39
+  - first:
+      213: -1520563558301038724
+    second: fireball_pyro_orange_sheet1_8x8_256x256px_40
+  - first:
+      213: 5115305283668124129
+    second: fireball_pyro_orange_sheet1_8x8_256x256px_41
+  - first:
+      213: -8881579777597993346
+    second: fireball_pyro_orange_sheet1_8x8_256x256px_42
+  - first:
+      213: -8099831350345802907
+    second: fireball_pyro_orange_sheet1_8x8_256x256px_43
+  - first:
+      213: -23414486869934327
+    second: fireball_pyro_orange_sheet1_8x8_256x256px_44
+  - first:
+      213: -60728320876205502
+    second: fireball_pyro_orange_sheet1_8x8_256x256px_45
+  - first:
+      213: 2589476011070813960
+    second: fireball_pyro_orange_sheet1_8x8_256x256px_46
+  - first:
+      213: 7104029455306899324
+    second: fireball_pyro_orange_sheet1_8x8_256x256px_47
+  - first:
+      213: -4807824901300433308
+    second: fireball_pyro_orange_sheet1_8x8_256x256px_48
+  - first:
+      213: 91752983761493607
+    second: fireball_pyro_orange_sheet1_8x8_256x256px_49
+  - first:
+      213: -90839683424409807
+    second: fireball_pyro_orange_sheet1_8x8_256x256px_50
+  - first:
+      213: 8610801102133341777
+    second: fireball_pyro_orange_sheet1_8x8_256x256px_51
+  - first:
+      213: -1139724691810173032
+    second: fireball_pyro_orange_sheet1_8x8_256x256px_52
+  - first:
+      213: -3965553476420900051
+    second: fireball_pyro_orange_sheet1_8x8_256x256px_53
+  - first:
+      213: 2547562400178296664
+    second: fireball_pyro_orange_sheet1_8x8_256x256px_54
+  - first:
+      213: 7192879398054647267
+    second: fireball_pyro_orange_sheet1_8x8_256x256px_55
+  - first:
+      213: 7048536179394783516
+    second: fireball_pyro_orange_sheet1_8x8_256x256px_56
+  - first:
+      213: -1361326055044159026
+    second: fireball_pyro_orange_sheet1_8x8_256x256px_57
+  - first:
+      213: 3941541446954503488
+    second: fireball_pyro_orange_sheet1_8x8_256x256px_58
+  - first:
+      213: -1893677888810803839
+    second: fireball_pyro_orange_sheet1_8x8_256x256px_59
+  - first:
+      213: -8583712227799469114
+    second: fireball_pyro_orange_sheet1_8x8_256x256px_60
+  - first:
+      213: -5574288216446269781
+    second: fireball_pyro_orange_sheet1_8x8_256x256px_61
+  - first:
+      213: 2393275082755119686
+    second: fireball_pyro_orange_sheet1_8x8_256x256px_62
+  - first:
+      213: -8464655185160916470
+    second: fireball_pyro_orange_sheet1_8x8_256x256px_63
+  - first:
+      213: -276043620454883498
+    second: fireball_pyro_orange_sheet1_8x8_256x256px_64
+  - first:
+      213: -2685238639874251872
+    second: fireball_pyro_orange_sheet1_8x8_256x256px_65
+  - first:
+      213: 3116488042815498494
+    second: fireball_pyro_orange_sheet1_8x8_256x256px_66
+  - first:
+      213: -8960800180072518189
+    second: fireball_pyro_orange_sheet1_8x8_256x256px_67
+  - first:
+      213: -2077268343249503766
+    second: fireball_pyro_orange_sheet1_8x8_256x256px_68
+  - first:
+      213: 3431643336178035491
+    second: fireball_pyro_orange_sheet1_8x8_256x256px_69
+  - first:
+      213: -6965440261076015882
+    second: fireball_pyro_orange_sheet1_8x8_256x256px_70
+  - first:
+      213: -4761910758934302636
+    second: fireball_pyro_orange_sheet1_8x8_256x256px_71
+  - first:
+      213: 8684998826152510002
+    second: fireball_pyro_orange_sheet1_8x8_256x256px_72
+  - first:
+      213: -3981757075516822618
+    second: fireball_pyro_orange_sheet1_8x8_256x256px_73
+  - first:
+      213: 3696633536726702997
+    second: fireball_pyro_orange_sheet1_8x8_256x256px_74
+  - first:
+      213: 9050233266307440288
+    second: fireball_pyro_orange_sheet1_8x8_256x256px_75
+  - first:
+      213: -8860021228486430590
+    second: fireball_pyro_orange_sheet1_8x8_256x256px_76
+  - first:
+      213: 4855337738593380234
+    second: fireball_pyro_orange_sheet1_8x8_256x256px_77
+  - first:
+      213: 6350966223382065154
+    second: fireball_pyro_orange_sheet1_8x8_256x256px_78
+  - first:
+      213: 3742325141624941262
+    second: fireball_pyro_orange_sheet1_8x8_256x256px_79
+  - first:
+      213: 7537222317476016284
+    second: fireball_pyro_orange_sheet1_8x8_256x256px_80
+  - first:
+      213: 7171969649913716574
+    second: fireball_pyro_orange_sheet1_8x8_256x256px_81
+  - first:
+      213: 8988925960624061954
+    second: fireball_pyro_orange_sheet1_8x8_256x256px_82
+  - first:
+      213: -5239432946088857272
+    second: fireball_pyro_orange_sheet1_8x8_256x256px_83
+  - first:
+      213: -5205564620218338481
+    second: fireball_pyro_orange_sheet1_8x8_256x256px_84
+  - first:
+      213: 3276027812496675347
+    second: fireball_pyro_orange_sheet1_8x8_256x256px_85
+  - first:
+      213: -7702588205554757495
+    second: fireball_pyro_orange_sheet1_8x8_256x256px_86
+  - first:
+      213: -670435730268808568
+    second: fireball_pyro_orange_sheet1_8x8_256x256px_87
+  - first:
+      213: 1558988393868555706
+    second: fireball_pyro_orange_sheet1_8x8_256x256px_88
+  - first:
+      213: -7238641914968385984
+    second: fireball_pyro_orange_sheet1_8x8_256x256px_89
+  - first:
+      213: -5567163229175014455
+    second: fireball_pyro_orange_sheet1_8x8_256x256px_90
+  - first:
+      213: 5995591167802790252
+    second: fireball_pyro_orange_sheet1_8x8_256x256px_91
+  - first:
+      213: -5132877390743781905
+    second: fireball_pyro_orange_sheet1_8x8_256x256px_92
+  - first:
+      213: 2201634553733041487
+    second: fireball_pyro_orange_sheet1_8x8_256x256px_93
+  - first:
+      213: -1020347073943268665
+    second: fireball_pyro_orange_sheet1_8x8_256x256px_94
+  - first:
+      213: 2428415489063927501
+    second: fireball_pyro_orange_sheet1_8x8_256x256px_95
+  - first:
+      213: -7956660180959290507
+    second: fireball_pyro_orange_sheet1_8x8_256x256px_96
+  - first:
+      213: 360440458579246786
+    second: fireball_pyro_orange_sheet1_8x8_256x256px_97
+  - first:
+      213: -1060969075774263083
+    second: fireball_pyro_orange_sheet1_8x8_256x256px_98
+  - first:
+      213: -1847741993835688432
+    second: fireball_pyro_orange_sheet1_8x8_256x256px_99
+  - first:
+      213: -1707908103867013872
+    second: fireball_pyro_orange_sheet1_8x8_256x256px_100
+  - first:
+      213: -7962279120850147454
+    second: fireball_pyro_orange_sheet1_8x8_256x256px_101
+  - first:
+      213: 8515230035301691379
+    second: fireball_pyro_orange_sheet1_8x8_256x256px_102
+  - first:
+      213: 3082087692940142891
+    second: fireball_pyro_orange_sheet1_8x8_256x256px_103
+  - first:
+      213: -4364234934429886023
+    second: fireball_pyro_orange_sheet1_8x8_256x256px_104
+  - first:
+      213: -3755083146204451034
+    second: fireball_pyro_orange_sheet1_8x8_256x256px_105
+  - first:
+      213: -655531172158548705
+    second: fireball_pyro_orange_sheet1_8x8_256x256px_106
+  - first:
+      213: 3910702697691001927
+    second: fireball_pyro_orange_sheet1_8x8_256x256px_107
+  - first:
+      213: 4770571240697685377
+    second: fireball_pyro_orange_sheet1_8x8_256x256px_108
+  - first:
+      213: -5255336434981183452
+    second: fireball_pyro_orange_sheet1_8x8_256x256px_109
+  - first:
+      213: -6845527676147119349
+    second: fireball_pyro_orange_sheet1_8x8_256x256px_110
+  - first:
+      213: 5586992138376690134
+    second: fireball_pyro_orange_sheet1_8x8_256x256px_111
+  - first:
+      213: 4832947073411841233
+    second: fireball_pyro_orange_sheet1_8x8_256x256px_112
+  - first:
+      213: 4418529719249890541
+    second: fireball_pyro_orange_sheet1_8x8_256x256px_113
+  - first:
+      213: 7486503393580661883
+    second: fireball_pyro_orange_sheet1_8x8_256x256px_114
+  - first:
+      213: -8949180691306187318
+    second: fireball_pyro_orange_sheet1_8x8_256x256px_115
+  - first:
+      213: -4598955544384782892
+    second: fireball_pyro_orange_sheet1_8x8_256x256px_116
+  - first:
+      213: 7885350324012753999
+    second: fireball_pyro_orange_sheet1_8x8_256x256px_117
+  - first:
+      213: 288705148554017601
+    second: fireball_pyro_orange_sheet1_8x8_256x256px_118
+  - first:
+      213: 7613139330121812947
+    second: fireball_pyro_orange_sheet1_8x8_256x256px_119
+  - first:
+      213: -1503908463417295974
+    second: fireball_pyro_orange_sheet1_8x8_256x256px_120
+  - first:
+      213: -5200793156897622247
+    second: fireball_pyro_orange_sheet1_8x8_256x256px_121
+  - first:
+      213: 2119255902398919892
+    second: fireball_pyro_orange_sheet1_8x8_256x256px_122
+  - first:
+      213: 5960621921008067265
+    second: fireball_pyro_orange_sheet1_8x8_256x256px_123
+  - first:
+      213: 8456860880874908412
+    second: fireball_pyro_orange_sheet1_8x8_256x256px_124
+  - first:
+      213: 2443632852928010580
+    second: fireball_pyro_orange_sheet1_8x8_256x256px_125
+  - first:
+      213: -5937630225533624244
+    second: fireball_pyro_orange_sheet1_8x8_256x256px_126
+  - first:
+      213: 128369569333601096
+    second: fireball_pyro_orange_sheet1_8x8_256x256px_127
+  - first:
+      213: -1771824513586545191
+    second: fireball_pyro_orange_sheet1_8x8_256x256px_128
+  - first:
+      213: -3422137592517615799
+    second: fireball_pyro_orange_sheet1_8x8_256x256px_129
+  - first:
+      213: -5444133074696552688
+    second: fireball_pyro_orange_sheet1_8x8_256x256px_130
+  - first:
+      213: 899270589449258031
+    second: fireball_pyro_orange_sheet1_8x8_256x256px_131
+  - first:
+      213: 7583107070556658022
+    second: fireball_pyro_orange_sheet1_8x8_256x256px_132
+  - first:
+      213: 3699720671600547964
+    second: fireball_pyro_orange_sheet1_8x8_256x256px_133
+  - first:
+      213: 433964982410638892
+    second: fireball_pyro_orange_sheet1_8x8_256x256px_134
+  - first:
+      213: 2545863662445571661
+    second: fireball_pyro_orange_sheet1_8x8_256x256px_135
+  - first:
+      213: 6041442993683905020
+    second: fireball_pyro_orange_sheet1_8x8_256x256px_136
+  - first:
+      213: -2500342884591526246
+    second: fireball_pyro_orange_sheet1_8x8_256x256px_137
+  - first:
+      213: -5346445219924738491
+    second: fireball_pyro_orange_sheet1_8x8_256x256px_138
+  - first:
+      213: 1649863603249571501
+    second: fireball_pyro_orange_sheet1_8x8_256x256px_139
+  - first:
+      213: 8214659061587440357
+    second: fireball_pyro_orange_sheet1_8x8_256x256px_140
+  - first:
+      213: 7122040068012585368
+    second: fireball_pyro_orange_sheet1_8x8_256x256px_141
+  - first:
+      213: -3938370116415957306
+    second: fireball_pyro_orange_sheet1_8x8_256x256px_142
+  - first:
+      213: -7933578845863824650
+    second: fireball_pyro_orange_sheet1_8x8_256x256px_143
+  - first:
+      213: -6122877632055037149
+    second: fireball_pyro_orange_sheet1_8x8_256x256px_144
+  - first:
+      213: 6167911800254522475
+    second: fireball_pyro_orange_sheet1_8x8_256x256px_145
+  - first:
+      213: -4045202677494657735
+    second: fireball_pyro_orange_sheet1_8x8_256x256px_146
+  - first:
+      213: -4732691883197635794
+    second: fireball_pyro_orange_sheet1_8x8_256x256px_147
+  - first:
+      213: -5746791890846223774
+    second: fireball_pyro_orange_sheet1_8x8_256x256px_148
+  - first:
+      213: -475161831203563386
+    second: fireball_pyro_orange_sheet1_8x8_256x256px_149
+  - first:
+      213: 4098086977621070100
+    second: fireball_pyro_orange_sheet1_8x8_256x256px_150
+  - first:
+      213: -5061191786918259131
+    second: fireball_pyro_orange_sheet1_8x8_256x256px_151
+  - first:
+      213: -6445656895790680352
+    second: fireball_pyro_orange_sheet1_8x8_256x256px_152
+  - first:
+      213: 4976040003359051723
+    second: fireball_pyro_orange_sheet1_8x8_256x256px_153
+  - first:
+      213: -3466621802084901779
+    second: fireball_pyro_orange_sheet1_8x8_256x256px_154
+  - first:
+      213: 5220722854362161855
+    second: fireball_pyro_orange_sheet1_8x8_256x256px_155
+  - first:
+      213: -5813666448516914653
+    second: fireball_pyro_orange_sheet1_8x8_256x256px_156
+  - first:
+      213: 6651291300696783663
+    second: fireball_pyro_orange_sheet1_8x8_256x256px_157
+  - first:
+      213: -3744978185000055843
+    second: fireball_pyro_orange_sheet1_8x8_256x256px_158
+  - first:
+      213: -7256348089174862256
+    second: fireball_pyro_orange_sheet1_8x8_256x256px_159
+  - first:
+      213: -3434515991505470515
+    second: fireball_pyro_orange_sheet1_8x8_256x256px_160
+  - first:
+      213: 2750394190409123987
+    second: fireball_pyro_orange_sheet1_8x8_256x256px_161
+  - first:
+      213: 5806248450208104011
+    second: fireball_pyro_orange_sheet1_8x8_256x256px_162
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: fireball_pyro_orange_sheet1_8x8_256x256px_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1842
+        width: 85
+        height: 156
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe50c59db4c91df20800000000000000
+      internalID: 3445707039498307055
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fireball_pyro_orange_sheet1_8x8_256x256px_1
+      rect:
+        serializedVersion: 2
+        x: 255
+        y: 1841
+        width: 93
+        height: 158
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55648c4103e0c7f50800000000000000
+      internalID: 6880389930385163861
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fireball_pyro_orange_sheet1_8x8_256x256px_2
+      rect:
+        serializedVersion: 2
+        x: 511
+        y: 1841
+        width: 98
+        height: 158
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 803289107735e68e0800000000000000
+      internalID: -1698328238879137016
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fireball_pyro_orange_sheet1_8x8_256x256px_3
+      rect:
+        serializedVersion: 2
+        x: 767
+        y: 1840
+        width: 104
+        height: 160
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7fe0a2d6ee6da5e30800000000000000
+      internalID: 4493139897777524471
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fireball_pyro_orange_sheet1_8x8_256x256px_4
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 1841
+        width: 109
+        height: 158
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da019760ded3a8c80800000000000000
+      internalID: -8319769273388429139
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fireball_pyro_orange_sheet1_8x8_256x256px_5
+      rect:
+        serializedVersion: 2
+        x: 1280
+        y: 1841
+        width: 115
+        height: 158
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 267318911aec16640800000000000000
+      internalID: 5071561846708844386
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fireball_pyro_orange_sheet1_8x8_256x256px_6
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 1841
+        width: 121
+        height: 158
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 84e0e221ca142fb60800000000000000
+      internalID: 7778351713717456456
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fireball_pyro_orange_sheet1_8x8_256x256px_7
+      rect:
+        serializedVersion: 2
+        x: 1792
+        y: 1841
+        width: 127
+        height: 158
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3adf1331e46ed910800000000000000
+      internalID: 1864038214166108734
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fireball_pyro_orange_sheet1_8x8_256x256px_8
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1585
+        width: 133
+        height: 158
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 060604775064436b0800000000000000
+      internalID: -5317548270728224672
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fireball_pyro_orange_sheet1_8x8_256x256px_9
+      rect:
+        serializedVersion: 2
+        x: 257
+        y: 1585
+        width: 138
+        height: 158
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 69b480403965a88c0800000000000000
+      internalID: -3996286529910060138
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fireball_pyro_orange_sheet1_8x8_256x256px_10
+      rect:
+        serializedVersion: 2
+        x: 513
+        y: 1585
+        width: 144
+        height: 158
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: caf996c167ed0ea60800000000000000
+      internalID: 7701399961667739564
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fireball_pyro_orange_sheet1_8x8_256x256px_11
+      rect:
+        serializedVersion: 2
+        x: 769
+        y: 1585
+        width: 150
+        height: 158
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ada0fec796e543530800000000000000
+      internalID: 3833792989959752410
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fireball_pyro_orange_sheet1_8x8_256x256px_12
+      rect:
+        serializedVersion: 2
+        x: 1025
+        y: 1585
+        width: 156
+        height: 158
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9aa9b9ecc88f88fb0800000000000000
+      internalID: -4645189731987252567
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fireball_pyro_orange_sheet1_8x8_256x256px_13
+      rect:
+        serializedVersion: 2
+        x: 1280
+        y: 1585
+        width: 163
+        height: 158
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67fb9133fe3d46d70800000000000000
+      internalID: 9035579776720027510
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fireball_pyro_orange_sheet1_8x8_256x256px_14
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 1585
+        width: 169
+        height: 158
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d393722fb47e913d0800000000000000
+      internalID: -3235300543917770435
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fireball_pyro_orange_sheet1_8x8_256x256px_15
+      rect:
+        serializedVersion: 2
+        x: 1793
+        y: 1585
+        width: 174
+        height: 158
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7fe69a74711179f60800000000000000
+      internalID: 8040914451377516279
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fireball_pyro_orange_sheet1_8x8_256x256px_16
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 1329
+        width: 180
+        height: 158
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4021a762c1ae12e20800000000000000
+      internalID: 3324195406601654788
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fireball_pyro_orange_sheet1_8x8_256x256px_17
+      rect:
+        serializedVersion: 2
+        x: 265
+        y: 1329
+        width: 178
+        height: 158
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7181ff04561922090800000000000000
+      internalID: -8060720518971582441
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fireball_pyro_orange_sheet1_8x8_256x256px_18
+      rect:
+        serializedVersion: 2
+        x: 522
+        y: 1329
+        width: 183
+        height: 158
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e194b61e16f06d540800000000000000
+      internalID: 5032226546701256990
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fireball_pyro_orange_sheet1_8x8_256x256px_19
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 1414
+        width: 11
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e27c74241ba9ea0a0800000000000000
+      internalID: -6868382295581538514
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fireball_pyro_orange_sheet1_8x8_256x256px_20
+      rect:
+        serializedVersion: 2
+        x: 778
+        y: 1431
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9fc3d3c5faf3b0730800000000000000
+      internalID: 3966333919229197561
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fireball_pyro_orange_sheet1_8x8_256x256px_21
+      rect:
+        serializedVersion: 2
+        x: 779
+        y: 1329
+        width: 189
+        height: 158
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f0592d264d5f4e40800000000000000
+      internalID: 5642831414105297136
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fireball_pyro_orange_sheet1_8x8_256x256px_22
+      rect:
+        serializedVersion: 2
+        x: 1025
+        y: 1329
+        width: 204
+        height: 158
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b950b5912fcc29a10800000000000000
+      internalID: 1914818131765429659
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fireball_pyro_orange_sheet1_8x8_256x256px_23
+      rect:
+        serializedVersion: 2
+        x: 1281
+        y: 1404
+        width: 25
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a800faf769592440800000000000000
+      internalID: 4911555171750774951
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fireball_pyro_orange_sheet1_8x8_256x256px_24
+      rect:
+        serializedVersion: 2
+        x: 1304
+        y: 1329
+        width: 187
+        height: 158
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 040eb8207e7928300800000000000000
+      internalID: 252931547522129984
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fireball_pyro_orange_sheet1_8x8_256x256px_25
+      rect:
+        serializedVersion: 2
+        x: 1538
+        y: 1411
+        width: 34
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35b6ebe916f662410800000000000000
+      internalID: 1451970394939353939
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fireball_pyro_orange_sheet1_8x8_256x256px_26
+      rect:
+        serializedVersion: 2
+        x: 1575
+        y: 1329
+        width: 178
+        height: 158
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6588965048e61bd10800000000000000
+      internalID: 2139612811283236950
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fireball_pyro_orange_sheet1_8x8_256x256px_27
+      rect:
+        serializedVersion: 2
+        x: 1794
+        y: 1416
+        width: 22
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f0056cd8627f8540800000000000000
+      internalID: 5012350704986423539
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fireball_pyro_orange_sheet1_8x8_256x256px_28
+      rect:
+        serializedVersion: 2
+        x: 1824
+        y: 1329
+        width: 191
+        height: 158
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed9ba10de2fa2fe00800000000000000
+      internalID: 1077115876489738718
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fireball_pyro_orange_sheet1_8x8_256x256px_29
+      rect:
+        serializedVersion: 2
+        x: 258
+        y: 1413
+        width: 13
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fda62e90f9e68f2f0800000000000000
+      internalID: -938878892962059553
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fireball_pyro_orange_sheet1_8x8_256x256px_30
+      rect:
+        serializedVersion: 2
+        x: 513
+        y: 1414
+        width: 12
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8cbcf0b3e6b72a650800000000000000
+      internalID: 6242687746856438728
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fireball_pyro_orange_sheet1_8x8_256x256px_31
+      rect:
+        serializedVersion: 2
+        x: 1560
+        y: 1415
+        width: 13
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cdd306e7ffff744a0800000000000000
+      internalID: -6609032455340933668
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fireball_pyro_orange_sheet1_8x8_256x256px_32
+      rect:
+        serializedVersion: 2
+        x: 1569
+        y: 1409
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78611c57fa11bf360800000000000000
+      internalID: 7204371474201777799
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fireball_pyro_orange_sheet1_8x8_256x256px_33
+      rect:
+        serializedVersion: 2
+        x: 1802
+        y: 1406
+        width: 14
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96a02b1f055a09f10800000000000000
+      internalID: 2274499578893044329
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fireball_pyro_orange_sheet1_8x8_256x256px_34
+      rect:
+        serializedVersion: 2
+        x: 1815
+        y: 1416
+        width: 13
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d13aa74e102fad2a0800000000000000
+      internalID: -6711786204700171491
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fireball_pyro_orange_sheet1_8x8_256x256px_35
+      rect:
+        serializedVersion: 2
+        x: 1824
+        y: 1408
+        width: 12
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27e147c242403b730800000000000000
+      internalID: 4013556246328385138
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fireball_pyro_orange_sheet1_8x8_256x256px_36
+      rect:
+        serializedVersion: 2
+        x: 1546
+        y: 1405
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dec1edcaba177a470800000000000000
+      internalID: 8405812211663903981
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fireball_pyro_orange_sheet1_8x8_256x256px_37
+      rect:
+        serializedVersion: 2
+        x: 1554
+        y: 1407
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7fd8492518a24baf0800000000000000
+      internalID: -381633333495034377
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fireball_pyro_orange_sheet1_8x8_256x256px_38
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 1165
+        width: 23
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 973f7f5a75cd38e90800000000000000
+      internalID: -7024528724763085959
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fireball_pyro_orange_sheet1_8x8_256x256px_39
+      rect:
+        serializedVersion: 2
+        x: 27
+        y: 1167
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f85f2551baec01540800000000000000
+      internalID: 4976704822436885903
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fireball_pyro_orange_sheet1_8x8_256x256px_40
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 1073
+        width: 197
+        height: 158
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c770011008fd5eae0800000000000000
+      internalID: -1520563558301038724
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fireball_pyro_orange_sheet1_8x8_256x256px_41
+      rect:
+        serializedVersion: 2
+        x: 257
+        y: 1169
+        width: 23
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e1a7bead073df640800000000000000
+      internalID: 5115305283668124129
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fireball_pyro_orange_sheet1_8x8_256x256px_42
+      rect:
+        serializedVersion: 2
+        x: 282
+        y: 1168
+        width: 10
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7e8af7bf3a4eb480800000000000000
+      internalID: -8881579777597993346
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fireball_pyro_orange_sheet1_8x8_256x256px_43
+      rect:
+        serializedVersion: 2
+        x: 299
+        y: 1156
+        width: 12
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56bd0163d4e979f80800000000000000
+      internalID: -8099831350345802907
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fireball_pyro_orange_sheet1_8x8_256x256px_44
+      rect:
+        serializedVersion: 2
+        x: 306
+        y: 1179
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 90ff483f5a0dcaff0800000000000000
+      internalID: -23414486869934327
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fireball_pyro_orange_sheet1_8x8_256x256px_45
+      rect:
+        serializedVersion: 2
+        x: 309
+        y: 1073
+        width: 182
+        height: 158
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24a2e56f9ef382ff0800000000000000
+      internalID: -60728320876205502
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fireball_pyro_orange_sheet1_8x8_256x256px_46
+      rect:
+        serializedVersion: 2
+        x: 519
+        y: 1151
+        width: 17
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 807754266baafe320800000000000000
+      internalID: 2589476011070813960
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fireball_pyro_orange_sheet1_8x8_256x256px_47
+      rect:
+        serializedVersion: 2
+        x: 532
+        y: 1160
+        width: 11
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7fba7d9625969260800000000000000
+      internalID: 7104029455306899324
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fireball_pyro_orange_sheet1_8x8_256x256px_48
+      rect:
+        serializedVersion: 2
+        x: 544
+        y: 1170
+        width: 19
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46ec5b7a9bc274db0800000000000000
+      internalID: -4807824901300433308
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fireball_pyro_orange_sheet1_8x8_256x256px_49
+      rect:
+        serializedVersion: 2
+        x: 561
+        y: 1180
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76e9f244ad8f54100800000000000000
+      internalID: 91752983761493607
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fireball_pyro_orange_sheet1_8x8_256x256px_50
+      rect:
+        serializedVersion: 2
+        x: 565
+        y: 1170
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 137aaf90ac54dbef0800000000000000
+      internalID: -90839683424409807
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fireball_pyro_orange_sheet1_8x8_256x256px_51
+      rect:
+        serializedVersion: 2
+        x: 566
+        y: 1073
+        width: 187
+        height: 158
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15e233cfaf5bf7770800000000000000
+      internalID: 8610801102133341777
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fireball_pyro_orange_sheet1_8x8_256x256px_52
+      rect:
+        serializedVersion: 2
+        x: 774
+        y: 1151
+        width: 24
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 89fb9ea6e62ee20f0800000000000000
+      internalID: -1139724691810173032
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fireball_pyro_orange_sheet1_8x8_256x256px_53
+      rect:
+        serializedVersion: 2
+        x: 801
+        y: 1181
+        width: 24
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2bed14af1687f8c0800000000000000
+      internalID: -3965553476420900051
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fireball_pyro_orange_sheet1_8x8_256x256px_54
+      rect:
+        serializedVersion: 2
+        x: 813
+        y: 1170
+        width: 16
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 857d4c16182ca5320800000000000000
+      internalID: 2547562400178296664
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fireball_pyro_orange_sheet1_8x8_256x256px_55
+      rect:
+        serializedVersion: 2
+        x: 823
+        y: 1073
+        width: 191
+        height: 158
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e5d549f3bd32d360800000000000000
+      internalID: 7192879398054647267
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fireball_pyro_orange_sheet1_8x8_256x256px_56
+      rect:
+        serializedVersion: 2
+        x: 1029
+        y: 1147
+        width: 39
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c19a0577f4e61d160800000000000000
+      internalID: 7048536179394783516
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fireball_pyro_orange_sheet1_8x8_256x256px_57
+      rect:
+        serializedVersion: 2
+        x: 1057
+        y: 1183
+        width: 23
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec9eb916a299b1de0800000000000000
+      internalID: -1361326055044159026
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fireball_pyro_orange_sheet1_8x8_256x256px_58
+      rect:
+        serializedVersion: 2
+        x: 1069
+        y: 1158
+        width: 15
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04dc335101b23b630800000000000000
+      internalID: 3941541446954503488
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fireball_pyro_orange_sheet1_8x8_256x256px_59
+      rect:
+        serializedVersion: 2
+        x: 1079
+        y: 1073
+        width: 194
+        height: 158
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18d9b664efd48b5e0800000000000000
+      internalID: -1893677888810803839
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fireball_pyro_orange_sheet1_8x8_256x256px_60
+      rect:
+        serializedVersion: 2
+        x: 1283
+        y: 1147
+        width: 41
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c3f5df053780e880800000000000000
+      internalID: -8583712227799469114
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fireball_pyro_orange_sheet1_8x8_256x256px_61
+      rect:
+        serializedVersion: 2
+        x: 1324
+        y: 1175
+        width: 12
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba60317a66624a2b0800000000000000
+      internalID: -5574288216446269781
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fireball_pyro_orange_sheet1_8x8_256x256px_62
+      rect:
+        serializedVersion: 2
+        x: 1324
+        y: 1158
+        width: 15
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64a9965f10f963120800000000000000
+      internalID: 2393275082755119686
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fireball_pyro_orange_sheet1_8x8_256x256px_63
+      rect:
+        serializedVersion: 2
+        x: 1332
+        y: 1073
+        width: 241
+        height: 158
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a02b05ee4f0878a80800000000000000
+      internalID: -8464655185160916470
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fireball_pyro_orange_sheet1_8x8_256x256px_64
+      rect:
+        serializedVersion: 2
+        x: 1575
+        y: 1144
+        width: 58
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65f164c2acb4b2cf0800000000000000
+      internalID: -276043620454883498
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fireball_pyro_orange_sheet1_8x8_256x256px_65
+      rect:
+        serializedVersion: 2
+        x: 1630
+        y: 1073
+        width: 198
+        height: 158
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a3642d1fad1cbad0800000000000000
+      internalID: -2685238639874251872
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fireball_pyro_orange_sheet1_8x8_256x256px_66
+      rect:
+        serializedVersion: 2
+        x: 1830
+        y: 1147
+        width: 42
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef825c2fc5dff3b20800000000000000
+      internalID: 3116488042815498494
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fireball_pyro_orange_sheet1_8x8_256x256px_67
+      rect:
+        serializedVersion: 2
+        x: 1862
+        y: 1170
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3dd658b66b7d4a380800000000000000
+      internalID: -8960800180072518189
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fireball_pyro_orange_sheet1_8x8_256x256px_68
+      rect:
+        serializedVersion: 2
+        x: 1865
+        y: 1180
+        width: 11
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae9f279927f0c23e0800000000000000
+      internalID: -2077268343249503766
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fireball_pyro_orange_sheet1_8x8_256x256px_69
+      rect:
+        serializedVersion: 2
+        x: 1886
+        y: 1073
+        width: 160
+        height: 158
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32b6ab0ce65af9f20800000000000000
+      internalID: 3431643336178035491
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fireball_pyro_orange_sheet1_8x8_256x256px_70
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 1150
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f42c5eacf8c55f90800000000000000
+      internalID: -6965440261076015882
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fireball_pyro_orange_sheet1_8x8_256x256px_71
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 1160
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4503c99f46b4aedb0800000000000000
+      internalID: -4761910758934302636
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fireball_pyro_orange_sheet1_8x8_256x256px_72
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 1152
+        width: 10
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2324183da60578870800000000000000
+      internalID: 8684998826152510002
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fireball_pyro_orange_sheet1_8x8_256x256px_73
+      rect:
+        serializedVersion: 2
+        x: 264
+        y: 1151
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6abebeb3905fdb8c0800000000000000
+      internalID: -3981757075516822618
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fireball_pyro_orange_sheet1_8x8_256x256px_74
+      rect:
+        serializedVersion: 2
+        x: 277
+        y: 1160
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59b1465bd941d4330800000000000000
+      internalID: 3696633536726702997
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fireball_pyro_orange_sheet1_8x8_256x256px_75
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 1147
+        width: 14
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ae9dac9433e89d70800000000000000
+      internalID: 9050233266307440288
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fireball_pyro_orange_sheet1_8x8_256x256px_76
+      rect:
+        serializedVersion: 2
+        x: 543
+        y: 1147
+        width: 15
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28075a592a1ea0580800000000000000
+      internalID: -8860021228486430590
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fireball_pyro_orange_sheet1_8x8_256x256px_77
+      rect:
+        serializedVersion: 2
+        x: 554
+        y: 1156
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a872865d2ff916340800000000000000
+      internalID: 4855337738593380234
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fireball_pyro_orange_sheet1_8x8_256x256px_78
+      rect:
+        serializedVersion: 2
+        x: 787
+        y: 1160
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 200313d912a232850800000000000000
+      internalID: 6350966223382065154
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fireball_pyro_orange_sheet1_8x8_256x256px_79
+      rect:
+        serializedVersion: 2
+        x: 801
+        y: 1147
+        width: 12
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eca619c73e86fe330800000000000000
+      internalID: 3742325141624941262
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fireball_pyro_orange_sheet1_8x8_256x256px_80
+      rect:
+        serializedVersion: 2
+        x: 809
+        y: 1156
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c90fd4a83c7999860800000000000000
+      internalID: 7537222317476016284
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fireball_pyro_orange_sheet1_8x8_256x256px_81
+      rect:
+        serializedVersion: 2
+        x: 821
+        y: 1152
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5f5dfad564f78360800000000000000
+      internalID: 7171969649913716574
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fireball_pyro_orange_sheet1_8x8_256x256px_82
+      rect:
+        serializedVersion: 2
+        x: 1042
+        y: 1160
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20eb84b29841fbc70800000000000000
+      internalID: 8988925960624061954
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fireball_pyro_orange_sheet1_8x8_256x256px_83
+      rect:
+        serializedVersion: 2
+        x: 1077
+        y: 1152
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 84135e7ce7bc947b0800000000000000
+      internalID: -5239432946088857272
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fireball_pyro_orange_sheet1_8x8_256x256px_84
+      rect:
+        serializedVersion: 2
+        x: 1870
+        y: 1151
+        width: 19
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f437b84ee8e12c7b0800000000000000
+      internalID: -5205564620218338481
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fireball_pyro_orange_sheet1_8x8_256x256px_85
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 891
+        width: 78
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3121a2630f9c67d20800000000000000
+      internalID: 3276027812496675347
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fireball_pyro_orange_sheet1_8x8_256x256px_86
+      rect:
+        serializedVersion: 2
+        x: 94
+        y: 817
+        width: 185
+        height: 158
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9809bcc46d8ea1590800000000000000
+      internalID: -7702588205554757495
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fireball_pyro_orange_sheet1_8x8_256x256px_87
+      rect:
+        serializedVersion: 2
+        x: 285
+        y: 891
+        width: 52
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88a1994614222b6f0800000000000000
+      internalID: -670435730268808568
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fireball_pyro_orange_sheet1_8x8_256x256px_88
+      rect:
+        serializedVersion: 2
+        x: 349
+        y: 817
+        width: 181
+        height: 158
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab5fd713fa3a2a510800000000000000
+      internalID: 1558988393868555706
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fireball_pyro_orange_sheet1_8x8_256x256px_89
+      rect:
+        serializedVersion: 2
+        x: 548
+        y: 891
+        width: 45
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0465e02c78d2b8b90800000000000000
+      internalID: -7238641914968385984
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fireball_pyro_orange_sheet1_8x8_256x256px_90
+      rect:
+        serializedVersion: 2
+        x: 605
+        y: 817
+        width: 162
+        height: 158
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9cb18660a867db2b0800000000000000
+      internalID: -5567163229175014455
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fireball_pyro_orange_sheet1_8x8_256x256px_91
+      rect:
+        serializedVersion: 2
+        x: 815
+        y: 915
+        width: 33
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c61da5fa66e943350800000000000000
+      internalID: 5995591167802790252
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fireball_pyro_orange_sheet1_8x8_256x256px_92
+      rect:
+        serializedVersion: 2
+        x: 870
+        y: 919
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fed3511553b54c8b0800000000000000
+      internalID: -5132877390743781905
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fireball_pyro_orange_sheet1_8x8_256x256px_93
+      rect:
+        serializedVersion: 2
+        x: 874
+        y: 817
+        width: 150
+        height: 158
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4dcb7c36f6cd8e10800000000000000
+      internalID: 2201634553733041487
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fireball_pyro_orange_sheet1_8x8_256x256px_94
+      rect:
+        serializedVersion: 2
+        x: 1059
+        y: 884
+        width: 60
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c290060ebff6d1f0800000000000000
+      internalID: -1020347073943268665
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fireball_pyro_orange_sheet1_8x8_256x256px_95
+      rect:
+        serializedVersion: 2
+        x: 1127
+        y: 920
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dce36b0650773b120800000000000000
+      internalID: 2428415489063927501
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fireball_pyro_orange_sheet1_8x8_256x256px_96
+      rect:
+        serializedVersion: 2
+        x: 1148
+        y: 817
+        width: 185
+        height: 158
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 57b1d6bb8b3449190800000000000000
+      internalID: -7956660180959290507
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fireball_pyro_orange_sheet1_8x8_256x256px_97
+      rect:
+        serializedVersion: 2
+        x: 1336
+        y: 884
+        width: 58
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ce7b48ffaa800500800000000000000
+      internalID: 360440458579246786
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fireball_pyro_orange_sheet1_8x8_256x256px_98
+      rect:
+        serializedVersion: 2
+        x: 1405
+        y: 817
+        width: 181
+        height: 158
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d0fcc03f3ea641f0800000000000000
+      internalID: -1060969075774263083
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fireball_pyro_orange_sheet1_8x8_256x256px_99
+      rect:
+        serializedVersion: 2
+        x: 1591
+        y: 884
+        width: 57
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 01e0ad442708b56e0800000000000000
+      internalID: -1847741993835688432
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fireball_pyro_orange_sheet1_8x8_256x256px_100
+      rect:
+        serializedVersion: 2
+        x: 1654
+        y: 916
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 015eeffd0aa4c48e0800000000000000
+      internalID: -1707908103867013872
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fireball_pyro_orange_sheet1_8x8_256x256px_101
+      rect:
+        serializedVersion: 2
+        x: 1666
+        y: 817
+        width: 126
+        height: 158
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 287a737535d408190800000000000000
+      internalID: -7962279120850147454
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fireball_pyro_orange_sheet1_8x8_256x256px_102
+      rect:
+        serializedVersion: 2
+        x: 1666
+        y: 927
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ffe4eaf99c2c2670800000000000000
+      internalID: 8515230035301691379
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fireball_pyro_orange_sheet1_8x8_256x256px_103
+      rect:
+        serializedVersion: 2
+        x: 1837
+        y: 895
+        width: 49
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b29ec485d66c5ca20800000000000000
+      internalID: 3082087692940142891
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fireball_pyro_orange_sheet1_8x8_256x256px_104
+      rect:
+        serializedVersion: 2
+        x: 1891
+        y: 920
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b9d4f8237f1f63c0800000000000000
+      internalID: -4364234934429886023
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fireball_pyro_orange_sheet1_8x8_256x256px_105
+      rect:
+        serializedVersion: 2
+        x: 1910
+        y: 917
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62f6d6816c343ebc0800000000000000
+      internalID: -3755083146204451034
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fireball_pyro_orange_sheet1_8x8_256x256px_106
+      rect:
+        serializedVersion: 2
+        x: 1917
+        y: 804
+        width: 131
+        height: 184
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f155b404fd517e6f0800000000000000
+      internalID: -655531172158548705
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fireball_pyro_orange_sheet1_8x8_256x256px_107
+      rect:
+        serializedVersion: 2
+        x: 66
+        y: 910
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 744b80e326b954630800000000000000
+      internalID: 3910702697691001927
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fireball_pyro_orange_sheet1_8x8_256x256px_108
+      rect:
+        serializedVersion: 2
+        x: 353
+        y: 913
+        width: 19
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 185ea719449743240800000000000000
+      internalID: 4770571240697685377
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fireball_pyro_orange_sheet1_8x8_256x256px_109
+      rect:
+        serializedVersion: 2
+        x: 611
+        y: 914
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42067c93b5b4117b0800000000000000
+      internalID: -5255336434981183452
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fireball_pyro_orange_sheet1_8x8_256x256px_110
+      rect:
+        serializedVersion: 2
+        x: 866
+        y: 915
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0b452309dccff0a0800000000000000
+      internalID: -6845527676147119349
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fireball_pyro_orange_sheet1_8x8_256x256px_111
+      rect:
+        serializedVersion: 2
+        x: 1115
+        y: 896
+        width: 30
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d9b7daafbbf88d40800000000000000
+      internalID: 5586992138376690134
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fireball_pyro_orange_sheet1_8x8_256x256px_112
+      rect:
+        serializedVersion: 2
+        x: 1122
+        y: 916
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1dcf9f8d1c3121340800000000000000
+      internalID: 4832947073411841233
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fireball_pyro_orange_sheet1_8x8_256x256px_113
+      rect:
+        serializedVersion: 2
+        x: 1141
+        y: 914
+        width: 14
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dec65698e55c15d30800000000000000
+      internalID: 4418529719249890541
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fireball_pyro_orange_sheet1_8x8_256x256px_114
+      rect:
+        serializedVersion: 2
+        x: 1376
+        y: 902
+        width: 23
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7cb128db2765e760800000000000000
+      internalID: 7486503393580661883
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fireball_pyro_orange_sheet1_8x8_256x256px_115
+      rect:
+        serializedVersion: 2
+        x: 1398
+        y: 915
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac5f8e7739f1ec380800000000000000
+      internalID: -8949180691306187318
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fireball_pyro_orange_sheet1_8x8_256x256px_116
+      rect:
+        serializedVersion: 2
+        x: 1638
+        y: 897
+        width: 22
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ddb1277c4a3d20c0800000000000000
+      internalID: -4598955544384782892
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fireball_pyro_orange_sheet1_8x8_256x256px_117
+      rect:
+        serializedVersion: 2
+        x: 1659
+        y: 899
+        width: 12
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f44aa4067546e6d60800000000000000
+      internalID: 7885350324012753999
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fireball_pyro_orange_sheet1_8x8_256x256px_118
+      rect:
+        serializedVersion: 2
+        x: 1890
+        y: 891
+        width: 20
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14b73609dcfa10400800000000000000
+      internalID: 288705148554017601
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fireball_pyro_orange_sheet1_8x8_256x256px_119
+      rect:
+        serializedVersion: 2
+        x: 56
+        y: 898
+        width: 20
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3db477572ed47a960800000000000000
+      internalID: 7613139330121812947
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fireball_pyro_orange_sheet1_8x8_256x256px_120
+      rect:
+        serializedVersion: 2
+        x: 77
+        y: 895
+        width: 19
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9bfe47783b012be0800000000000000
+      internalID: -1503908463417295974
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fireball_pyro_orange_sheet1_8x8_256x256px_121
+      rect:
+        serializedVersion: 2
+        x: 313
+        y: 898
+        width: 19
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 917b5d4cd2213d7b0800000000000000
+      internalID: -5200793156897622247
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fireball_pyro_orange_sheet1_8x8_256x256px_122
+      rect:
+        serializedVersion: 2
+        x: 333
+        y: 895
+        width: 19
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d433a2d30c196d10800000000000000
+      internalID: 2119255902398919892
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fireball_pyro_orange_sheet1_8x8_256x256px_123
+      rect:
+        serializedVersion: 2
+        x: 569
+        y: 898
+        width: 18
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c2a7127e0268b250800000000000000
+      internalID: 5960621921008067265
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fireball_pyro_orange_sheet1_8x8_256x256px_124
+      rect:
+        serializedVersion: 2
+        x: 589
+        y: 896
+        width: 19
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cfa227f2a2ecc5570800000000000000
+      internalID: 8456860880874908412
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fireball_pyro_orange_sheet1_8x8_256x256px_125
+      rect:
+        serializedVersion: 2
+        x: 804
+        y: 891
+        width: 37
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4599f30022789e120800000000000000
+      internalID: 2443632852928010580
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fireball_pyro_orange_sheet1_8x8_256x256px_126
+      rect:
+        serializedVersion: 2
+        x: 845
+        y: 884
+        width: 19
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c40227fc4cc499da0800000000000000
+      internalID: -5937630225533624244
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fireball_pyro_orange_sheet1_8x8_256x256px_127
+      rect:
+        serializedVersion: 2
+        x: 865
+        y: 903
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8436914717f08c100800000000000000
+      internalID: 128369569333601096
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fireball_pyro_orange_sheet1_8x8_256x256px_128
+      rect:
+        serializedVersion: 2
+        x: 1144
+        y: 897
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9dd385f0ef63967e0800000000000000
+      internalID: -1771824513586545191
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fireball_pyro_orange_sheet1_8x8_256x256px_129
+      rect:
+        serializedVersion: 2
+        x: 1400
+        y: 897
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94f1a79adff1280d0800000000000000
+      internalID: -3422137592517615799
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fireball_pyro_orange_sheet1_8x8_256x256px_130
+      rect:
+        serializedVersion: 2
+        x: 1910
+        y: 898
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 01fb1c410dd8274b0800000000000000
+      internalID: -5444133074696552688
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fireball_pyro_orange_sheet1_8x8_256x256px_131
+      rect:
+        serializedVersion: 2
+        x: 871
+        y: 894
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f24441926d9da7c00800000000000000
+      internalID: 899270589449258031
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fireball_pyro_orange_sheet1_8x8_256x256px_132
+      rect:
+        serializedVersion: 2
+        x: 1127
+        y: 891
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 669584224bb9c3960800000000000000
+      internalID: 7583107070556658022
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fireball_pyro_orange_sheet1_8x8_256x256px_133
+      rect:
+        serializedVersion: 2
+        x: 1135
+        y: 882
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c789bee495c085330800000000000000
+      internalID: 3699720671600547964
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fireball_pyro_orange_sheet1_8x8_256x256px_134
+      rect:
+        serializedVersion: 2
+        x: 1390
+        y: 883
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c267b8d2ad0c50600800000000000000
+      internalID: 433964982410638892
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fireball_pyro_orange_sheet1_8x8_256x256px_135
+      rect:
+        serializedVersion: 2
+        x: 1647
+        y: 883
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4ea4ae2389b45320800000000000000
+      internalID: 2545863662445571661
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fireball_pyro_orange_sheet1_8x8_256x256px_136
+      rect:
+        serializedVersion: 2
+        x: 1902
+        y: 883
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf93d41d46487d350800000000000000
+      internalID: 6041442993683905020
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fireball_pyro_orange_sheet1_8x8_256x256px_137
+      rect:
+        serializedVersion: 2
+        x: 45
+        y: 644
+        width: 65
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9e1f33d46ffc4dd0800000000000000
+      internalID: -2500342884591526246
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fireball_pyro_orange_sheet1_8x8_256x256px_138
+      rect:
+        serializedVersion: 2
+        x: 120
+        y: 664
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54efc4f266c9dc5b0800000000000000
+      internalID: -5346445219924738491
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fireball_pyro_orange_sheet1_8x8_256x256px_139
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 550
+        width: 129
+        height: 180
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da6698fa43e75e610800000000000000
+      internalID: 1649863603249571501
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fireball_pyro_orange_sheet1_8x8_256x256px_140
+      rect:
+        serializedVersion: 2
+        x: 130
+        y: 674
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e2fcd4b4e4500270800000000000000
+      internalID: 8214659061587440357
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fireball_pyro_orange_sheet1_8x8_256x256px_141
+      rect:
+        serializedVersion: 2
+        x: 314
+        y: 626
+        width: 55
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8913df925b196d260800000000000000
+      internalID: 7122040068012585368
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fireball_pyro_orange_sheet1_8x8_256x256px_142
+      rect:
+        serializedVersion: 2
+        x: 376
+        y: 553
+        width: 137
+        height: 174
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c65309de391859c0800000000000000
+      internalID: -3938370116415957306
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fireball_pyro_orange_sheet1_8x8_256x256px_143
+      rect:
+        serializedVersion: 2
+        x: 376
+        y: 665
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f2bbb6d21446e190800000000000000
+      internalID: -7933578845863824650
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fireball_pyro_orange_sheet1_8x8_256x256px_144
+      rect:
+        serializedVersion: 2
+        x: 569
+        y: 626
+        width: 81
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 323bc2aeb3b270ba0800000000000000
+      internalID: -6122877632055037149
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fireball_pyro_orange_sheet1_8x8_256x256px_145
+      rect:
+        serializedVersion: 2
+        x: 646
+        y: 555
+        width: 122
+        height: 170
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b646c147a13d89550800000000000000
+      internalID: 6167911800254522475
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fireball_pyro_orange_sheet1_8x8_256x256px_146
+      rect:
+        serializedVersion: 2
+        x: 650
+        y: 664
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93dc873e89d8cd7c0800000000000000
+      internalID: -4045202677494657735
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fireball_pyro_orange_sheet1_8x8_256x256px_147
+      rect:
+        serializedVersion: 2
+        x: 864
+        y: 626
+        width: 50
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2361ae9ec9125eb0800000000000000
+      internalID: -4732691883197635794
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fireball_pyro_orange_sheet1_8x8_256x256px_148
+      rect:
+        serializedVersion: 2
+        x: 908
+        y: 560
+        width: 116
+        height: 160
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 262f30c193b4f30b0800000000000000
+      internalID: -5746791890846223774
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fireball_pyro_orange_sheet1_8x8_256x256px_149
+      rect:
+        serializedVersion: 2
+        x: 1119
+        y: 625
+        width: 54
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 688994005d2e769f0800000000000000
+      internalID: -475161831203563386
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fireball_pyro_orange_sheet1_8x8_256x256px_150
+      rect:
+        serializedVersion: 2
+        x: 1174
+        y: 566
+        width: 106
+        height: 148
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41112cfb4645fd830800000000000000
+      internalID: 4098086977621070100
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fireball_pyro_orange_sheet1_8x8_256x256px_151
+      rect:
+        serializedVersion: 2
+        x: 1374
+        y: 640
+        width: 54
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 546dc9892e803c9b0800000000000000
+      internalID: -5061191786918259131
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fireball_pyro_orange_sheet1_8x8_256x256px_152
+      rect:
+        serializedVersion: 2
+        x: 1429
+        y: 573
+        width: 106
+        height: 134
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e6795e243d6c86a0800000000000000
+      internalID: -6445656895790680352
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fireball_pyro_orange_sheet1_8x8_256x256px_153
+      rect:
+        serializedVersion: 2
+        x: 1644
+        y: 578
+        width: 147
+        height: 125
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bcf8954d4027e0540800000000000000
+      internalID: 4976040003359051723
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fireball_pyro_orange_sheet1_8x8_256x256px_154
+      rect:
+        serializedVersion: 2
+        x: 106
+        y: 654
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6cda1486d514efc0800000000000000
+      internalID: -3466621802084901779
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fireball_pyro_orange_sheet1_8x8_256x256px_155
+      rect:
+        serializedVersion: 2
+        x: 124
+        y: 651
+        width: 10
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb2250586cbb37840800000000000000
+      internalID: 5220722854362161855
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fireball_pyro_orange_sheet1_8x8_256x256px_156
+      rect:
+        serializedVersion: 2
+        x: 381
+        y: 653
+        width: 8
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 322ea8dca25b15fa0800000000000000
+      internalID: -5813666448516914653
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fireball_pyro_orange_sheet1_8x8_256x256px_157
+      rect:
+        serializedVersion: 2
+        x: 637
+        y: 654
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2b7daba2322e4c50800000000000000
+      internalID: 6651291300696783663
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fireball_pyro_orange_sheet1_8x8_256x256px_158
+      rect:
+        serializedVersion: 2
+        x: 1170
+        y: 661
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ddb0c77be2a270cc0800000000000000
+      internalID: -3744978185000055843
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fireball_pyro_orange_sheet1_8x8_256x256px_159
+      rect:
+        serializedVersion: 2
+        x: 105
+        y: 627
+        width: 19
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 056d522dbd54c4b90800000000000000
+      internalID: -7256348089174862256
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fireball_pyro_orange_sheet1_8x8_256x256px_160
+      rect:
+        serializedVersion: 2
+        x: 365
+        y: 648
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dcbfaee07e52650d0800000000000000
+      internalID: -3434515991505470515
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fireball_pyro_orange_sheet1_8x8_256x256px_161
+      rect:
+        serializedVersion: 2
+        x: 620
+        y: 648
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39842a7a1fc5b2620800000000000000
+      internalID: 2750394190409123987
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fireball_pyro_orange_sheet1_8x8_256x256px_162
+      rect:
+        serializedVersion: 2
+        x: 645
+        y: 643
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4ef050e330f39050800000000000000
+      internalID: 5806248450208104011
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      fireball_pyro_orange_sheet1_8x8_256x256px_0: 3445707039498307055
+      fireball_pyro_orange_sheet1_8x8_256x256px_1: 6880389930385163861
+      fireball_pyro_orange_sheet1_8x8_256x256px_10: 7701399961667739564
+      fireball_pyro_orange_sheet1_8x8_256x256px_100: -1707908103867013872
+      fireball_pyro_orange_sheet1_8x8_256x256px_101: -7962279120850147454
+      fireball_pyro_orange_sheet1_8x8_256x256px_102: 8515230035301691379
+      fireball_pyro_orange_sheet1_8x8_256x256px_103: 3082087692940142891
+      fireball_pyro_orange_sheet1_8x8_256x256px_104: -4364234934429886023
+      fireball_pyro_orange_sheet1_8x8_256x256px_105: -3755083146204451034
+      fireball_pyro_orange_sheet1_8x8_256x256px_106: -655531172158548705
+      fireball_pyro_orange_sheet1_8x8_256x256px_107: 3910702697691001927
+      fireball_pyro_orange_sheet1_8x8_256x256px_108: 4770571240697685377
+      fireball_pyro_orange_sheet1_8x8_256x256px_109: -5255336434981183452
+      fireball_pyro_orange_sheet1_8x8_256x256px_11: 3833792989959752410
+      fireball_pyro_orange_sheet1_8x8_256x256px_110: -6845527676147119349
+      fireball_pyro_orange_sheet1_8x8_256x256px_111: 5586992138376690134
+      fireball_pyro_orange_sheet1_8x8_256x256px_112: 4832947073411841233
+      fireball_pyro_orange_sheet1_8x8_256x256px_113: 4418529719249890541
+      fireball_pyro_orange_sheet1_8x8_256x256px_114: 7486503393580661883
+      fireball_pyro_orange_sheet1_8x8_256x256px_115: -8949180691306187318
+      fireball_pyro_orange_sheet1_8x8_256x256px_116: -4598955544384782892
+      fireball_pyro_orange_sheet1_8x8_256x256px_117: 7885350324012753999
+      fireball_pyro_orange_sheet1_8x8_256x256px_118: 288705148554017601
+      fireball_pyro_orange_sheet1_8x8_256x256px_119: 7613139330121812947
+      fireball_pyro_orange_sheet1_8x8_256x256px_12: -4645189731987252567
+      fireball_pyro_orange_sheet1_8x8_256x256px_120: -1503908463417295974
+      fireball_pyro_orange_sheet1_8x8_256x256px_121: -5200793156897622247
+      fireball_pyro_orange_sheet1_8x8_256x256px_122: 2119255902398919892
+      fireball_pyro_orange_sheet1_8x8_256x256px_123: 5960621921008067265
+      fireball_pyro_orange_sheet1_8x8_256x256px_124: 8456860880874908412
+      fireball_pyro_orange_sheet1_8x8_256x256px_125: 2443632852928010580
+      fireball_pyro_orange_sheet1_8x8_256x256px_126: -5937630225533624244
+      fireball_pyro_orange_sheet1_8x8_256x256px_127: 128369569333601096
+      fireball_pyro_orange_sheet1_8x8_256x256px_128: -1771824513586545191
+      fireball_pyro_orange_sheet1_8x8_256x256px_129: -3422137592517615799
+      fireball_pyro_orange_sheet1_8x8_256x256px_13: 9035579776720027510
+      fireball_pyro_orange_sheet1_8x8_256x256px_130: -5444133074696552688
+      fireball_pyro_orange_sheet1_8x8_256x256px_131: 899270589449258031
+      fireball_pyro_orange_sheet1_8x8_256x256px_132: 7583107070556658022
+      fireball_pyro_orange_sheet1_8x8_256x256px_133: 3699720671600547964
+      fireball_pyro_orange_sheet1_8x8_256x256px_134: 433964982410638892
+      fireball_pyro_orange_sheet1_8x8_256x256px_135: 2545863662445571661
+      fireball_pyro_orange_sheet1_8x8_256x256px_136: 6041442993683905020
+      fireball_pyro_orange_sheet1_8x8_256x256px_137: -2500342884591526246
+      fireball_pyro_orange_sheet1_8x8_256x256px_138: -5346445219924738491
+      fireball_pyro_orange_sheet1_8x8_256x256px_139: 1649863603249571501
+      fireball_pyro_orange_sheet1_8x8_256x256px_14: -3235300543917770435
+      fireball_pyro_orange_sheet1_8x8_256x256px_140: 8214659061587440357
+      fireball_pyro_orange_sheet1_8x8_256x256px_141: 7122040068012585368
+      fireball_pyro_orange_sheet1_8x8_256x256px_142: -3938370116415957306
+      fireball_pyro_orange_sheet1_8x8_256x256px_143: -7933578845863824650
+      fireball_pyro_orange_sheet1_8x8_256x256px_144: -6122877632055037149
+      fireball_pyro_orange_sheet1_8x8_256x256px_145: 6167911800254522475
+      fireball_pyro_orange_sheet1_8x8_256x256px_146: -4045202677494657735
+      fireball_pyro_orange_sheet1_8x8_256x256px_147: -4732691883197635794
+      fireball_pyro_orange_sheet1_8x8_256x256px_148: -5746791890846223774
+      fireball_pyro_orange_sheet1_8x8_256x256px_149: -475161831203563386
+      fireball_pyro_orange_sheet1_8x8_256x256px_15: 8040914451377516279
+      fireball_pyro_orange_sheet1_8x8_256x256px_150: 4098086977621070100
+      fireball_pyro_orange_sheet1_8x8_256x256px_151: -5061191786918259131
+      fireball_pyro_orange_sheet1_8x8_256x256px_152: -6445656895790680352
+      fireball_pyro_orange_sheet1_8x8_256x256px_153: 4976040003359051723
+      fireball_pyro_orange_sheet1_8x8_256x256px_154: -3466621802084901779
+      fireball_pyro_orange_sheet1_8x8_256x256px_155: 5220722854362161855
+      fireball_pyro_orange_sheet1_8x8_256x256px_156: -5813666448516914653
+      fireball_pyro_orange_sheet1_8x8_256x256px_157: 6651291300696783663
+      fireball_pyro_orange_sheet1_8x8_256x256px_158: -3744978185000055843
+      fireball_pyro_orange_sheet1_8x8_256x256px_159: -7256348089174862256
+      fireball_pyro_orange_sheet1_8x8_256x256px_16: 3324195406601654788
+      fireball_pyro_orange_sheet1_8x8_256x256px_160: -3434515991505470515
+      fireball_pyro_orange_sheet1_8x8_256x256px_161: 2750394190409123987
+      fireball_pyro_orange_sheet1_8x8_256x256px_162: 5806248450208104011
+      fireball_pyro_orange_sheet1_8x8_256x256px_17: -8060720518971582441
+      fireball_pyro_orange_sheet1_8x8_256x256px_18: 5032226546701256990
+      fireball_pyro_orange_sheet1_8x8_256x256px_19: -6868382295581538514
+      fireball_pyro_orange_sheet1_8x8_256x256px_2: -1698328238879137016
+      fireball_pyro_orange_sheet1_8x8_256x256px_20: 3966333919229197561
+      fireball_pyro_orange_sheet1_8x8_256x256px_21: 5642831414105297136
+      fireball_pyro_orange_sheet1_8x8_256x256px_22: 1914818131765429659
+      fireball_pyro_orange_sheet1_8x8_256x256px_23: 4911555171750774951
+      fireball_pyro_orange_sheet1_8x8_256x256px_24: 252931547522129984
+      fireball_pyro_orange_sheet1_8x8_256x256px_25: 1451970394939353939
+      fireball_pyro_orange_sheet1_8x8_256x256px_26: 2139612811283236950
+      fireball_pyro_orange_sheet1_8x8_256x256px_27: 5012350704986423539
+      fireball_pyro_orange_sheet1_8x8_256x256px_28: 1077115876489738718
+      fireball_pyro_orange_sheet1_8x8_256x256px_29: -938878892962059553
+      fireball_pyro_orange_sheet1_8x8_256x256px_3: 4493139897777524471
+      fireball_pyro_orange_sheet1_8x8_256x256px_30: 6242687746856438728
+      fireball_pyro_orange_sheet1_8x8_256x256px_31: -6609032455340933668
+      fireball_pyro_orange_sheet1_8x8_256x256px_32: 7204371474201777799
+      fireball_pyro_orange_sheet1_8x8_256x256px_33: 2274499578893044329
+      fireball_pyro_orange_sheet1_8x8_256x256px_34: -6711786204700171491
+      fireball_pyro_orange_sheet1_8x8_256x256px_35: 4013556246328385138
+      fireball_pyro_orange_sheet1_8x8_256x256px_36: 8405812211663903981
+      fireball_pyro_orange_sheet1_8x8_256x256px_37: -381633333495034377
+      fireball_pyro_orange_sheet1_8x8_256x256px_38: -7024528724763085959
+      fireball_pyro_orange_sheet1_8x8_256x256px_39: 4976704822436885903
+      fireball_pyro_orange_sheet1_8x8_256x256px_4: -8319769273388429139
+      fireball_pyro_orange_sheet1_8x8_256x256px_40: -1520563558301038724
+      fireball_pyro_orange_sheet1_8x8_256x256px_41: 5115305283668124129
+      fireball_pyro_orange_sheet1_8x8_256x256px_42: -8881579777597993346
+      fireball_pyro_orange_sheet1_8x8_256x256px_43: -8099831350345802907
+      fireball_pyro_orange_sheet1_8x8_256x256px_44: -23414486869934327
+      fireball_pyro_orange_sheet1_8x8_256x256px_45: -60728320876205502
+      fireball_pyro_orange_sheet1_8x8_256x256px_46: 2589476011070813960
+      fireball_pyro_orange_sheet1_8x8_256x256px_47: 7104029455306899324
+      fireball_pyro_orange_sheet1_8x8_256x256px_48: -4807824901300433308
+      fireball_pyro_orange_sheet1_8x8_256x256px_49: 91752983761493607
+      fireball_pyro_orange_sheet1_8x8_256x256px_5: 5071561846708844386
+      fireball_pyro_orange_sheet1_8x8_256x256px_50: -90839683424409807
+      fireball_pyro_orange_sheet1_8x8_256x256px_51: 8610801102133341777
+      fireball_pyro_orange_sheet1_8x8_256x256px_52: -1139724691810173032
+      fireball_pyro_orange_sheet1_8x8_256x256px_53: -3965553476420900051
+      fireball_pyro_orange_sheet1_8x8_256x256px_54: 2547562400178296664
+      fireball_pyro_orange_sheet1_8x8_256x256px_55: 7192879398054647267
+      fireball_pyro_orange_sheet1_8x8_256x256px_56: 7048536179394783516
+      fireball_pyro_orange_sheet1_8x8_256x256px_57: -1361326055044159026
+      fireball_pyro_orange_sheet1_8x8_256x256px_58: 3941541446954503488
+      fireball_pyro_orange_sheet1_8x8_256x256px_59: -1893677888810803839
+      fireball_pyro_orange_sheet1_8x8_256x256px_6: 7778351713717456456
+      fireball_pyro_orange_sheet1_8x8_256x256px_60: -8583712227799469114
+      fireball_pyro_orange_sheet1_8x8_256x256px_61: -5574288216446269781
+      fireball_pyro_orange_sheet1_8x8_256x256px_62: 2393275082755119686
+      fireball_pyro_orange_sheet1_8x8_256x256px_63: -8464655185160916470
+      fireball_pyro_orange_sheet1_8x8_256x256px_64: -276043620454883498
+      fireball_pyro_orange_sheet1_8x8_256x256px_65: -2685238639874251872
+      fireball_pyro_orange_sheet1_8x8_256x256px_66: 3116488042815498494
+      fireball_pyro_orange_sheet1_8x8_256x256px_67: -8960800180072518189
+      fireball_pyro_orange_sheet1_8x8_256x256px_68: -2077268343249503766
+      fireball_pyro_orange_sheet1_8x8_256x256px_69: 3431643336178035491
+      fireball_pyro_orange_sheet1_8x8_256x256px_7: 1864038214166108734
+      fireball_pyro_orange_sheet1_8x8_256x256px_70: -6965440261076015882
+      fireball_pyro_orange_sheet1_8x8_256x256px_71: -4761910758934302636
+      fireball_pyro_orange_sheet1_8x8_256x256px_72: 8684998826152510002
+      fireball_pyro_orange_sheet1_8x8_256x256px_73: -3981757075516822618
+      fireball_pyro_orange_sheet1_8x8_256x256px_74: 3696633536726702997
+      fireball_pyro_orange_sheet1_8x8_256x256px_75: 9050233266307440288
+      fireball_pyro_orange_sheet1_8x8_256x256px_76: -8860021228486430590
+      fireball_pyro_orange_sheet1_8x8_256x256px_77: 4855337738593380234
+      fireball_pyro_orange_sheet1_8x8_256x256px_78: 6350966223382065154
+      fireball_pyro_orange_sheet1_8x8_256x256px_79: 3742325141624941262
+      fireball_pyro_orange_sheet1_8x8_256x256px_8: -5317548270728224672
+      fireball_pyro_orange_sheet1_8x8_256x256px_80: 7537222317476016284
+      fireball_pyro_orange_sheet1_8x8_256x256px_81: 7171969649913716574
+      fireball_pyro_orange_sheet1_8x8_256x256px_82: 8988925960624061954
+      fireball_pyro_orange_sheet1_8x8_256x256px_83: -5239432946088857272
+      fireball_pyro_orange_sheet1_8x8_256x256px_84: -5205564620218338481
+      fireball_pyro_orange_sheet1_8x8_256x256px_85: 3276027812496675347
+      fireball_pyro_orange_sheet1_8x8_256x256px_86: -7702588205554757495
+      fireball_pyro_orange_sheet1_8x8_256x256px_87: -670435730268808568
+      fireball_pyro_orange_sheet1_8x8_256x256px_88: 1558988393868555706
+      fireball_pyro_orange_sheet1_8x8_256x256px_89: -7238641914968385984
+      fireball_pyro_orange_sheet1_8x8_256x256px_9: -3996286529910060138
+      fireball_pyro_orange_sheet1_8x8_256x256px_90: -5567163229175014455
+      fireball_pyro_orange_sheet1_8x8_256x256px_91: 5995591167802790252
+      fireball_pyro_orange_sheet1_8x8_256x256px_92: -5132877390743781905
+      fireball_pyro_orange_sheet1_8x8_256x256px_93: 2201634553733041487
+      fireball_pyro_orange_sheet1_8x8_256x256px_94: -1020347073943268665
+      fireball_pyro_orange_sheet1_8x8_256x256px_95: 2428415489063927501
+      fireball_pyro_orange_sheet1_8x8_256x256px_96: -7956660180959290507
+      fireball_pyro_orange_sheet1_8x8_256x256px_97: 360440458579246786
+      fireball_pyro_orange_sheet1_8x8_256x256px_98: -1060969075774263083
+      fireball_pyro_orange_sheet1_8x8_256x256px_99: -1847741993835688432
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
