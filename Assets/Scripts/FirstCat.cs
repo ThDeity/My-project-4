@@ -6,10 +6,20 @@ public class FirstCat : CharacterCombat
 
     public override void SetInput(Vector2 input) => _direction = input;
 
+    private Vector2 ChangeDirection()
+    {
+        if (Mathf.Abs(_direction.x) >= Mathf.Abs(_direction.y))
+            return new Vector2(Mathf.Sign(_direction.x), 0);
+        else
+            return new Vector2(0, Mathf.Sign(_direction.y));
+    }
+
     public override void SimpleAttack()
     {
-        _animator.SetFloat("X", _direction.x);
-        _animator.SetFloat("Y", _direction.y);
+        var dir = ChangeDirection();
+
+        _animator.SetFloat("X", dir.x);
+        _animator.SetFloat("Y", dir.y);
 
         _animator.Play("SimpleAttack");
     }
@@ -21,7 +31,12 @@ public class FirstCat : CharacterCombat
 
     public override void SetBlock()
     {
-        throw new System.NotImplementedException();
+        var dir = ChangeDirection();
+
+        _animator.SetFloat("X", dir.x);
+        _animator.SetFloat("Y", dir.y);
+
+        _animator.Play("Block");
     }
 
     public override void UltAttack()

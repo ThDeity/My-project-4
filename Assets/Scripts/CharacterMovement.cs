@@ -3,15 +3,20 @@ using UnityEngine;
 [RequireComponent(typeof(Rigidbody2D))]
 public class CharacterMovement : MonoBehaviour
 {
-    private Vector2 _moveInput;
-    private Rigidbody2D _rigidbody2D;
+    protected Vector2 _moveInput;
+    protected Rigidbody2D _rigidbody2D;
 
-    [SerializeField] private float _speed, _jumpForce;
-    [SerializeField] private int _jumpsCount;
+    [SerializeField] protected float _speed, _jumpForce;
+    [SerializeField] protected int _jumpsCount;
+    protected bool _isFacingRight = true;
 
-    private const int _maxJumps = 2;
+    protected const int _maxJumps = 2;
 
-    public void SetInput(Vector2 input) => _moveInput = input;
+    public void SetInput(Vector2 input)
+    {
+        _moveInput = input;
+        HandleFlip();
+    }
 
     public void Jump()
     {
@@ -24,18 +29,27 @@ public class CharacterMovement : MonoBehaviour
         }
     }
 
-    private void OnCollisionEnter2D(Collision2D collision)
+    protected void OnCollisionEnter2D(Collision2D collision)
     {
         if (collision.GetContact(0).normal.y > 0.5f)
             _jumpsCount = 0;
     }
 
-    private void Awake() => _rigidbody2D = GetComponent<Rigidbody2D>();
+    protected void Awake() => _rigidbody2D = GetComponent<Rigidbody2D>();
 
-    private void Update()
+    protected void Update() => _rigidbody2D.linearVelocity = new Vector2(_moveInput.normalized.x * _speed, _rigidbody2D.linearVelocity.y);
+
+    protected void HandleFlip()
     {
-        _rigidbody2D.linearVelocity = new Vector2(_moveInput.normalized.x * _speed, _rigidbody2D.linearVelocity.y);
+        if (_moveInput.x > 0.01f && !_isFacingRight)
+            Flip();
+        else if (_moveInput.x < -0.01f && _isFacingRight)
+            Flip();
+    }
 
-        transform.rotation = _moveInput.normalized.x >= 0 ? Quaternion.identity : Quaternion.Euler(0, 180, 0);
+    protected void Flip()
+    {
+        _isFacingRight = !_isFacingRight;
+        transform.rotation = _isFacingRight ? Quaternion.identity : Quaternion.Euler(0, 180, 0);
     }
 }

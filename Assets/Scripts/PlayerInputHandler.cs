@@ -26,6 +26,13 @@ public class PlayerInputHandler : MonoBehaviour
         _target.Jump();
     }
 
+    public void OnBlock(InputAction.CallbackContext context)
+    {
+        if (_combat == null || !context.performed) return;
+
+        _combat.SetBlock();
+    }
+
     public void OnSimpleAttack(InputAction.CallbackContext context)
     {
         if (_combat == null || !context.performed) return;
