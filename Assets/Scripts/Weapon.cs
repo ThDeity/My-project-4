@@ -7,7 +7,8 @@ public class Weapon : MonoBehaviour
 
     [SerializeField] private Vector2 _attackBoxSize = new Vector2(1.5f, 1f);
     [SerializeField] private ContactFilter2D _enemyFilter;
-    public Transform attackPoint;
+    [SerializeField] private Transform[] _attackPoints;
+    [SerializeField] private int _currentIndex;
 
     protected const string _blocksTag = "Block", _playersTag = "Player";
 
@@ -15,30 +16,28 @@ public class Weapon : MonoBehaviour
 
     public void AttackBox()
     {
-        Debug.Log("hi");
-        int hitCount = Physics2D.OverlapBox(attackPoint.position, _attackBoxSize, 0f, _enemyFilter, _hitResults);
+        int hitCount = Physics2D.OverlapBox(_attackPoints[_currentIndex].position, _attackBoxSize, 0f, _enemyFilter, _hitResults);
         IDamageble enemy = null;
         for (int i = 0; i < hitCount; i++)
         {
-            if (_hitResults[i].tag == _blocksTag)
+            if (_hitResults[i].tag == _blocksTag){
+                _hitResults[i].GetComponent<Block>().OnBlock(GetComponent<CharacterMovement>());
                 return;
+            }
 
-            if (_hitResults[i].TryGetComponent(out IDamageble damageble))
+            if (_hitResults[i] != gameObject && _hitResults[i].TryGetComponent(out IDamageble damageble))
                 enemy = damageble;
         }
 
-        Debug.Log("hi2");
-        Debug.Log(hitCount);
-
-        if (enemy != null)
+        if (enemy != null && enemy != GetComponent<IDamageble>())
             enemy.TakeDamage(_damage);
     }
 
     private void OnDrawGizmosSelected()
     {
-        if (attackPoint == null) return;
+        if (_attackPoints[_currentIndex] == null) return;
 
         Gizmos.color = Color.red;
-        Gizmos.DrawWireCube(attackPoint.position, _attackBoxSize);
+        Gizmos.DrawWireCube(_attackPoints[_currentIndex].position, _attackBoxSize);
     }
 }
