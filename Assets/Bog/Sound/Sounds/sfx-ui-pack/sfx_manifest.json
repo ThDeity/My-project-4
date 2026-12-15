@@ -1,0 +1,242 @@
+[
+  {
+    "id": "click-01",
+    "category": "click",
+    "variant": 1,
+    "file": "click-01.wav",
+    "duration_ms": 60,
+    "size_kb": 2.6
+  },
+  {
+    "id": "click-02",
+    "category": "click",
+    "variant": 2,
+    "file": "click-02.wav",
+    "duration_ms": 69,
+    "size_kb": 3.1
+  },
+  {
+    "id": "click-03",
+    "category": "click",
+    "variant": 3,
+    "file": "click-03.wav",
+    "duration_ms": 80,
+    "size_kb": 3.5
+  },
+  {
+    "id": "click-04",
+    "category": "click",
+    "variant": 4,
+    "file": "click-04.wav",
+    "duration_ms": 89,
+    "size_kb": 3.9
+  },
+  {
+    "id": "click-05",
+    "category": "click",
+    "variant": 5,
+    "file": "click-05.wav",
+    "duration_ms": 100,
+    "size_kb": 4.3
+  },
+  {
+    "id": "hover-01",
+    "category": "hover",
+    "variant": 1,
+    "file": "hover-01.wav",
+    "duration_ms": 40,
+    "size_kb": 1.8
+  },
+  {
+    "id": "hover-02",
+    "category": "hover",
+    "variant": 2,
+    "file": "hover-02.wav",
+    "duration_ms": 44,
+    "size_kb": 2.0
+  },
+  {
+    "id": "hover-03",
+    "category": "hover",
+    "variant": 3,
+    "file": "hover-03.wav",
+    "duration_ms": 49,
+    "size_kb": 2.2
+  },
+  {
+    "id": "hover-04",
+    "category": "hover",
+    "variant": 4,
+    "file": "hover-04.wav",
+    "duration_ms": 54,
+    "size_kb": 2.4
+  },
+  {
+    "id": "hover-05",
+    "category": "hover",
+    "variant": 5,
+    "file": "hover-05.wav",
+    "duration_ms": 60,
+    "size_kb": 2.6
+  },
+  {
+    "id": "coin-01",
+    "category": "coin",
+    "variant": 1,
+    "file": "coin-01.wav",
+    "duration_ms": 249,
+    "size_kb": 10.8
+  },
+  {
+    "id": "coin-02",
+    "category": "coin",
+    "variant": 2,
+    "file": "coin-02.wav",
+    "duration_ms": 249,
+    "size_kb": 10.8
+  },
+  {
+    "id": "coin-03",
+    "category": "coin",
+    "variant": 3,
+    "file": "coin-03.wav",
+    "duration_ms": 249,
+    "size_kb": 10.8
+  },
+  {
+    "id": "coin-04",
+    "category": "coin",
+    "variant": 4,
+    "file": "coin-04.wav",
+    "duration_ms": 249,
+    "size_kb": 10.8
+  },
+  {
+    "id": "coin-05",
+    "category": "coin",
+    "variant": 5,
+    "file": "coin-05.wav",
+    "duration_ms": 249,
+    "size_kb": 10.8
+  },
+  {
+    "id": "win-01",
+    "category": "win",
+    "variant": 1,
+    "file": "win-01.wav",
+    "duration_ms": 500,
+    "size_kb": 21.6
+  },
+  {
+    "id": "win-02",
+    "category": "win",
+    "variant": 2,
+    "file": "win-02.wav",
+    "duration_ms": 500,
+    "size_kb": 21.6
+  },
+  {
+    "id": "win-03",
+    "category": "win",
+    "variant": 3,
+    "file": "win-03.wav",
+    "duration_ms": 500,
+    "size_kb": 21.6
+  },
+  {
+    "id": "win-04",
+    "category": "win",
+    "variant": 4,
+    "file": "win-04.wav",
+    "duration_ms": 500,
+    "size_kb": 21.6
+  },
+  {
+    "id": "win-05",
+    "category": "win",
+    "variant": 5,
+    "file": "win-05.wav",
+    "duration_ms": 500,
+    "size_kb": 21.6
+  },
+  {
+    "id": "lose-01",
+    "category": "lose",
+    "variant": 1,
+    "file": "lose-01.wav",
+    "duration_ms": 500,
+    "size_kb": 21.6
+  },
+  {
+    "id": "lose-02",
+    "category": "lose",
+    "variant": 2,
+    "file": "lose-02.wav",
+    "duration_ms": 500,
+    "size_kb": 21.6
+  },
+  {
+    "id": "lose-03",
+    "category": "lose",
+    "variant": 3,
+    "file": "lose-03.wav",
+    "duration_ms": 500,
+    "size_kb": 21.6
+  },
+  {
+    "id": "lose-04",
+    "category": "lose",
+    "variant": 4,
+    "file": "lose-04.wav",
+    "duration_ms": 500,
+    "size_kb": 21.6
+  },
+  {
+    "id": "lose-05",
+    "category": "lose",
+    "variant": 5,
+    "file": "lose-05.wav",
+    "duration_ms": 500,
+    "size_kb": 21.6
+  },
+  {
+    "id": "jingle-01",
+    "category": "jingle",
+    "variant": 1,
+    "file": "jingle-01.wav",
+    "duration_ms": 400,
+    "size_kb": 17.3
+  },
+  {
+    "id": "jingle-02",
+    "category": "jingle",
+    "variant": 2,
+    "file": "jingle-02.wav",
+    "duration_ms": 400,
+    "size_kb": 17.3
+  },
+  {
+    "id": "jingle-03",
+    "category": "jingle",
+    "variant": 3,
+    "file": "jingle-03.wav",
+    "duration_ms": 400,
+    "size_kb": 17.3
+  },
+  {
+    "id": "jingle-04",
+    "category": "jingle",
+    "variant": 4,
+    "file": "jingle-04.wav",
+    "duration_ms": 400,
+    "size_kb": 17.3
+  },
+  {
+    "id": "jingle-05",
+    "category": "jingle",
+    "variant": 5,
+    "file": "jingle-05.wav",
+    "duration_ms": 400,
+    "size_kb": 17.3
+  }
+]
