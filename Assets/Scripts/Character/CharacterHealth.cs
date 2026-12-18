@@ -4,18 +4,22 @@ using UnityEngine.UI;
 public class CharacterHealth : MonoBehaviour, IDamageble
 {
     [SerializeField] private float _maxHp, _currentHp;
-    [SerializeField] protected ValueSystem _bar = new ValueSystem();
+    [SerializeField] private Text _currentText;
 
     private void Start()
     {
         _currentHp = _maxHp;
-        _bar.Setup(_maxHp);
+        _currentText.text = "HP = " + _currentHp;
     }
 
     public void TakeDamage(float damage)
     {
         _currentHp -= damage;
 
-        _bar.RemoveValue(damage);
+        _currentText.text = "HP = " + _currentHp;
+        if (_currentHp <= 0){
+            Debug.Log("аНЦДЮМ кнннннннннннннннннннннну");
+            _currentText.text = "аНЦДЮМ кнннннннннннннннннннннну" + _currentHp;
+        }
     }
 }

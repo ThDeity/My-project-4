@@ -26,20 +26,6 @@ public class PlayerInputHandler : MonoBehaviour
         _target.Jump();
     }
 
-    public void OnDash(InputAction.CallbackContext context)
-    {
-        if (_target == null || !context.performed) return;
-
-        _target.Dash();
-    }
-
-    public void OnBlock(InputAction.CallbackContext context)
-    {
-        if (_combat == null || !context.performed) return;
-
-        _combat.SetBlock();
-    }
-
     public void OnSimpleAttack(InputAction.CallbackContext context)
     {
         if (_combat == null || !context.performed) return;
@@ -49,11 +35,7 @@ public class PlayerInputHandler : MonoBehaviour
 
     public void OnAttack(InputAction.CallbackContext context)
     {
-        Debug.Log("1");
-        if (_combat == null || !context.performed) return;
 
-        Debug.Log("dsfsdfdsffddssssssssssssssssss");
-        _combat.Attack();
     }
 
     public void OnUltAttack(InputAction.CallbackContext context)
