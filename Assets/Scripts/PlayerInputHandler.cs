@@ -6,7 +6,14 @@ public class PlayerInputHandler : MonoBehaviour
     private CharacterMovement _target;
     private CharacterCombat _combat;
 
-    public void AssignCharacter(CharacterMovement character, CharacterCombat combat) { 
+    public void AssignCharacter(CharacterMovement character, CharacterCombat combat)
+    {
+        if (character == null || combat == null)
+        {
+            Debug.LogError("Cannot assign null character components!");
+            return;
+        }
+
         _target = character;
         _combat = combat;
     }
@@ -15,13 +22,16 @@ public class PlayerInputHandler : MonoBehaviour
     {
         if (_target == null || _combat == null) return;
 
-        _target.SetInput(context.ReadValue<Vector2>());
-        _combat.SetInput(context.ReadValue<Vector2>());
+        Vector2 input = context.ReadValue<Vector2>();
+
+        _target.SetInput(input);
+        _combat.SetInput(input);
     }
 
     public void OnJump(InputAction.CallbackContext context)
     {
         if (_target == null || !context.performed) return;
+        if (!_target.CanAct) return;
 
         _target.Jump();
     }
@@ -36,6 +46,7 @@ public class PlayerInputHandler : MonoBehaviour
     public void OnBlock(InputAction.CallbackContext context)
     {
         if (_combat == null || !context.performed) return;
+        if (!_target.CanAct) return;
 
         _combat.SetBlock();
     }
@@ -43,21 +54,24 @@ public class PlayerInputHandler : MonoBehaviour
     public void OnSimpleAttack(InputAction.CallbackContext context)
     {
         if (_combat == null || !context.performed) return;
+        if (!_target.CanAct) return;
 
         _combat.SimpleAttack();
     }
 
     public void OnAttack(InputAction.CallbackContext context)
     {
-        Debug.Log("1");
         if (_combat == null || !context.performed) return;
+        if (!_target.CanAct) return;
 
-        Debug.Log("dsfsdfdsffddssssssssssssssssss");
         _combat.Attack();
     }
 
     public void OnUltAttack(InputAction.CallbackContext context)
     {
+        if (_combat == null || !context.performed) return;
+        if (!_target.CanAct) return;
 
+        _combat.UltAttack();
     }
 }

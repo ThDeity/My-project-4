@@ -1,26 +1,14 @@
-public class FirstCat : CharacterCombat
+public class FirstCat : BasicCharacterCombat
 {
-    public override void SimpleAttack()
+    public override void Attack()
     {
-        var dir = ChangeDirection();
-
-        _animator.SetFloat("X", dir.x);
-        _animator.SetFloat("Y", dir.y);
-
-        _animator.Play("SimpleAttack");
+        SetAttackDirection();
+        Animator.Play("Attack");
     }
 
-    public override void SetBlock()
+    public override void UltAttack()
     {
-        var dir = ChangeDirection();
-
-        _animator.SetFloat("X", dir.x);
-        _animator.SetFloat("Y", dir.y);
-
-        _animator.Play("Block");
+        SetAttackDirection();
+        Animator.Play("Ult");
     }
-
-    public override void Attack() { }
-
-    public override void UltAttack() { }
 }

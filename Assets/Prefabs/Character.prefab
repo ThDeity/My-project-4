@@ -428,6 +428,8 @@ GameObject:
   - component: {fileID: 5177825519954016433}
   - component: {fileID: 2810837843865716477}
   - component: {fileID: 2873412139146383312}
+  - component: {fileID: 441184390946447291}
+  - component: {fileID: 6124177811892990544}
   m_Layer: 0
   m_Name: Character
   m_TagString: Player
@@ -555,9 +557,10 @@ MonoBehaviour:
   _speed: 5
   _jumpForce: 10
   dashTime: 0.2
-  dashCd: 1
   _dashSpeed: 20
   _jumpsCount: 0
+  _animator: {fileID: 6794662530060453701}
+  _staminaSystem: {fileID: 6124177811892990544}
 --- !u!114 &7867395595026367941
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -570,6 +573,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: cb0d70f622f87ce4fbc04e7ab9f05544, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::FirstCat
+  _animator: {fileID: 6794662530060453701}
 --- !u!95 &6794662530060453701
 Animator:
   serializedVersion: 7
@@ -605,7 +609,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::CharacterHealth
   _maxHp: 10
-  _currentHp: 0
   _bar:
     ValueChanged:
       m_PersistentCalls:
@@ -670,6 +673,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Weapon
   _damage: 1
   _attackBoxSize: {x: 1, y: 0.79}
+  _rb: {fileID: 4207000403821245644}
+  _movement: {fileID: 2186645574846659332}
   _enemyFilter:
     useTriggers: 0
     useLayerMask: 0
@@ -689,6 +694,34 @@ MonoBehaviour:
   - {fileID: 970722755996820114}
   - {fileID: 5908092075208613444}
   _currentIndex: 2
+--- !u!114 &441184390946447291
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5572127172091533480}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 035151cb337d28347b1f38c3fd2595d5, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::CharacterSetup
+  movement: {fileID: 2186645574846659332}
+  combat: {fileID: 7867395595026367941}
+--- !u!114 &6124177811892990544
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5572127172091533480}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3277a593aa144a349963489811f23b52, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::StaminaSystem
+  _staminaBars: []
+  _recoveryTime: 2
 --- !u!1 &5922623835229761138
 GameObject:
   m_ObjectHideFlags: 0

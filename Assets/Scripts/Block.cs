@@ -1,37 +1,22 @@
 using System.Collections;
 using UnityEngine;
 
-public class Block : MonoBehaviour
+public class Block : MonoBehaviour, IBlockable
 {
     [SerializeField] protected float _timeOfKnockback, _pushForce, _upwardModifier;
     [SerializeField] protected bool _isVertical;
 
-    public void OnBlock(CharacterMovement character)
+    public void OnBlock(CharacterMovement attacker, Rigidbody2D attackerBody)
     {
-        Rigidbody2D rigidbody2D = character.GetComponent<Rigidbody2D>();
-        if (rigidbody2D != null)
-        {
-            StartCoroutine(BlockSpeed(character));
+        if (attackerBody == null || attacker == null) return;
 
-            float pushDirX = !_isVertical ? -Mathf.Sign(character.transform.right.x) : 0;
-            Debug.Log(pushDirX);
+        float pushDirX = !_isVertical ? -Mathf.Sign(attacker.transform.right.x) : 0;
 
-            Vector2 pushDirection = new Vector2(pushDirX, _upwardModifier).normalized;
+        Vector2 pushDirection = new Vector2(pushDirX, _upwardModifier).normalized;
 
-            rigidbody2D.linearVelocity = Vector2.zero;
-            rigidbody2D.AddForce(pushDirection * _pushForce, ForceMode2D.Impulse);
-        }
-    }
+        attackerBody.linearVelocity = Vector2.zero;
+        attackerBody.AddForce(pushDirection * _pushForce, ForceMode2D.Impulse);
 
-    public IEnumerator BlockSpeed(CharacterMovement character)
-    {
-        if (_timeOfKnockback <= 0)
-            yield return null;
-
-        character.enabled = false;
-
-        yield return new WaitForSeconds(_timeOfKnockback);
-
-        character.enabled = true;
+        attacker.EnterKnockback(_timeOfKnockback);
     }
 }
