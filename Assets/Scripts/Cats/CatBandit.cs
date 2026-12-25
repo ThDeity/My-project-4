@@ -69,7 +69,7 @@ public class CatBandit : BasicCharacterCombat
     {
         if (_canTp)
         {
-            //Animator.Play("Tp");
+            Animator.Play("Tp");
 
             StartCoroutine(Tp());
 
