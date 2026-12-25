@@ -2,7 +2,7 @@ using UnityEngine;
 
 public class StalkerMark : Bullet
 {
-    private CatBandit _realOwner;
+    [SerializeField] private CatBandit _realOwner;
 
     public override void SetOwner(GameObject owner)
     {

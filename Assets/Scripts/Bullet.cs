@@ -14,7 +14,7 @@ public class Bullet : MonoBehaviour
 
     protected virtual void Update()
     {
-        transform.Translate(Vector2.right * _speed * Time.deltaTime);
+        transform.Translate(new Vector3(1, 0, 0) * _speed * Time.deltaTime);
         _speed += _a * Time.deltaTime;
     }
 
